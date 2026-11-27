@@ -1,0 +1,91 @@
+# 04 — Plano de implementação
+
+Fases curtas, cada uma terminando com algo jogável ou verificável. Estimativas assumem uma pessoa trabalhando em tempo parcial.
+
+## Fase 0 — Fundação (1–2 dias)
+
+- [ ] Criar repositório Git, `.gitignore`, README.
+- [ ] Inicializar projeto Vite + React + TypeScript.
+- [ ] Configurar Tailwind, ESLint, Prettier, Vitest.
+- [ ] Criar estrutura de pastas descrita em [02-arquitetura.md](02-arquitetura.md).
+- [ ] Deploy inicial na Vercel com página "em breve", para validar o pipeline cedo.
+
+**Pronto quando**: `npm run dev`, `npm test` e `npm run build` rodam sem erro e o site está acessível em uma URL.
+
+## Fase 1 — Banco de dados inicial (2–3 dias)
+
+- [ ] Definir schema Zod da molécula.
+- [ ] Escrever `scripts/build-data.ts`: ler YAML, validar, consultar PubChem, derivar campos, gravar JSON.
+- [ ] Curar as primeiras **40 moléculas** (as mais conhecidas: água, oxigênio, CO₂, metano, etanol, glicose, sacarose, cafeína, aspirina, cloreto de sódio, amônia, ácido acético, benzeno, etc.).
+- [ ] Gerar `order.json` com permutação semeada.
+- [ ] Testes do script: duplicatas, enums inválidos, fórmula inconsistente.
+
+**Pronto quando**: `npm run build-data` gera `molecules.json` válido com 40 entradas.
+
+## Fase 2 — Motor do jogo (2 dias)
+
+- [ ] `types.ts`, `compare.ts` com todas as regras de atributo.
+- [ ] `daily.ts`: índice do dia e molécula do dia.
+- [ ] `hints.ts`: limiares de dicas.
+- [ ] `search.ts`: normalização e busca por nome/sinônimo.
+- [ ] `share.ts`: texto de compartilhamento.
+- [ ] Testes unitários cobrindo cada regra de comparação e casos de borda (massa igual, conjuntos disjuntos, mudança de dia).
+
+**Pronto quando**: cobertura de testes do `game/` acima de 90% e todas as regras documentadas batem com [01-ideia.md](01-ideia.md).
+
+## Fase 3 — Interface do Modo Clássico (3–4 dias)
+
+- [ ] Layout base com cabeçalho, número do dia e tema escuro/claro.
+- [ ] `SearchBox` com autocomplete, navegação por teclado e exclusão de moléculas já chutadas.
+- [ ] `GuessRow` com um quadradinho por atributo, cores, setas e animação de flip.
+- [ ] Cabeçalho da grade explicando cada coluna (tooltip).
+- [ ] `HintPanel` liberando dicas conforme o número de chutes.
+- [ ] `WinDialog` com estrutura desenhada (SmilesDrawer), descrição, link PubChem e botão compartilhar.
+- [ ] Persistência em `localStorage`: recarregar a página mantém a partida do dia.
+- [ ] `StatsDialog` e contador para a próxima molécula.
+- [ ] Responsivo para celular (grade com scroll horizontal ou colunas compactas).
+
+**Pronto quando**: uma partida completa pode ser jogada em desktop e celular, e o resultado pode ser compartilhado.
+
+## Fase 4 — Conteúdo e polimento (contínuo, 1ª rodada 3 dias)
+
+- [ ] Expandir banco para **150 moléculas**, revisando classificação e caráter ácido-base.
+- [ ] Página "Como jogar" com exemplo ilustrado.
+- [ ] Página "Sobre" com fontes de dados e créditos.
+- [ ] Acessibilidade: contraste, leitura de tela nos quadradinhos (texto alternativo "maior", "menor", "parcial"), foco visível.
+- [ ] Meta tags Open Graph para o link compartilhado.
+- [ ] Analytics sem cookies (opcional).
+- [ ] Testar com 3–5 pessoas do público-alvo e ajustar tolerâncias e limiares de dica.
+
+**Pronto quando**: lançamento público (soft launch) com divulgação para turmas/grupos de química.
+
+## Fase 5 — Modos adicionais (pós-lançamento)
+
+Ordem sugerida pelo custo-benefício:
+
+1. **Modo Estrutura** (imagem desfocada que vai clareando) — reaproveita SmilesDrawer e a busca; só muda o feedback.
+2. **Modo Fórmula**.
+3. **Modo Descrição** (precisa de 3–5 frases por molécula no banco).
+4. **Modo Emoji** (curadoria manual pesada).
+
+Cada modo tem sua própria molécula do dia (permutações com sementes diferentes) e suas próprias estatísticas.
+
+## Fase 6 — Backend leve (quando houver demanda)
+
+- Edge function que entrega apenas o `id` do dia, escondendo a resposta do código do cliente.
+- Contador anônimo de partidas e distribuição de chutes ("você acertou em menos chutes que 70% dos jogadores").
+- Avaliar Cloudflare Workers + KV ou Supabase.
+
+## Riscos e mitigação
+
+| Risco                                                                                  | Mitigação                                                                                                               |
+| -------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| Dados químicos errados (polaridade, caráter ácido-base são debatíveis em alguns casos) | Revisão por alguém com formação em Química; campo `notes` no YAML justificando a escolha; link PubChem em cada molécula |
+| Jogo fácil demais ou difícil demais                                                    | Limiares e tolerâncias centralizados em config; testes com usuários na Fase 4                                           |
+| PubChem indisponível no build                                                          | JSON gerado é versionado; o build do site não depende da API                                                            |
+| Resposta visível no código-fonte                                                       | Aceito no MVP; Fase 6 resolve                                                                                           |
+| Nomes ambíguos (ex.: "açúcar")                                                         | Sinônimos explícitos; autocomplete sempre mostra o nome principal e a fórmula                                           |
+
+## Próximo passo imediato
+
+Executar a **Fase 0** e, em paralelo, começar a lista das 40 moléculas da Fase 1 em uma planilha ou direto no YAML.
