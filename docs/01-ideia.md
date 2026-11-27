@@ -6,7 +6,7 @@
 
 - **Tentativas ilimitadas**: não existe derrota. O jogo termina quando o jogador acerta.
 - **Pontuação**: número de chutes até acertar. Quanto menos, melhor.
-- **Uma molécula por dia**: a mesma para todos os jogadores, trocada à meia-noite (horário local do servidor ou UTC, a definir).
+- **Uma molécula por dia**: a mesma para todos os jogadores, trocada à meia-noite no calendário local do jogador (como no Wordle).
 - **Sem cadastro**: progresso e estatísticas ficam no navegador (`localStorage`).
 
 ## Público-alvo
@@ -83,6 +83,6 @@ Fontes dos dados: PubChem (massa molar, fórmula, SMILES), Wikipedia (uso, estad
 ## Perguntas abertas
 
 - Nome definitivo do jogo e domínio.
-- Fuso horário da troca diária (UTC vs. Brasília).
+- ~~Fuso horário da troca diária~~ Decidido: meia-noite local do jogador.
 - Se a massa molar deve ser comparada com tolerância (amarelo) ou só com setas.
 - Quantas dicas e em quais limiares (os valores acima são ponto de partida).

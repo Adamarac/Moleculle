@@ -24,12 +24,12 @@ Fases curtas, cada uma terminando com algo jogável ou verificável. Estimativas
 
 ## Fase 2 — Motor do jogo (2 dias)
 
-- [ ] `types.ts`, `compare.ts` com todas as regras de atributo.
-- [ ] `daily.ts`: índice do dia e molécula do dia.
-- [ ] `hints.ts`: limiares de dicas.
-- [ ] `search.ts`: normalização e busca por nome/sinônimo.
-- [ ] `share.ts`: texto de compartilhamento.
-- [ ] Testes unitários cobrindo cada regra de comparação e casos de borda (massa igual, conjuntos disjuntos, mudança de dia).
+- [x] `types.ts`, `compare.ts` com todas as regras de atributo.
+- [x] `daily.ts`: índice do dia e molécula do dia.
+- [x] `hints.ts`: limiares de dicas.
+- [x] `search.ts`: normalização e busca por nome/sinônimo.
+- [x] `share.ts`: texto de compartilhamento.
+- [x] Testes unitários cobrindo cada regra de comparação e casos de borda (massa igual, conjuntos disjuntos, mudança de dia).
 
 **Pronto quando**: cobertura de testes do `game/` acima de 90% e todas as regras documentadas batem com [01-ideia.md](01-ideia.md).
 

@@ -121,7 +121,7 @@ interface SavedState {
 
 ### Molécula do dia
 
-1. `dayIndex = floor((hoje − DATA_INICIAL) / 1 dia)` com datas em UTC (ou no fuso escolhido).
+1. `dayIndex = floor((hoje − DATA_INICIAL) / 1 dia)` usando o dia do calendário local do jogador.
 2. Uma permutação fixa da lista de moléculas é gerada uma vez com um PRNG semeado (ex.: `mulberry32` com semente constante) e embutida no build como `order.json`. A molécula do dia é `order[dayIndex % order.length]`.
 3. Usar uma permutação pré-calculada, e não um sorteio por dia, garante que **nenhuma molécula repete** antes de a lista toda ser percorrida.
 4. Opcional: balancear por `difficulty`, intercalando níveis na permutação.
