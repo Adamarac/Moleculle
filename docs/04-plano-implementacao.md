@@ -35,15 +35,15 @@ Fases curtas, cada uma terminando com algo jogável ou verificável. Estimativas
 
 ## Fase 3 — Interface do Modo Clássico (3–4 dias)
 
-- [ ] Layout base com cabeçalho, número do dia e tema escuro/claro.
-- [ ] `SearchBox` com autocomplete, navegação por teclado e exclusão de moléculas já chutadas.
-- [ ] `GuessRow` com um quadradinho por atributo, cores, setas e animação de flip.
-- [ ] Cabeçalho da grade explicando cada coluna (tooltip).
-- [ ] `HintPanel` liberando dicas conforme o número de chutes.
-- [ ] `WinDialog` com estrutura desenhada (SmilesDrawer), descrição, link PubChem e botão compartilhar.
-- [ ] Persistência em `localStorage`: recarregar a página mantém a partida do dia.
-- [ ] `StatsDialog` e contador para a próxima molécula.
-- [ ] Responsivo para celular (grade com scroll horizontal ou colunas compactas).
+- [x] Layout base com cabeçalho e número do dia (só tema escuro por enquanto).
+- [x] `SearchBox` com autocomplete, navegação por teclado e exclusão de moléculas já chutadas.
+- [x] `GuessRow` com um quadradinho por atributo, cores, setas e animação de flip.
+- [x] Cabeçalho da grade explicando cada coluna (tooltip).
+- [x] `HintPanel` liberando dicas conforme o número de chutes.
+- [x] `WinDialog` com estrutura desenhada (SmilesDrawer), descrição, link PubChem e botão compartilhar.
+- [x] Persistência em `localStorage`: recarregar a página mantém a partida do dia.
+- [x] `StatsDialog` e contador para a próxima molécula.
+- [x] Responsivo para celular (grade com scroll horizontal ou colunas compactas).
 
 **Pronto quando**: uma partida completa pode ser jogada em desktop e celular, e o resultado pode ser compartilhado.
 
