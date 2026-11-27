@@ -1,0 +1,1359 @@
+[
+  {
+    "id": "agua",
+    "name": "Água",
+    "synonyms": [
+      "water",
+      "óxido de hidrogênio",
+      "H2O"
+    ],
+    "formula": "H2O",
+    "pubchemCid": 962,
+    "classification": "inorganica",
+    "functionalClasses": [
+      "oxido"
+    ],
+    "state25C": "liquido",
+    "polarity": "polar",
+    "acidBase": "neutro",
+    "uses": [
+      "biologico",
+      "alimento",
+      "industria",
+      "limpeza"
+    ],
+    "description": "O solvente universal; cobre a maior parte do planeta e compõe a maior parte do corpo humano.",
+    "difficulty": 1,
+    "molarMass": 18.015,
+    "smiles": "O",
+    "elements": [
+      "H",
+      "O"
+    ],
+    "atomCount": 3
+  },
+  {
+    "id": "dioxido-de-carbono",
+    "name": "Dióxido de carbono",
+    "synonyms": [
+      "gás carbônico",
+      "carbon dioxide",
+      "CO2"
+    ],
+    "formula": "CO2",
+    "pubchemCid": 280,
+    "classification": "inorganica",
+    "functionalClasses": [
+      "oxido"
+    ],
+    "state25C": "gas",
+    "polarity": "apolar",
+    "acidBase": "acido",
+    "uses": [
+      "industria",
+      "alimento",
+      "biologico"
+    ],
+    "description": "Gás que exalamos na respiração e que dá as bolhas do refrigerante.",
+    "difficulty": 1,
+    "notes": "Ácido porque forma ácido carbônico em água.",
+    "molarMass": 44.009,
+    "smiles": "C(=O)=O",
+    "elements": [
+      "C",
+      "O"
+    ],
+    "atomCount": 3
+  },
+  {
+    "id": "oxigenio",
+    "name": "Oxigênio",
+    "synonyms": [
+      "gás oxigênio",
+      "oxygen",
+      "O2"
+    ],
+    "formula": "O2",
+    "pubchemCid": 977,
+    "classification": "inorganica",
+    "functionalClasses": [
+      "substancia-simples"
+    ],
+    "state25C": "gas",
+    "polarity": "apolar",
+    "acidBase": "nao-se-aplica",
+    "uses": [
+      "biologico",
+      "medicamento",
+      "industria"
+    ],
+    "description": "Cerca de um quinto do ar; indispensável para a respiração e para a combustão.",
+    "difficulty": 1,
+    "molarMass": 31.999,
+    "smiles": "O=O",
+    "elements": [
+      "O"
+    ],
+    "atomCount": 2
+  },
+  {
+    "id": "nitrogenio",
+    "name": "Nitrogênio",
+    "synonyms": [
+      "gás nitrogênio",
+      "azoto",
+      "nitrogen",
+      "N2"
+    ],
+    "formula": "N2",
+    "pubchemCid": 947,
+    "classification": "inorganica",
+    "functionalClasses": [
+      "substancia-simples"
+    ],
+    "state25C": "gas",
+    "polarity": "apolar",
+    "acidBase": "nao-se-aplica",
+    "uses": [
+      "industria",
+      "alimento"
+    ],
+    "description": "Quase quatro quintos do ar; pouco reativo, usado para conservar alimentos embalados.",
+    "difficulty": 1,
+    "molarMass": 28.014,
+    "smiles": "N#N",
+    "elements": [
+      "N"
+    ],
+    "atomCount": 2
+  },
+  {
+    "id": "hidrogenio",
+    "name": "Hidrogênio",
+    "synonyms": [
+      "gás hidrogênio",
+      "hydrogen",
+      "H2"
+    ],
+    "formula": "H2",
+    "pubchemCid": 783,
+    "classification": "inorganica",
+    "functionalClasses": [
+      "substancia-simples"
+    ],
+    "state25C": "gas",
+    "polarity": "apolar",
+    "acidBase": "nao-se-aplica",
+    "uses": [
+      "combustivel",
+      "industria"
+    ],
+    "description": "O gás mais leve que existe; combustível de foguetes e de células a combustível.",
+    "difficulty": 1,
+    "molarMass": 2.016,
+    "smiles": "[HH]",
+    "elements": [
+      "H"
+    ],
+    "atomCount": 2
+  },
+  {
+    "id": "ozonio",
+    "name": "Ozônio",
+    "synonyms": [
+      "ozone",
+      "O3"
+    ],
+    "formula": "O3",
+    "pubchemCid": 24823,
+    "classification": "inorganica",
+    "functionalClasses": [
+      "substancia-simples"
+    ],
+    "state25C": "gas",
+    "polarity": "polar",
+    "acidBase": "nao-se-aplica",
+    "uses": [
+      "limpeza",
+      "industria"
+    ],
+    "description": "Forma uma camada na atmosfera que nos protege dos raios ultravioleta.",
+    "difficulty": 2,
+    "molarMass": 47.998,
+    "smiles": "[O-][O+]=O",
+    "elements": [
+      "O"
+    ],
+    "atomCount": 3
+  },
+  {
+    "id": "cloro",
+    "name": "Cloro",
+    "synonyms": [
+      "gás cloro",
+      "chlorine",
+      "Cl2"
+    ],
+    "formula": "Cl2",
+    "pubchemCid": 24526,
+    "classification": "inorganica",
+    "functionalClasses": [
+      "substancia-simples"
+    ],
+    "state25C": "gas",
+    "polarity": "apolar",
+    "acidBase": "nao-se-aplica",
+    "uses": [
+      "limpeza",
+      "industria"
+    ],
+    "description": "Gás amarelo-esverdeado usado para tratar a água de piscinas e de abastecimento.",
+    "difficulty": 2,
+    "molarMass": 70.9,
+    "smiles": "ClCl",
+    "elements": [
+      "Cl"
+    ],
+    "atomCount": 2
+  },
+  {
+    "id": "monoxido-de-carbono",
+    "name": "Monóxido de carbono",
+    "synonyms": [
+      "carbon monoxide",
+      "CO"
+    ],
+    "formula": "CO",
+    "pubchemCid": 281,
+    "classification": "inorganica",
+    "functionalClasses": [
+      "oxido"
+    ],
+    "state25C": "gas",
+    "polarity": "polar",
+    "acidBase": "nao-se-aplica",
+    "uses": [
+      "industria"
+    ],
+    "description": "Gás tóxico, sem cor e sem cheiro, produzido em queimas incompletas.",
+    "difficulty": 2,
+    "molarMass": 28.01,
+    "smiles": "[C-]#[O+]",
+    "elements": [
+      "C",
+      "O"
+    ],
+    "atomCount": 2
+  },
+  {
+    "id": "amonia",
+    "name": "Amônia",
+    "synonyms": [
+      "amoníaco",
+      "ammonia",
+      "NH3"
+    ],
+    "formula": "NH3",
+    "pubchemCid": 222,
+    "classification": "inorganica",
+    "functionalClasses": [
+      "base"
+    ],
+    "state25C": "gas",
+    "polarity": "polar",
+    "acidBase": "basico",
+    "uses": [
+      "limpeza",
+      "industria",
+      "agricultura"
+    ],
+    "description": "Gás de cheiro forte, base de fertilizantes e de produtos de limpeza.",
+    "difficulty": 1,
+    "molarMass": 17.031,
+    "smiles": "N",
+    "elements": [
+      "H",
+      "N"
+    ],
+    "atomCount": 4
+  },
+  {
+    "id": "acido-cloridrico",
+    "name": "Ácido clorídrico",
+    "synonyms": [
+      "cloreto de hidrogênio",
+      "ácido muriático",
+      "hydrochloric acid",
+      "HCl"
+    ],
+    "formula": "HCl",
+    "pubchemCid": 313,
+    "classification": "inorganica",
+    "functionalClasses": [
+      "acido"
+    ],
+    "state25C": "gas",
+    "polarity": "polar",
+    "acidBase": "acido",
+    "uses": [
+      "industria",
+      "limpeza",
+      "biologico"
+    ],
+    "description": "O ácido do suco gástrico; na forma pura é um gás.",
+    "difficulty": 1,
+    "notes": "Estado \"gas\" se refere ao cloreto de hidrogênio puro; a solução aquosa é o ácido clorídrico.",
+    "molarMass": 36.46,
+    "smiles": "Cl",
+    "elements": [
+      "Cl",
+      "H"
+    ],
+    "atomCount": 2
+  },
+  {
+    "id": "acido-sulfurico",
+    "name": "Ácido sulfúrico",
+    "synonyms": [
+      "sulfuric acid",
+      "H2SO4"
+    ],
+    "formula": "H2SO4",
+    "pubchemCid": 1118,
+    "classification": "inorganica",
+    "functionalClasses": [
+      "acido"
+    ],
+    "state25C": "liquido",
+    "polarity": "polar",
+    "acidBase": "acido",
+    "uses": [
+      "industria"
+    ],
+    "description": "O produto químico mais fabricado no mundo; está em baterias de carro.",
+    "difficulty": 1,
+    "molarMass": 98.08,
+    "smiles": "OS(=O)(=O)O",
+    "elements": [
+      "H",
+      "O",
+      "S"
+    ],
+    "atomCount": 7
+  },
+  {
+    "id": "hidroxido-de-sodio",
+    "name": "Hidróxido de sódio",
+    "synonyms": [
+      "soda cáustica",
+      "sodium hydroxide",
+      "NaOH"
+    ],
+    "formula": "NaOH",
+    "pubchemCid": 14798,
+    "classification": "inorganica",
+    "functionalClasses": [
+      "base"
+    ],
+    "state25C": "solido",
+    "polarity": "ionico",
+    "acidBase": "basico",
+    "uses": [
+      "limpeza",
+      "industria"
+    ],
+    "description": "A soda cáustica, usada para fazer sabão e desentupir canos.",
+    "difficulty": 1,
+    "molarMass": 39.997,
+    "smiles": "[OH-].[Na+]",
+    "elements": [
+      "H",
+      "Na",
+      "O"
+    ],
+    "atomCount": 3
+  },
+  {
+    "id": "cloreto-de-sodio",
+    "name": "Cloreto de sódio",
+    "synonyms": [
+      "sal de cozinha",
+      "sal",
+      "sodium chloride",
+      "NaCl"
+    ],
+    "formula": "NaCl",
+    "pubchemCid": 5234,
+    "classification": "inorganica",
+    "functionalClasses": [
+      "sal"
+    ],
+    "state25C": "solido",
+    "polarity": "ionico",
+    "acidBase": "neutro",
+    "uses": [
+      "alimento",
+      "industria"
+    ],
+    "description": "O sal de cozinha.",
+    "difficulty": 1,
+    "molarMass": 58.44,
+    "smiles": "[Na+].[Cl-]",
+    "elements": [
+      "Cl",
+      "Na"
+    ],
+    "atomCount": 2
+  },
+  {
+    "id": "bicarbonato-de-sodio",
+    "name": "Bicarbonato de sódio",
+    "synonyms": [
+      "hidrogenocarbonato de sódio",
+      "sodium bicarbonate",
+      "NaHCO3"
+    ],
+    "formula": "NaHCO3",
+    "pubchemCid": 516892,
+    "classification": "inorganica",
+    "functionalClasses": [
+      "sal"
+    ],
+    "state25C": "solido",
+    "polarity": "ionico",
+    "acidBase": "basico",
+    "uses": [
+      "alimento",
+      "limpeza",
+      "medicamento"
+    ],
+    "description": "Faz o bolo crescer e alivia a azia.",
+    "difficulty": 1,
+    "molarMass": 84.007,
+    "smiles": "C(=O)(O)[O-].[Na+]",
+    "elements": [
+      "C",
+      "H",
+      "Na",
+      "O"
+    ],
+    "atomCount": 6
+  },
+  {
+    "id": "carbonato-de-calcio",
+    "name": "Carbonato de cálcio",
+    "synonyms": [
+      "calcário",
+      "calcium carbonate",
+      "CaCO3"
+    ],
+    "formula": "CaCO3",
+    "pubchemCid": 10112,
+    "classification": "inorganica",
+    "functionalClasses": [
+      "sal"
+    ],
+    "state25C": "solido",
+    "polarity": "ionico",
+    "acidBase": "basico",
+    "uses": [
+      "industria",
+      "medicamento",
+      "biologico"
+    ],
+    "description": "Forma o calcário, o mármore, as conchas e a casca dos ovos.",
+    "difficulty": 2,
+    "molarMass": 100.09,
+    "smiles": "C(=O)([O-])[O-].[Ca+2]",
+    "elements": [
+      "C",
+      "Ca",
+      "O"
+    ],
+    "atomCount": 5
+  },
+  {
+    "id": "peroxido-de-hidrogenio",
+    "name": "Peróxido de hidrogênio",
+    "synonyms": [
+      "água oxigenada",
+      "hydrogen peroxide",
+      "H2O2"
+    ],
+    "formula": "H2O2",
+    "pubchemCid": 784,
+    "classification": "inorganica",
+    "functionalClasses": [
+      "peroxido"
+    ],
+    "state25C": "liquido",
+    "polarity": "polar",
+    "acidBase": "acido",
+    "uses": [
+      "limpeza",
+      "medicamento",
+      "industria"
+    ],
+    "description": "A água oxigenada, que clareia cabelos e limpa ferimentos.",
+    "difficulty": 1,
+    "notes": "Ácido fraco (pKa 11,6).",
+    "molarMass": 34.015,
+    "smiles": "OO",
+    "elements": [
+      "H",
+      "O"
+    ],
+    "atomCount": 4
+  },
+  {
+    "id": "metano",
+    "name": "Metano",
+    "synonyms": [
+      "gás natural",
+      "methane",
+      "CH4"
+    ],
+    "formula": "CH4",
+    "pubchemCid": 297,
+    "classification": "organica",
+    "functionalClasses": [
+      "hidrocarboneto",
+      "alcano"
+    ],
+    "state25C": "gas",
+    "polarity": "apolar",
+    "acidBase": "neutro",
+    "uses": [
+      "combustivel"
+    ],
+    "description": "O hidrocarboneto mais simples e principal componente do gás natural.",
+    "difficulty": 1,
+    "molarMass": 16.043,
+    "smiles": "C",
+    "elements": [
+      "C",
+      "H"
+    ],
+    "atomCount": 5
+  },
+  {
+    "id": "etileno",
+    "name": "Etileno",
+    "synonyms": [
+      "eteno",
+      "ethylene",
+      "C2H4"
+    ],
+    "formula": "C2H4",
+    "pubchemCid": 6325,
+    "classification": "organica",
+    "functionalClasses": [
+      "hidrocarboneto",
+      "alceno"
+    ],
+    "state25C": "gas",
+    "polarity": "apolar",
+    "acidBase": "neutro",
+    "uses": [
+      "industria",
+      "agricultura"
+    ],
+    "description": "Matéria-prima do plástico mais produzido do mundo e hormônio que amadurece frutas.",
+    "difficulty": 2,
+    "molarMass": 28.05,
+    "smiles": "C=C",
+    "elements": [
+      "C",
+      "H"
+    ],
+    "atomCount": 6
+  },
+  {
+    "id": "propano",
+    "name": "Propano",
+    "synonyms": [
+      "propane",
+      "C3H8"
+    ],
+    "formula": "C3H8",
+    "pubchemCid": 6334,
+    "classification": "organica",
+    "functionalClasses": [
+      "hidrocarboneto",
+      "alcano"
+    ],
+    "state25C": "gas",
+    "polarity": "apolar",
+    "acidBase": "neutro",
+    "uses": [
+      "combustivel"
+    ],
+    "description": "Um dos gases do botijão de cozinha.",
+    "difficulty": 2,
+    "molarMass": 44.1,
+    "smiles": "CCC",
+    "elements": [
+      "C",
+      "H"
+    ],
+    "atomCount": 11
+  },
+  {
+    "id": "butano",
+    "name": "Butano",
+    "synonyms": [
+      "butane",
+      "C4H10"
+    ],
+    "formula": "C4H10",
+    "pubchemCid": 7843,
+    "classification": "organica",
+    "functionalClasses": [
+      "hidrocarboneto",
+      "alcano"
+    ],
+    "state25C": "gas",
+    "polarity": "apolar",
+    "acidBase": "neutro",
+    "uses": [
+      "combustivel"
+    ],
+    "description": "O gás dos isqueiros e, junto com o propano, do botijão de cozinha.",
+    "difficulty": 2,
+    "molarMass": 58.12,
+    "smiles": "CCCC",
+    "elements": [
+      "C",
+      "H"
+    ],
+    "atomCount": 14
+  },
+  {
+    "id": "benzeno",
+    "name": "Benzeno",
+    "synonyms": [
+      "benzene",
+      "C6H6"
+    ],
+    "formula": "C6H6",
+    "pubchemCid": 241,
+    "classification": "organica",
+    "functionalClasses": [
+      "hidrocarboneto",
+      "aromatico"
+    ],
+    "state25C": "liquido",
+    "polarity": "apolar",
+    "acidBase": "neutro",
+    "uses": [
+      "industria"
+    ],
+    "description": "O anel de seis carbonos que dá nome aos compostos aromáticos.",
+    "difficulty": 1,
+    "molarMass": 78.11,
+    "smiles": "C1=CC=CC=C1",
+    "elements": [
+      "C",
+      "H"
+    ],
+    "atomCount": 12
+  },
+  {
+    "id": "metanol",
+    "name": "Metanol",
+    "synonyms": [
+      "álcool metílico",
+      "álcool de madeira",
+      "methanol",
+      "CH3OH"
+    ],
+    "formula": "CH4O",
+    "pubchemCid": 887,
+    "classification": "organica",
+    "functionalClasses": [
+      "alcool"
+    ],
+    "state25C": "liquido",
+    "polarity": "polar",
+    "acidBase": "neutro",
+    "uses": [
+      "combustivel",
+      "industria"
+    ],
+    "description": "O álcool mais simples; tóxico, pode causar cegueira se ingerido.",
+    "difficulty": 2,
+    "molarMass": 32.042,
+    "smiles": "CO",
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "atomCount": 6
+  },
+  {
+    "id": "etanol",
+    "name": "Etanol",
+    "synonyms": [
+      "álcool etílico",
+      "álcool",
+      "ethanol",
+      "C2H5OH"
+    ],
+    "formula": "C2H6O",
+    "pubchemCid": 702,
+    "classification": "organica",
+    "functionalClasses": [
+      "alcool"
+    ],
+    "state25C": "liquido",
+    "polarity": "polar",
+    "acidBase": "neutro",
+    "uses": [
+      "combustivel",
+      "alimento",
+      "limpeza",
+      "medicamento"
+    ],
+    "description": "O álcool das bebidas e do combustível dos carros.",
+    "difficulty": 1,
+    "molarMass": 46.07,
+    "smiles": "CCO",
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "atomCount": 9
+  },
+  {
+    "id": "formaldeido",
+    "name": "Formaldeído",
+    "synonyms": [
+      "metanal",
+      "formol",
+      "formaldehyde",
+      "CH2O"
+    ],
+    "formula": "CH2O",
+    "pubchemCid": 712,
+    "classification": "organica",
+    "functionalClasses": [
+      "aldeido"
+    ],
+    "state25C": "gas",
+    "polarity": "polar",
+    "acidBase": "neutro",
+    "uses": [
+      "industria"
+    ],
+    "description": "Em solução aquosa é o formol, usado para conservar peças biológicas.",
+    "difficulty": 2,
+    "molarMass": 30.026,
+    "smiles": "C=O",
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "atomCount": 4
+  },
+  {
+    "id": "acetona",
+    "name": "Acetona",
+    "synonyms": [
+      "propanona",
+      "acetone",
+      "C3H6O"
+    ],
+    "formula": "C3H6O",
+    "pubchemCid": 180,
+    "classification": "organica",
+    "functionalClasses": [
+      "cetona"
+    ],
+    "state25C": "liquido",
+    "polarity": "polar",
+    "acidBase": "neutro",
+    "uses": [
+      "limpeza",
+      "industria"
+    ],
+    "description": "O removedor de esmalte.",
+    "difficulty": 1,
+    "molarMass": 58.08,
+    "smiles": "CC(=O)C",
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "atomCount": 10
+  },
+  {
+    "id": "acido-acetico",
+    "name": "Ácido acético",
+    "synonyms": [
+      "ácido etanoico",
+      "vinagre",
+      "acetic acid",
+      "CH3COOH"
+    ],
+    "formula": "C2H4O2",
+    "pubchemCid": 176,
+    "classification": "organica",
+    "functionalClasses": [
+      "acido-carboxilico"
+    ],
+    "state25C": "liquido",
+    "polarity": "polar",
+    "acidBase": "acido",
+    "uses": [
+      "alimento",
+      "industria",
+      "limpeza"
+    ],
+    "description": "O ácido do vinagre.",
+    "difficulty": 1,
+    "molarMass": 60.05,
+    "smiles": "CC(=O)O",
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "atomCount": 8
+  },
+  {
+    "id": "acido-citrico",
+    "name": "Ácido cítrico",
+    "synonyms": [
+      "citric acid",
+      "C6H8O7"
+    ],
+    "formula": "C6H8O7",
+    "pubchemCid": 311,
+    "classification": "organica",
+    "functionalClasses": [
+      "acido-carboxilico",
+      "alcool"
+    ],
+    "state25C": "solido",
+    "polarity": "polar",
+    "acidBase": "acido",
+    "uses": [
+      "alimento",
+      "limpeza"
+    ],
+    "description": "O ácido do limão e da laranja; acidulante em refrigerantes e balas.",
+    "difficulty": 2,
+    "molarMass": 192.12,
+    "smiles": "C(C(=O)O)C(CC(=O)O)(C(=O)O)O",
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "atomCount": 21
+  },
+  {
+    "id": "ureia",
+    "name": "Ureia",
+    "synonyms": [
+      "carbamida",
+      "urea",
+      "CH4N2O"
+    ],
+    "formula": "CH4N2O",
+    "pubchemCid": 1176,
+    "classification": "organica",
+    "functionalClasses": [
+      "amida"
+    ],
+    "state25C": "solido",
+    "polarity": "polar",
+    "acidBase": "neutro",
+    "uses": [
+      "biologico",
+      "agricultura",
+      "industria"
+    ],
+    "description": "Como o corpo elimina nitrogênio na urina; também é um fertilizante muito usado.",
+    "difficulty": 2,
+    "molarMass": 60.056,
+    "smiles": "C(=O)(N)N",
+    "elements": [
+      "C",
+      "H",
+      "N",
+      "O"
+    ],
+    "atomCount": 8
+  },
+  {
+    "id": "glicina",
+    "name": "Glicina",
+    "synonyms": [
+      "glycine",
+      "C2H5NO2"
+    ],
+    "formula": "C2H5NO2",
+    "pubchemCid": 750,
+    "classification": "organica",
+    "functionalClasses": [
+      "aminoacido"
+    ],
+    "state25C": "solido",
+    "polarity": "polar",
+    "acidBase": "neutro",
+    "uses": [
+      "biologico",
+      "alimento"
+    ],
+    "description": "O aminoácido mais simples, sem carbono quiral.",
+    "difficulty": 2,
+    "molarMass": 75.07,
+    "smiles": "C(C(=O)O)N",
+    "elements": [
+      "C",
+      "H",
+      "N",
+      "O"
+    ],
+    "atomCount": 10
+  },
+  {
+    "id": "glicose",
+    "name": "Glicose",
+    "synonyms": [
+      "dextrose",
+      "glucose",
+      "C6H12O6"
+    ],
+    "formula": "C6H12O6",
+    "pubchemCid": 5793,
+    "classification": "organica",
+    "functionalClasses": [
+      "carboidrato"
+    ],
+    "state25C": "solido",
+    "polarity": "polar",
+    "acidBase": "neutro",
+    "uses": [
+      "alimento",
+      "biologico",
+      "medicamento"
+    ],
+    "description": "O açúcar do sangue, combustível das células.",
+    "difficulty": 1,
+    "molarMass": 180.16,
+    "smiles": "C([C@@H]1[C@H]([C@@H]([C@H](C(O1)O)O)O)O)O",
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "atomCount": 24
+  },
+  {
+    "id": "frutose",
+    "name": "Frutose",
+    "synonyms": [
+      "levulose",
+      "açúcar das frutas",
+      "fructose"
+    ],
+    "formula": "C6H12O6",
+    "pubchemCid": 5984,
+    "classification": "organica",
+    "functionalClasses": [
+      "carboidrato"
+    ],
+    "state25C": "solido",
+    "polarity": "polar",
+    "acidBase": "neutro",
+    "uses": [
+      "alimento",
+      "biologico"
+    ],
+    "description": "O açúcar das frutas e do mel, mais doce que a glicose.",
+    "difficulty": 2,
+    "molarMass": 180.16,
+    "smiles": "C([C@H]([C@H]([C@@H](C(=O)CO)O)O)O)O",
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "atomCount": 24
+  },
+  {
+    "id": "sacarose",
+    "name": "Sacarose",
+    "synonyms": [
+      "açúcar",
+      "açúcar de mesa",
+      "sucrose",
+      "C12H22O11"
+    ],
+    "formula": "C12H22O11",
+    "pubchemCid": 5988,
+    "classification": "organica",
+    "functionalClasses": [
+      "carboidrato"
+    ],
+    "state25C": "solido",
+    "polarity": "polar",
+    "acidBase": "neutro",
+    "uses": [
+      "alimento"
+    ],
+    "description": "O açúcar de mesa, extraído da cana e da beterraba.",
+    "difficulty": 1,
+    "molarMass": 342.3,
+    "smiles": "C([C@@H]1[C@H]([C@@H]([C@H]([C@H](O1)O[C@]2([C@H]([C@@H]([C@H](O2)CO)O)O)CO)O)O)O)O",
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "atomCount": 45
+  },
+  {
+    "id": "acido-ascorbico",
+    "name": "Ácido ascórbico",
+    "synonyms": [
+      "vitamina C",
+      "ascorbic acid",
+      "C6H8O6"
+    ],
+    "formula": "C6H8O6",
+    "pubchemCid": 54670067,
+    "classification": "organica",
+    "functionalClasses": [
+      "vitamina",
+      "alcool"
+    ],
+    "state25C": "solido",
+    "polarity": "polar",
+    "acidBase": "acido",
+    "uses": [
+      "alimento",
+      "medicamento",
+      "biologico"
+    ],
+    "description": "A vitamina C, cuja falta causa escorbuto.",
+    "difficulty": 1,
+    "molarMass": 176.12,
+    "smiles": "C([C@@H]([C@@H]1C(=C(C(=O)O1)O)O)O)O",
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "atomCount": 20
+  },
+  {
+    "id": "cafeina",
+    "name": "Cafeína",
+    "synonyms": [
+      "caffeine",
+      "guaranina",
+      "teína",
+      "C8H10N4O2"
+    ],
+    "formula": "C8H10N4O2",
+    "pubchemCid": 2519,
+    "classification": "organica",
+    "functionalClasses": [
+      "alcaloide",
+      "amida",
+      "amina"
+    ],
+    "state25C": "solido",
+    "polarity": "polar",
+    "acidBase": "basico",
+    "uses": [
+      "alimento",
+      "medicamento",
+      "biologico"
+    ],
+    "description": "O estimulante do café, do chá e do guaraná.",
+    "difficulty": 1,
+    "molarMass": 194.19,
+    "smiles": "CN1C=NC2=C1C(=O)N(C(=O)N2C)C",
+    "elements": [
+      "C",
+      "H",
+      "N",
+      "O"
+    ],
+    "atomCount": 24
+  },
+  {
+    "id": "nicotina",
+    "name": "Nicotina",
+    "synonyms": [
+      "nicotine",
+      "C10H14N2"
+    ],
+    "formula": "C10H14N2",
+    "pubchemCid": 89594,
+    "classification": "organica",
+    "functionalClasses": [
+      "alcaloide",
+      "amina"
+    ],
+    "state25C": "liquido",
+    "polarity": "polar",
+    "acidBase": "basico",
+    "uses": [
+      "biologico",
+      "agricultura",
+      "medicamento"
+    ],
+    "description": "O alcaloide do tabaco que causa dependência.",
+    "difficulty": 2,
+    "molarMass": 162.23,
+    "smiles": "CN1CCC[C@H]1C2=CN=CC=C2",
+    "elements": [
+      "C",
+      "H",
+      "N"
+    ],
+    "atomCount": 26
+  },
+  {
+    "id": "aspirina",
+    "name": "Aspirina",
+    "synonyms": [
+      "ácido acetilsalicílico",
+      "AAS",
+      "aspirin",
+      "C9H8O4"
+    ],
+    "formula": "C9H8O4",
+    "pubchemCid": 2244,
+    "classification": "organica",
+    "functionalClasses": [
+      "acido-carboxilico",
+      "ester",
+      "aromatico"
+    ],
+    "state25C": "solido",
+    "polarity": "polar",
+    "acidBase": "acido",
+    "uses": [
+      "medicamento"
+    ],
+    "description": "Analgésico centenário que também afina o sangue.",
+    "difficulty": 1,
+    "molarMass": 180.16,
+    "smiles": "CC(=O)OC1=CC=CC=C1C(=O)O",
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "atomCount": 21
+  },
+  {
+    "id": "paracetamol",
+    "name": "Paracetamol",
+    "synonyms": [
+      "acetaminofeno",
+      "acetaminophen",
+      "C8H9NO2"
+    ],
+    "formula": "C8H9NO2",
+    "pubchemCid": 1983,
+    "classification": "organica",
+    "functionalClasses": [
+      "amida",
+      "fenol",
+      "aromatico"
+    ],
+    "state25C": "solido",
+    "polarity": "polar",
+    "acidBase": "neutro",
+    "uses": [
+      "medicamento"
+    ],
+    "description": "Analgésico e antitérmico dos mais vendidos no mundo.",
+    "difficulty": 1,
+    "notes": "Fenol muito fraco (pKa 9,5); tratado como neutro.",
+    "molarMass": 151.16,
+    "smiles": "CC(=O)NC1=CC=C(C=C1)O",
+    "elements": [
+      "C",
+      "H",
+      "N",
+      "O"
+    ],
+    "atomCount": 20
+  },
+  {
+    "id": "ibuprofeno",
+    "name": "Ibuprofeno",
+    "synonyms": [
+      "ibuprofen",
+      "C13H18O2"
+    ],
+    "formula": "C13H18O2",
+    "pubchemCid": 3672,
+    "classification": "organica",
+    "functionalClasses": [
+      "acido-carboxilico",
+      "aromatico"
+    ],
+    "state25C": "solido",
+    "polarity": "apolar",
+    "acidBase": "acido",
+    "uses": [
+      "medicamento"
+    ],
+    "description": "Anti-inflamatório comum contra dor e febre.",
+    "difficulty": 2,
+    "notes": "Pouco solúvel em água; cadeia carbônica grande domina.",
+    "molarMass": 206.28,
+    "smiles": "CC(C)CC1=CC=C(C=C1)C(C)C(=O)O",
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "atomCount": 33
+  },
+  {
+    "id": "adrenalina",
+    "name": "Adrenalina",
+    "synonyms": [
+      "epinefrina",
+      "epinephrine",
+      "adrenaline",
+      "C9H13NO3"
+    ],
+    "formula": "C9H13NO3",
+    "pubchemCid": 5816,
+    "classification": "organica",
+    "functionalClasses": [
+      "amina",
+      "fenol",
+      "alcool"
+    ],
+    "state25C": "solido",
+    "polarity": "polar",
+    "acidBase": "basico",
+    "uses": [
+      "biologico",
+      "medicamento"
+    ],
+    "description": "O hormônio do susto, que acelera o coração.",
+    "difficulty": 2,
+    "molarMass": 183.2,
+    "smiles": "CNC[C@@H](C1=CC(=C(C=C1)O)O)O",
+    "elements": [
+      "C",
+      "H",
+      "N",
+      "O"
+    ],
+    "atomCount": 26
+  },
+  {
+    "id": "dopamina",
+    "name": "Dopamina",
+    "synonyms": [
+      "dopamine",
+      "C8H11NO2"
+    ],
+    "formula": "C8H11NO2",
+    "pubchemCid": 681,
+    "classification": "organica",
+    "functionalClasses": [
+      "amina",
+      "fenol"
+    ],
+    "state25C": "solido",
+    "polarity": "polar",
+    "acidBase": "basico",
+    "uses": [
+      "biologico",
+      "medicamento"
+    ],
+    "description": "Neurotransmissor ligado à recompensa e à motivação.",
+    "difficulty": 2,
+    "molarMass": 153.18,
+    "smiles": "C1=CC(=C(C=C1CCN)O)O",
+    "elements": [
+      "C",
+      "H",
+      "N",
+      "O"
+    ],
+    "atomCount": 22
+  },
+  {
+    "id": "serotonina",
+    "name": "Serotonina",
+    "synonyms": [
+      "serotonin",
+      "C10H12N2O"
+    ],
+    "formula": "C10H12N2O",
+    "pubchemCid": 5202,
+    "classification": "organica",
+    "functionalClasses": [
+      "amina",
+      "fenol"
+    ],
+    "state25C": "solido",
+    "polarity": "polar",
+    "acidBase": "basico",
+    "uses": [
+      "biologico"
+    ],
+    "description": "Neurotransmissor ligado ao humor e ao sono.",
+    "difficulty": 2,
+    "molarMass": 176.21,
+    "smiles": "C1=CC2=C(C=C1O)C(=CN2)CCN",
+    "elements": [
+      "C",
+      "H",
+      "N",
+      "O"
+    ],
+    "atomCount": 25
+  },
+  {
+    "id": "colesterol",
+    "name": "Colesterol",
+    "synonyms": [
+      "cholesterol",
+      "C27H46O"
+    ],
+    "formula": "C27H46O",
+    "pubchemCid": 5997,
+    "classification": "organica",
+    "functionalClasses": [
+      "esteroide",
+      "alcool"
+    ],
+    "state25C": "solido",
+    "polarity": "apolar",
+    "acidBase": "neutro",
+    "uses": [
+      "biologico"
+    ],
+    "description": "Esteroide das membranas celulares e precursor de hormônios.",
+    "difficulty": 3,
+    "molarMass": 386.7,
+    "smiles": "C[C@H](CCCC(C)C)[C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2CC=C4[C@@]3(CC[C@@H](C4)O)C)C",
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "atomCount": 74
+  }
+]

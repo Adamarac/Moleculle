@@ -1,0 +1,254 @@
+{
+  "176": {
+    "formula": "C2H4O2",
+    "molarMass": 60.05,
+    "smiles": "CC(=O)O",
+    "title": "Acetic Acid"
+  },
+  "180": {
+    "formula": "C3H6O",
+    "molarMass": 58.08,
+    "smiles": "CC(=O)C",
+    "title": "Acetone"
+  },
+  "222": {
+    "formula": "H3N",
+    "molarMass": 17.031,
+    "smiles": "N",
+    "title": "Ammonia"
+  },
+  "241": {
+    "formula": "C6H6",
+    "molarMass": 78.11,
+    "smiles": "C1=CC=CC=C1",
+    "title": "Benzene"
+  },
+  "280": {
+    "formula": "CO2",
+    "molarMass": 44.009,
+    "smiles": "C(=O)=O",
+    "title": "Carbon Dioxide"
+  },
+  "281": {
+    "formula": "CO",
+    "molarMass": 28.01,
+    "smiles": "[C-]#[O+]",
+    "title": "Carbon Monoxide"
+  },
+  "297": {
+    "formula": "CH4",
+    "molarMass": 16.043,
+    "smiles": "C",
+    "title": "Methane"
+  },
+  "311": {
+    "formula": "C6H8O7",
+    "molarMass": 192.12,
+    "smiles": "C(C(=O)O)C(CC(=O)O)(C(=O)O)O",
+    "title": "Citric Acid"
+  },
+  "313": {
+    "formula": "ClH",
+    "molarMass": 36.46,
+    "smiles": "Cl",
+    "title": "Hydrochloric Acid"
+  },
+  "681": {
+    "formula": "C8H11NO2",
+    "molarMass": 153.18,
+    "smiles": "C1=CC(=C(C=C1CCN)O)O",
+    "title": "Dopamine"
+  },
+  "702": {
+    "formula": "C2H6O",
+    "molarMass": 46.07,
+    "smiles": "CCO",
+    "title": "Ethanol"
+  },
+  "712": {
+    "formula": "CH2O",
+    "molarMass": 30.026,
+    "smiles": "C=O",
+    "title": "Formaldehyde"
+  },
+  "750": {
+    "formula": "C2H5NO2",
+    "molarMass": 75.07,
+    "smiles": "C(C(=O)O)N",
+    "title": "Glycine"
+  },
+  "783": {
+    "formula": "H2",
+    "molarMass": 2.016,
+    "smiles": "[HH]",
+    "title": "Hydrogen"
+  },
+  "784": {
+    "formula": "H2O2",
+    "molarMass": 34.015,
+    "smiles": "OO",
+    "title": "Hydrogen Peroxide"
+  },
+  "887": {
+    "formula": "CH4O",
+    "molarMass": 32.042,
+    "smiles": "CO",
+    "title": "Methanol"
+  },
+  "947": {
+    "formula": "N2",
+    "molarMass": 28.014,
+    "smiles": "N#N",
+    "title": "Nitrogen"
+  },
+  "962": {
+    "formula": "H2O",
+    "molarMass": 18.015,
+    "smiles": "O",
+    "title": "Water"
+  },
+  "977": {
+    "formula": "O2",
+    "molarMass": 31.999,
+    "smiles": "O=O",
+    "title": "Oxygen"
+  },
+  "1118": {
+    "formula": "H2O4S",
+    "molarMass": 98.08,
+    "smiles": "OS(=O)(=O)O",
+    "title": "Sulfuric Acid"
+  },
+  "1176": {
+    "formula": "CH4N2O",
+    "molarMass": 60.056,
+    "smiles": "C(=O)(N)N",
+    "title": "Urea"
+  },
+  "1983": {
+    "formula": "C8H9NO2",
+    "molarMass": 151.16,
+    "smiles": "CC(=O)NC1=CC=C(C=C1)O",
+    "title": "Acetaminophen"
+  },
+  "2244": {
+    "formula": "C9H8O4",
+    "molarMass": 180.16,
+    "smiles": "CC(=O)OC1=CC=CC=C1C(=O)O",
+    "title": "Aspirin"
+  },
+  "2519": {
+    "formula": "C8H10N4O2",
+    "molarMass": 194.19,
+    "smiles": "CN1C=NC2=C1C(=O)N(C(=O)N2C)C",
+    "title": "Caffeine"
+  },
+  "3672": {
+    "formula": "C13H18O2",
+    "molarMass": 206.28,
+    "smiles": "CC(C)CC1=CC=C(C=C1)C(C)C(=O)O",
+    "title": "Ibuprofen, (+-)-"
+  },
+  "5202": {
+    "formula": "C10H12N2O",
+    "molarMass": 176.21,
+    "smiles": "C1=CC2=C(C=C1O)C(=CN2)CCN",
+    "title": "Serotonin"
+  },
+  "5234": {
+    "formula": "ClNa",
+    "molarMass": 58.44,
+    "smiles": "[Na+].[Cl-]",
+    "title": "Sodium Chloride"
+  },
+  "5793": {
+    "formula": "C6H12O6",
+    "molarMass": 180.16,
+    "smiles": "C([C@@H]1[C@H]([C@@H]([C@H](C(O1)O)O)O)O)O",
+    "title": "D-Glucose"
+  },
+  "5816": {
+    "formula": "C9H13NO3",
+    "molarMass": 183.2,
+    "smiles": "CNC[C@@H](C1=CC(=C(C=C1)O)O)O",
+    "title": "Epinephrine"
+  },
+  "5984": {
+    "formula": "C6H12O6",
+    "molarMass": 180.16,
+    "smiles": "C([C@H]([C@H]([C@@H](C(=O)CO)O)O)O)O",
+    "title": "D-(-)-Fructose"
+  },
+  "5988": {
+    "formula": "C12H22O11",
+    "molarMass": 342.3,
+    "smiles": "C([C@@H]1[C@H]([C@@H]([C@H]([C@H](O1)O[C@]2([C@H]([C@@H]([C@H](O2)CO)O)O)CO)O)O)O)O",
+    "title": "Sucrose"
+  },
+  "5997": {
+    "formula": "C27H46O",
+    "molarMass": 386.7,
+    "smiles": "C[C@H](CCCC(C)C)[C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2CC=C4[C@@]3(CC[C@@H](C4)O)C)C",
+    "title": "Cholesterol"
+  },
+  "6325": {
+    "formula": "C2H4",
+    "molarMass": 28.05,
+    "smiles": "C=C",
+    "title": "Ethylene"
+  },
+  "6334": {
+    "formula": "C3H8",
+    "molarMass": 44.1,
+    "smiles": "CCC",
+    "title": "Propane"
+  },
+  "7843": {
+    "formula": "C4H10",
+    "molarMass": 58.12,
+    "smiles": "CCCC",
+    "title": "Butane"
+  },
+  "10112": {
+    "formula": "CCaO3",
+    "molarMass": 100.09,
+    "smiles": "C(=O)([O-])[O-].[Ca+2]",
+    "title": "Calcium Carbonate"
+  },
+  "14798": {
+    "formula": "HNaO",
+    "molarMass": 39.997,
+    "smiles": "[OH-].[Na+]",
+    "title": "Sodium Hydroxide"
+  },
+  "24526": {
+    "formula": "Cl2",
+    "molarMass": 70.9,
+    "smiles": "ClCl",
+    "title": "Chlorine"
+  },
+  "24823": {
+    "formula": "O3",
+    "molarMass": 47.998,
+    "smiles": "[O-][O+]=O",
+    "title": "Ozone"
+  },
+  "89594": {
+    "formula": "C10H14N2",
+    "molarMass": 162.23,
+    "smiles": "CN1CCC[C@H]1C2=CN=CC=C2",
+    "title": "Nicotine"
+  },
+  "516892": {
+    "formula": "CHNaO3",
+    "molarMass": 84.007,
+    "smiles": "C(=O)(O)[O-].[Na+]",
+    "title": "Sodium Bicarbonate"
+  },
+  "54670067": {
+    "formula": "C6H8O6",
+    "molarMass": 176.12,
+    "smiles": "C([C@@H]([C@@H]1C(=C(C(=O)O1)O)O)O)O",
+    "title": "L-Ascorbic Acid"
+  }
+}
