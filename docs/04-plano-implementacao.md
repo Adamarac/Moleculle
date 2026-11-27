@@ -4,10 +4,10 @@ Fases curtas, cada uma terminando com algo jogável ou verificável. Estimativas
 
 ## Fase 0 — Fundação (1–2 dias)
 
-- [ ] Criar repositório Git, `.gitignore`, README.
-- [ ] Inicializar projeto Vite + React + TypeScript.
-- [ ] Configurar Tailwind, ESLint, Prettier, Vitest.
-- [ ] Criar estrutura de pastas descrita em [02-arquitetura.md](02-arquitetura.md).
+- [x] Criar repositório Git, `.gitignore`, README.
+- [x] Inicializar projeto Vite + React + TypeScript.
+- [x] Configurar Tailwind, ESLint, Prettier, Vitest.
+- [x] Criar estrutura de pastas descrita em [02-arquitetura.md](02-arquitetura.md).
 - [ ] Deploy inicial na Vercel com página "em breve", para validar o pipeline cedo.
 
 **Pronto quando**: `npm run dev`, `npm test` e `npm run build` rodam sem erro e o site está acessível em uma URL.
