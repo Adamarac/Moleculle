@@ -1,0 +1,11 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-correct: #16a34a;
+  --color-partial: #ca8a04;
+  --color-wrong: #dc2626;
+}
+
+body {
+  @apply bg-slate-950 text-slate-100 antialiased;
+}
