@@ -1,5 +1,4 @@
 import { useEffect, useRef } from 'react';
-import SmilesDrawer from 'smiles-drawer';
 
 interface Props {
   smiles: string;
@@ -10,15 +9,22 @@ interface Props {
 export function MoleculeStructure({ smiles, size = 240, blur = false }: Props) {
   const ref = useRef<SVGSVGElement>(null);
 
+  // A biblioteca é pesada, então só baixa quando a primeira estrutura aparece.
   useEffect(() => {
-    const svg = ref.current;
-    if (!svg) return;
-    svg.replaceChildren();
-    try {
-      new SmilesDrawer.SmiDrawer({ width: size, height: size }).draw(smiles, svg, 'dark');
-    } catch {
-      // Sem desenho se o SMILES não for suportado; a tela continua funcionando.
-    }
+    let cancelled = false;
+    import('smiles-drawer').then(({ default: SmilesDrawer }) => {
+      const svg = ref.current;
+      if (cancelled || !svg) return;
+      svg.replaceChildren();
+      try {
+        new SmilesDrawer.SmiDrawer({ width: size, height: size }).draw(smiles, svg, 'dark');
+      } catch {
+        // Sem desenho se o SMILES não for suportado; a tela continua funcionando.
+      }
+    });
+    return () => {
+      cancelled = true;
+    };
   }, [smiles, size]);
 
   return (

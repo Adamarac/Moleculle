@@ -1,13 +1,19 @@
 @import 'tailwindcss';
 
+/* Cores escolhidas para texto branco legível (contraste acima de 4,5:1). */
 @theme {
-  --color-correct: #16a34a;
-  --color-partial: #ca8a04;
-  --color-wrong: #dc2626;
+  --color-correct: #15803d;
+  --color-partial: #a16207;
+  --color-wrong: #b91c1c;
 }
 
 body {
   @apply bg-slate-950 text-slate-100 antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid #38bdf8;
+  outline-offset: 2px;
 }
 
 /* Primeira coluna (molécula) mais larga; as nove de atributos iguais. */
@@ -28,4 +34,10 @@ body {
 
 .cell-flip {
   animation: flip 0.45s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cell-flip {
+    animation: none;
+  }
 }

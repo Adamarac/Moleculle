@@ -1,4 +1,10 @@
+import { getMolecule } from '../data/molecules';
+import { makeGuess } from '../game/compare';
+import { GuessRow } from './GuessRow';
 import { Modal } from './Modal';
+
+const example = getMolecule('agua');
+const exampleSecret = getMolecule('etanol');
 
 export function HowToPlayDialog({ open, onClose }: { open: boolean; onClose: () => void }) {
   return (
@@ -24,6 +30,23 @@ export function HowToPlayDialog({ open, onClose }: { open: boolean; onClose: () 
             valor maior ou menor que o seu chute
           </li>
         </ul>
+        <p>
+          Exemplo: se a secreta fosse <strong>{exampleSecret.name}</strong> e você chutasse{' '}
+          <strong>{example.name}</strong>:
+        </p>
+        <div className="overflow-x-auto">
+          <div className="min-w-[700px]">
+            <GuessRow
+              guess={makeGuess(example, exampleSecret)}
+              molecule={example}
+              animate={false}
+            />
+          </div>
+        </div>
+        <p>
+          Os dois são polares, líquidos e neutros. A secreta é orgânica, tem mais átomos e massa
+          maior, e compartilha H e O com a água.
+        </p>
         <p>Os chutes são ilimitados. Dicas aparecem conforme você tenta. Boa sorte!</p>
       </div>
     </Modal>

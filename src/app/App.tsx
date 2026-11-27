@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { molecules } from '../data/molecules';
 import { createSearch } from '../data/search';
+import { AboutDialog } from '../ui/AboutDialog';
 import { GuessGrid } from '../ui/GuessGrid';
 import { HintPanel } from '../ui/HintPanel';
 import { HowToPlayDialog } from '../ui/HowToPlayDialog';
@@ -14,7 +15,9 @@ const search = createSearch(molecules);
 export function App({ now }: { now?: Date }) {
   const [today] = useState(() => now ?? new Date());
   const game = useGame(today);
-  const [dialog, setDialog] = useState<'win' | 'stats' | 'help' | null>(game.won ? 'win' : null);
+  const [dialog, setDialog] = useState<'win' | 'stats' | 'help' | 'about' | null>(
+    game.won ? 'win' : null,
+  );
 
   const searchAvailable = (query: string) => search(query, game.guessedIds);
 
@@ -63,6 +66,12 @@ export function App({ now }: { now?: Date }) {
 
       <GuessGrid guesses={game.guesses} />
 
+      <footer className="mt-auto pt-6 text-sm text-slate-500">
+        <button type="button" onClick={() => setDialog('about')} className="hover:text-slate-300">
+          Sobre
+        </button>
+      </footer>
+
       <WinDialog
         open={dialog === 'win'}
         onClose={() => setDialog(null)}
@@ -73,6 +82,7 @@ export function App({ now }: { now?: Date }) {
       />
       <StatsDialog open={dialog === 'stats'} onClose={() => setDialog(null)} stats={game.stats} />
       <HowToPlayDialog open={dialog === 'help'} onClose={() => setDialog(null)} />
+      <AboutDialog open={dialog === 'about'} onClose={() => setDialog(null)} />
     </div>
   );
 }
