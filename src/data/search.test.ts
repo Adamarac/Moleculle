@@ -32,3 +32,16 @@ describe('search', () => {
     expect(createSearch(many)('mol')).toHaveLength(MAX_RESULTS);
   });
 });
+
+describe('search: nome principal antes de sinônimo', () => {
+  it('coloca prefixo do nome antes de prefixo de sinônimo', () => {
+    const bicarbonato = makeMolecule({
+      id: 'bicarbonato',
+      name: 'Bicarbonato de sódio',
+      synonyms: ['hidrogenocarbonato de sódio'],
+    });
+    const hidrogenio = makeMolecule({ id: 'hidrogenio', name: 'Hidrogênio', synonyms: [] });
+    const ids = createSearch([bicarbonato, hidrogenio])('hidrog').map((m) => m.id);
+    expect(ids).toEqual(['hidrogenio', 'bicarbonato']);
+  });
+});
