@@ -66,7 +66,6 @@ Regra de dependência: `game/` e `data/search.ts` são TypeScript puro e testáv
   name: Cafeína
   synonyms: [caffeine, 1, 3, 7-trimetilxantina, guaranina]
   formula: C8H10N4O2
-  smiles: CN1C=NC2=C1C(=O)N(C(=O)N2C)C
   pubchemCid: 2519
   classification: organica # organica | inorganica
   functionalClasses: [alcaloide, amida, amina]
@@ -78,7 +77,7 @@ Regra de dependência: `game/` e `data/search.ts` são TypeScript puro e testáv
   difficulty: 1 # 1 fácil … 3 difícil (usado para balancear o sorteio)
 ```
 
-Campos derivados pelo script de build (não digitados à mão): `molarMass`, `atomCount`, `elements`, `formulaHtml` (com subscritos). Isso evita erro humano e mantém a fonte enxuta.
+Campos derivados pelo script de build (não digitados à mão): `molarMass`, `smiles`, `atomCount` e `elements`. Massa molar e SMILES vêm do PubChem e ficam em cache em `data/pubchem-cache.json`. Isso evita erro humano e mantém a fonte enxuta.
 
 ### Feedback de um chute
 

@@ -14,11 +14,11 @@ Fases curtas, cada uma terminando com algo jogável ou verificável. Estimativas
 
 ## Fase 1 — Banco de dados inicial (2–3 dias)
 
-- [ ] Definir schema Zod da molécula.
-- [ ] Escrever `scripts/build-data.ts`: ler YAML, validar, consultar PubChem, derivar campos, gravar JSON.
-- [ ] Curar as primeiras **40 moléculas** (as mais conhecidas: água, oxigênio, CO₂, metano, etanol, glicose, sacarose, cafeína, aspirina, cloreto de sódio, amônia, ácido acético, benzeno, etc.).
-- [ ] Gerar `order.json` com permutação semeada.
-- [ ] Testes do script: duplicatas, enums inválidos, fórmula inconsistente.
+- [x] Definir schema Zod da molécula.
+- [x] Escrever `scripts/build-data.ts`: ler YAML, validar, consultar PubChem, derivar campos, gravar JSON.
+- [x] Curar as primeiras **40 moléculas** (42 feitas) (as mais conhecidas: água, oxigênio, CO₂, metano, etanol, glicose, sacarose, cafeína, aspirina, cloreto de sódio, amônia, ácido acético, benzeno, etc.).
+- [x] Gerar `order.json` com permutação semeada.
+- [x] Testes do script: duplicatas, enums inválidos, fórmula inconsistente.
 
 **Pronto quando**: `npm run build-data` gera `molecules.json` válido com 40 entradas.
 
