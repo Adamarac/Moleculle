@@ -22,7 +22,7 @@ export function createSearch(molecules: readonly Molecule[]) {
   const entries: Entry[] = molecules.map((molecule) => ({
     molecule,
     name: normalize(molecule.name),
-    synonyms: molecule.synonyms.map(normalize),
+    synonyms: [...molecule.synonyms, molecule.formula].map(normalize),
   }));
 
   return function search(query: string, exclude: ReadonlySet<string> = new Set()): Molecule[] {
