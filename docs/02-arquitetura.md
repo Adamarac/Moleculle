@@ -59,7 +59,7 @@ Regra de dependência: `game/` e `data/search.ts` são TypeScript puro e testáv
 
 ## Modelo de dados
 
-### Molécula (fonte, `data/molecules.yaml`)
+### Molécula (fonte, `data/molecules/*.yaml`)
 
 ```yaml
 - id: cafeina
@@ -157,7 +157,7 @@ Copiado para o clipboard com `navigator.clipboard.writeText`; fallback com `navi
 ## Pipeline de dados
 
 ```
-data/molecules.yaml
+data/molecules/*.yaml (um arquivo por tema)
    │  scripts/build-data.ts
    ├─ valida schema (zod): campos obrigatórios, enums, SMILES não vazio
    ├─ consulta PubChem REST por CID: massa molar, fórmula canônica

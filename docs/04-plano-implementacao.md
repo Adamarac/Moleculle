@@ -49,11 +49,11 @@ Fases curtas, cada uma terminando com algo jogável ou verificável. Estimativas
 
 ## Fase 4 — Conteúdo e polimento (contínuo, 1ª rodada 3 dias)
 
-- [ ] Expandir banco para **150 moléculas**, revisando classificação e caráter ácido-base.
-- [ ] Página "Como jogar" com exemplo ilustrado.
-- [ ] Página "Sobre" com fontes de dados e créditos.
-- [ ] Acessibilidade: contraste, leitura de tela nos quadradinhos (texto alternativo "maior", "menor", "parcial"), foco visível.
-- [ ] Meta tags Open Graph para o link compartilhado.
+- [x] Expandir banco para **150 moléculas** (196 feitas; revisão química ainda pendente).
+- [x] Página "Como jogar" com exemplo ilustrado.
+- [x] Página "Sobre" com fontes de dados e créditos.
+- [x] Acessibilidade: contraste, leitura de tela nos quadradinhos (texto alternativo "maior", "menor", "parcial"), foco visível.
+- [x] Meta tags Open Graph para o link compartilhado (sem imagem ainda).
 - [ ] Analytics sem cookies (opcional).
 - [ ] Testar com 3–5 pessoas do público-alvo e ajustar tolerâncias e limiares de dica.
 
