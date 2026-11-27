@@ -1,0 +1,639 @@
+# Inorgânicas: óxidos, ácidos, bases, sais e substâncias simples.
+
+- id: oxido-nitroso
+  name: Óxido nitroso
+  synonyms: [gás hilariante, nitrous oxide]
+  formula: N2O
+  pubchemCid: 948
+  classification: inorganica
+  functionalClasses: [oxido]
+  state25C: gas
+  polarity: polar
+  acidBase: nao-se-aplica
+  uses: [medicamento, alimento, industria]
+  description: O gás hilariante, anestésico e propelente do chantilly em spray.
+  difficulty: 2
+
+- id: dioxido-de-enxofre
+  name: Dióxido de enxofre
+  synonyms: [anidrido sulfuroso, sulfur dioxide]
+  formula: SO2
+  pubchemCid: 1119
+  classification: inorganica
+  functionalClasses: [oxido]
+  state25C: gas
+  polarity: polar
+  acidBase: acido
+  uses: [industria, alimento]
+  description: Gás de cheiro forte dos vulcões e da queima de carvão; conservante de vinhos.
+  difficulty: 2
+
+- id: dioxido-de-nitrogenio
+  name: Dióxido de nitrogênio
+  synonyms: [nitrogen dioxide]
+  formula: NO2
+  pubchemCid: 3032552
+  classification: inorganica
+  functionalClasses: [oxido]
+  state25C: gas
+  polarity: polar
+  acidBase: acido
+  uses: [industria]
+  description: Gás castanho-avermelhado da poluição urbana e da chuva ácida.
+  difficulty: 2
+
+- id: oxido-nitrico
+  name: Óxido nítrico
+  synonyms: [monóxido de nitrogênio, nitric oxide]
+  formula: NO
+  pubchemCid: 145068
+  classification: inorganica
+  functionalClasses: [oxido]
+  state25C: gas
+  polarity: polar
+  acidBase: nao-se-aplica
+  uses: [biologico, industria]
+  description: Gás que o corpo usa para dilatar os vasos sanguíneos.
+  difficulty: 3
+
+- id: acido-nitrico
+  name: Ácido nítrico
+  synonyms: [nitric acid]
+  formula: HNO3
+  pubchemCid: 944
+  classification: inorganica
+  functionalClasses: [acido]
+  state25C: liquido
+  polarity: polar
+  acidBase: acido
+  uses: [industria, agricultura]
+  description: Ácido forte usado para fabricar fertilizantes e explosivos.
+  difficulty: 2
+
+- id: acido-fosforico
+  name: Ácido fosfórico
+  synonyms: [phosphoric acid]
+  formula: H3PO4
+  pubchemCid: 1004
+  classification: inorganica
+  functionalClasses: [acido]
+  state25C: solido
+  polarity: polar
+  acidBase: acido
+  uses: [alimento, industria, agricultura]
+  description: Dá acidez aos refrigerantes de cola e origina os fertilizantes fosfatados.
+  difficulty: 2
+  notes: Puro é sólido (funde a 42 °C); o comum é a solução a 85%.
+
+- id: acido-fluoridrico
+  name: Ácido fluorídrico
+  synonyms: [fluoreto de hidrogênio, hydrofluoric acid]
+  formula: HF
+  pubchemCid: 14917
+  classification: inorganica
+  functionalClasses: [acido]
+  state25C: gas
+  polarity: polar
+  acidBase: acido
+  uses: [industria]
+  description: Corrói o vidro; na forma pura é um gás.
+  difficulty: 3
+  notes: HF puro ferve a 19,5 °C.
+
+- id: acido-bromidrico
+  name: Ácido bromídrico
+  synonyms: [brometo de hidrogênio, hydrobromic acid]
+  formula: HBr
+  pubchemCid: 260
+  classification: inorganica
+  functionalClasses: [acido]
+  state25C: gas
+  polarity: polar
+  acidBase: acido
+  uses: [industria]
+  description: Primo do ácido clorídrico, com bromo no lugar do cloro.
+  difficulty: 3
+
+- id: sulfeto-de-hidrogenio
+  name: Sulfeto de hidrogênio
+  synonyms: [ácido sulfídrico, gás sulfídrico, hydrogen sulfide]
+  formula: H2S
+  pubchemCid: 402
+  classification: inorganica
+  functionalClasses: [acido]
+  state25C: gas
+  polarity: polar
+  acidBase: acido
+  uses: [industria, biologico]
+  description: O gás com cheiro de ovo podre.
+  difficulty: 2
+
+- id: cianeto-de-hidrogenio
+  name: Cianeto de hidrogênio
+  synonyms: [ácido cianídrico, hydrogen cyanide]
+  formula: HCN
+  pubchemCid: 768
+  classification: inorganica
+  functionalClasses: [acido]
+  state25C: liquido
+  polarity: polar
+  acidBase: acido
+  uses: [industria]
+  description: Veneno com cheiro de amêndoas amargas; ferve a 26 °C.
+  difficulty: 3
+
+- id: hidroxido-de-calcio
+  name: Hidróxido de cálcio
+  synonyms: [cal hidratada, cal apagada, calcium hydroxide]
+  formula: Ca(OH)2
+  pubchemCid: 6093208
+  classification: inorganica
+  functionalClasses: [base]
+  state25C: solido
+  polarity: ionico
+  acidBase: basico
+  uses: [industria, agricultura]
+  description: A cal hidratada da construção civil e da correção do solo.
+  difficulty: 2
+
+- id: oxido-de-calcio
+  name: Óxido de cálcio
+  synonyms: [cal virgem, cal viva, calcium oxide]
+  formula: CaO
+  pubchemCid: 14778
+  classification: inorganica
+  functionalClasses: [oxido]
+  state25C: solido
+  polarity: ionico
+  acidBase: basico
+  uses: [industria, agricultura]
+  description: A cal virgem, que esquenta muito ao receber água.
+  difficulty: 2
+
+- id: hidroxido-de-potassio
+  name: Hidróxido de potássio
+  synonyms: [potassa cáustica, potassium hydroxide]
+  formula: KOH
+  pubchemCid: 14797
+  classification: inorganica
+  functionalClasses: [base]
+  state25C: solido
+  polarity: ionico
+  acidBase: basico
+  uses: [industria, limpeza]
+  description: Base forte usada em sabões líquidos e pilhas alcalinas.
+  difficulty: 2
+
+- id: carbonato-de-sodio
+  name: Carbonato de sódio
+  synonyms: [barrilha, soda, sodium carbonate]
+  formula: Na2CO3
+  pubchemCid: 10340
+  classification: inorganica
+  functionalClasses: [sal]
+  state25C: solido
+  polarity: ionico
+  acidBase: basico
+  uses: [industria, limpeza]
+  description: A barrilha, matéria-prima do vidro e de detergentes.
+  difficulty: 2
+
+- id: sulfato-de-cobre
+  name: Sulfato de cobre
+  synonyms: [sulfato cúprico, copper sulfate]
+  formula: CuSO4
+  pubchemCid: 24462
+  classification: inorganica
+  functionalClasses: [sal]
+  state25C: solido
+  polarity: ionico
+  acidBase: acido
+  uses: [agricultura, industria]
+  description: Sal azul usado como fungicida e em piscinas.
+  difficulty: 2
+  notes: Solução aquosa é ácida por hidrólise do íon cobre.
+
+- id: cloreto-de-potassio
+  name: Cloreto de potássio
+  synonyms: [potassium chloride]
+  formula: KCl
+  pubchemCid: 4873
+  classification: inorganica
+  functionalClasses: [sal]
+  state25C: solido
+  polarity: ionico
+  acidBase: neutro
+  uses: [alimento, agricultura, medicamento]
+  description: Substituto do sal de cozinha e fertilizante potássico.
+  difficulty: 2
+
+- id: nitrato-de-potassio
+  name: Nitrato de potássio
+  synonyms: [salitre, potassium nitrate]
+  formula: KNO3
+  pubchemCid: 24434
+  classification: inorganica
+  functionalClasses: [sal]
+  state25C: solido
+  polarity: ionico
+  acidBase: neutro
+  uses: [agricultura, alimento, industria]
+  description: O salitre da pólvora negra e dos embutidos.
+  difficulty: 2
+
+- id: hipoclorito-de-sodio
+  name: Hipoclorito de sódio
+  synonyms: [água sanitária, cloro líquido, sodium hypochlorite]
+  formula: NaClO
+  pubchemCid: 23665760
+  classification: inorganica
+  functionalClasses: [sal]
+  state25C: solido
+  polarity: ionico
+  acidBase: basico
+  uses: [limpeza]
+  description: O princípio ativo da água sanitária.
+  difficulty: 2
+  notes: Vendido em solução; o sal puro é sólido e instável.
+
+- id: fluoreto-de-sodio
+  name: Fluoreto de sódio
+  synonyms: [sodium fluoride]
+  formula: NaF
+  pubchemCid: 5235
+  classification: inorganica
+  functionalClasses: [sal]
+  state25C: solido
+  polarity: ionico
+  acidBase: basico
+  uses: [medicamento, industria]
+  description: O flúor das pastas de dente.
+  difficulty: 2
+
+- id: dioxido-de-silicio
+  name: Dióxido de silício
+  synonyms: [sílica, quartzo, areia, silicon dioxide]
+  formula: SiO2
+  pubchemCid: 24261
+  classification: inorganica
+  functionalClasses: [oxido]
+  state25C: solido
+  polarity: apolar
+  acidBase: acido
+  uses: [industria]
+  description: A sílica da areia, do quartzo e do vidro.
+  difficulty: 2
+  notes: Rede covalente, não molécula isolada; óxido ácido.
+
+- id: oxido-de-ferro-iii
+  name: Óxido de ferro(III)
+  synonyms: [ferrugem, hematita, óxido férrico, iron oxide]
+  formula: Fe2O3
+  pubchemCid: 518696
+  classification: inorganica
+  functionalClasses: [oxido]
+  state25C: solido
+  polarity: ionico
+  acidBase: basico
+  uses: [industria]
+  description: A ferrugem e o minério hematita.
+  difficulty: 2
+
+- id: sulfato-de-magnesio
+  name: Sulfato de magnésio
+  synonyms: [sal de Epsom, sal amargo, magnesium sulfate]
+  formula: MgSO4
+  pubchemCid: 24083
+  classification: inorganica
+  functionalClasses: [sal]
+  state25C: solido
+  polarity: ionico
+  acidBase: neutro
+  uses: [medicamento, agricultura]
+  description: O sal de Epsom dos banhos relaxantes e dos laxantes.
+  difficulty: 2
+
+- id: oxido-de-magnesio
+  name: Óxido de magnésio
+  synonyms: [magnésia, magnesium oxide]
+  formula: MgO
+  pubchemCid: 14792
+  classification: inorganica
+  functionalClasses: [oxido]
+  state25C: solido
+  polarity: ionico
+  acidBase: basico
+  uses: [medicamento, industria]
+  description: Antiácido e material refratário de fornos.
+  difficulty: 2
+
+- id: cloreto-de-calcio
+  name: Cloreto de cálcio
+  synonyms: [calcium chloride]
+  formula: CaCl2
+  pubchemCid: 5284359
+  classification: inorganica
+  functionalClasses: [sal]
+  state25C: solido
+  polarity: ionico
+  acidBase: neutro
+  uses: [industria, alimento]
+  description: Absorve umidade do ar; derrete gelo em estradas.
+  difficulty: 2
+
+- id: iodeto-de-potassio
+  name: Iodeto de potássio
+  synonyms: [potassium iodide]
+  formula: KI
+  pubchemCid: 4875
+  classification: inorganica
+  functionalClasses: [sal]
+  state25C: solido
+  polarity: ionico
+  acidBase: neutro
+  uses: [medicamento, alimento]
+  description: Adicionado ao sal de cozinha para prevenir o bócio.
+  difficulty: 2
+
+- id: nitrato-de-prata
+  name: Nitrato de prata
+  synonyms: [silver nitrate]
+  formula: AgNO3
+  pubchemCid: 24470
+  classification: inorganica
+  functionalClasses: [sal]
+  state25C: solido
+  polarity: ionico
+  acidBase: neutro
+  uses: [medicamento, industria]
+  description: Mancha a pele de preto; base da fotografia antiga.
+  difficulty: 2
+
+- id: permanganato-de-potassio
+  name: Permanganato de potássio
+  synonyms: [potassium permanganate]
+  formula: KMnO4
+  pubchemCid: 516875
+  classification: inorganica
+  functionalClasses: [sal]
+  state25C: solido
+  polarity: ionico
+  acidBase: neutro
+  uses: [medicamento, limpeza, industria]
+  description: Cristais roxos, oxidante forte usado como antisséptico.
+  difficulty: 2
+
+- id: fosfina
+  name: Fosfina
+  synonyms: [fosfano, phosphine]
+  formula: PH3
+  pubchemCid: 24404
+  classification: inorganica
+  functionalClasses: [hidreto]
+  state25C: gas
+  polarity: polar
+  acidBase: basico
+  uses: [agricultura, industria]
+  description: Gás tóxico usado para fumigar grãos armazenados.
+  difficulty: 3
+  notes: Base muito fraca.
+
+- id: silano
+  name: Silano
+  synonyms: [silane]
+  formula: SiH4
+  pubchemCid: 23953
+  classification: inorganica
+  functionalClasses: [hidreto]
+  state25C: gas
+  polarity: apolar
+  acidBase: nao-se-aplica
+  uses: [industria]
+  description: O "metano do silício"; pega fogo em contato com o ar.
+  difficulty: 3
+
+- id: hidrazina
+  name: Hidrazina
+  synonyms: [hydrazine]
+  formula: N2H4
+  pubchemCid: 9321
+  classification: inorganica
+  functionalClasses: [hidreto, base]
+  state25C: liquido
+  polarity: polar
+  acidBase: basico
+  uses: [combustivel, industria]
+  description: Combustível de foguetes e satélites.
+  difficulty: 3
+
+- id: hexafluoreto-de-enxofre
+  name: Hexafluoreto de enxofre
+  synonyms: [sulfur hexafluoride]
+  formula: SF6
+  pubchemCid: 17358
+  classification: inorganica
+  functionalClasses: [haleto]
+  state25C: gas
+  polarity: apolar
+  acidBase: nao-se-aplica
+  uses: [industria]
+  description: Gás isolante elétrico; deixa a voz grave ao ser inalado.
+  difficulty: 3
+
+- id: oxido-de-zinco
+  name: Óxido de zinco
+  synonyms: [zinc oxide]
+  formula: ZnO
+  pubchemCid: 14806
+  classification: inorganica
+  functionalClasses: [oxido]
+  state25C: solido
+  polarity: ionico
+  acidBase: basico
+  uses: [cosmetico, medicamento, industria]
+  description: Pó branco dos protetores solares e das pomadas para assadura.
+  difficulty: 2
+
+- id: dioxido-de-titanio
+  name: Dióxido de titânio
+  synonyms: [titanium dioxide]
+  formula: TiO2
+  pubchemCid: 26042
+  classification: inorganica
+  functionalClasses: [oxido]
+  state25C: solido
+  polarity: ionico
+  acidBase: neutro
+  uses: [industria, cosmetico, alimento]
+  description: O pigmento branco mais usado em tintas e protetores solares.
+  difficulty: 3
+  notes: Óxido anfótero; tratado como neutro.
+
+- id: cloreto-de-amonio
+  name: Cloreto de amônio
+  synonyms: [sal amoníaco, ammonium chloride]
+  formula: NH4Cl
+  pubchemCid: 25517
+  classification: inorganica
+  functionalClasses: [sal]
+  state25C: solido
+  polarity: ionico
+  acidBase: acido
+  uses: [industria, alimento]
+  description: Sal de pilhas antigas e de balas salgadas nórdicas.
+  difficulty: 3
+
+- id: bromo
+  name: Bromo
+  synonyms: [bromine]
+  formula: Br2
+  pubchemCid: 24408
+  classification: inorganica
+  functionalClasses: [substancia-simples]
+  state25C: liquido
+  polarity: apolar
+  acidBase: nao-se-aplica
+  uses: [industria]
+  description: Um dos dois elementos líquidos à temperatura ambiente; vermelho-escuro e volátil.
+  difficulty: 2
+
+- id: iodo
+  name: Iodo
+  synonyms: [iodine]
+  formula: I2
+  pubchemCid: 807
+  classification: inorganica
+  functionalClasses: [substancia-simples]
+  state25C: solido
+  polarity: apolar
+  acidBase: nao-se-aplica
+  uses: [medicamento, industria]
+  description: Cristais cinza que viram vapor roxo ao aquecer.
+  difficulty: 2
+
+- id: fluor
+  name: Flúor
+  synonyms: [fluorine]
+  formula: F2
+  pubchemCid: 24524
+  classification: inorganica
+  functionalClasses: [substancia-simples]
+  state25C: gas
+  polarity: apolar
+  acidBase: nao-se-aplica
+  uses: [industria]
+  description: O elemento mais reativo da tabela periódica.
+  difficulty: 2
+
+- id: helio
+  name: Hélio
+  synonyms: [helium]
+  formula: He
+  pubchemCid: 23987
+  classification: inorganica
+  functionalClasses: [substancia-simples]
+  state25C: gas
+  polarity: apolar
+  acidBase: nao-se-aplica
+  uses: [industria, medicamento]
+  description: Gás dos balões e da ressonância magnética; o segundo mais leve.
+  difficulty: 2
+
+- id: argonio
+  name: Argônio
+  synonyms: [argon]
+  formula: Ar
+  pubchemCid: 23968
+  classification: inorganica
+  functionalClasses: [substancia-simples]
+  state25C: gas
+  polarity: apolar
+  acidBase: nao-se-aplica
+  uses: [industria]
+  description: Cerca de 1% do ar; protege soldas e lâmpadas.
+  difficulty: 3
+
+- id: nitrato-de-amonio
+  name: Nitrato de amônio
+  synonyms: [ammonium nitrate]
+  formula: NH4NO3
+  pubchemCid: 22985
+  classification: inorganica
+  functionalClasses: [sal]
+  state25C: solido
+  polarity: ionico
+  acidBase: acido
+  uses: [agricultura, industria]
+  description: Fertilizante nitrogenado que também pode explodir.
+  difficulty: 2
+
+- id: sulfato-de-sodio
+  name: Sulfato de sódio
+  synonyms: [sal de Glauber, sodium sulfate]
+  formula: Na2SO4
+  pubchemCid: 24436
+  classification: inorganica
+  functionalClasses: [sal]
+  state25C: solido
+  polarity: ionico
+  acidBase: neutro
+  uses: [industria, limpeza]
+  description: Enchimento de detergentes em pó.
+  difficulty: 3
+
+- id: oxido-de-aluminio
+  name: Óxido de alumínio
+  synonyms: [alumina, aluminum oxide]
+  formula: Al2O3
+  pubchemCid: 9989226
+  classification: inorganica
+  functionalClasses: [oxido]
+  state25C: solido
+  polarity: ionico
+  acidBase: neutro
+  uses: [industria]
+  description: A alumina, de onde se extrai o alumínio; forma o rubi e a safira.
+  difficulty: 2
+  notes: Óxido anfótero; tratado como neutro.
+
+- id: cloreto-de-magnesio
+  name: Cloreto de magnésio
+  synonyms: [magnesium chloride]
+  formula: MgCl2
+  pubchemCid: 5360315
+  classification: inorganica
+  functionalClasses: [sal]
+  state25C: solido
+  polarity: ionico
+  acidBase: neutro
+  uses: [industria, alimento, medicamento]
+  description: Extraído da água do mar; coagula o tofu.
+  difficulty: 3
+
+- id: sulfato-de-calcio
+  name: Sulfato de cálcio
+  synonyms: [gesso, gipsita, calcium sulfate]
+  formula: CaSO4
+  pubchemCid: 24497
+  classification: inorganica
+  functionalClasses: [sal]
+  state25C: solido
+  polarity: ionico
+  acidBase: neutro
+  uses: [industria, medicamento]
+  description: O gesso das paredes e das talas.
+  difficulty: 2
+
+- id: cloreto-de-prata
+  name: Cloreto de prata
+  synonyms: [silver chloride]
+  formula: AgCl
+  pubchemCid: 24561
+  classification: inorganica
+  functionalClasses: [sal]
+  state25C: solido
+  polarity: ionico
+  acidBase: neutro
+  uses: [industria]
+  description: Escurece na luz; base do filme fotográfico.
+  difficulty: 3

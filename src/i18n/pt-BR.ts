@@ -59,6 +59,7 @@ const valueLabels: Record<string, string> = {
   industria: 'Indústria',
   biologico: 'Biológico',
   agricultura: 'Agricultura',
+  cosmetico: 'Cosmético',
   hidrocarboneto: 'Hidrocarboneto',
   alcano: 'Alcano',
   alceno: 'Alceno',
@@ -83,6 +84,15 @@ const valueLabels: Record<string, string> = {
   sal: 'Sal',
   peroxido: 'Peróxido',
   'substancia-simples': 'Substância simples',
+  hidreto: 'Hidreto',
+  haleto: 'Haleto',
+  nitro: 'Nitrocomposto',
+  nitrila: 'Nitrila',
+  tiol: 'Tiol',
+  terpeno: 'Terpeno',
+  'acido-graxo': 'Ácido graxo',
+  nucleobase: 'Base nitrogenada',
+  lactona: 'Lactona',
 };
 
 export function label(value: string): string {

@@ -1,0 +1,491 @@
+# Biomoléculas: açúcares, aminoácidos, hormônios, vitaminas, bases nitrogenadas e pigmentos.
+
+- id: lactose
+  name: Lactose
+  synonyms: [açúcar do leite, lactose]
+  formula: C12H22O11
+  pubchemCid: 6134
+  classification: organica
+  functionalClasses: [carboidrato]
+  state25C: solido
+  polarity: polar
+  acidBase: neutro
+  uses: [alimento, biologico]
+  description: O açúcar do leite, que muita gente não digere.
+  difficulty: 2
+
+- id: maltose
+  name: Maltose
+  synonyms: [açúcar do malte, maltose]
+  formula: C12H22O11
+  pubchemCid: 6255
+  classification: organica
+  functionalClasses: [carboidrato]
+  state25C: solido
+  polarity: polar
+  acidBase: neutro
+  uses: [alimento]
+  description: Duas glicoses unidas; do malte da cerveja.
+  difficulty: 3
+
+- id: galactose
+  name: Galactose
+  synonyms: [galactose]
+  formula: C6H12O6
+  pubchemCid: 6036
+  classification: organica
+  functionalClasses: [carboidrato]
+  state25C: solido
+  polarity: polar
+  acidBase: neutro
+  uses: [biologico, alimento]
+  description: Metade da lactose.
+  difficulty: 3
+
+- id: ribose
+  name: Ribose
+  synonyms: [ribose]
+  formula: C5H10O5
+  pubchemCid: 5779
+  classification: organica
+  functionalClasses: [carboidrato]
+  state25C: solido
+  polarity: polar
+  acidBase: neutro
+  uses: [biologico]
+  description: O açúcar do RNA e do ATP.
+  difficulty: 3
+
+- id: alanina
+  name: Alanina
+  synonyms: [alanine]
+  formula: C3H7NO2
+  pubchemCid: 5950
+  classification: organica
+  functionalClasses: [aminoacido]
+  state25C: solido
+  polarity: polar
+  acidBase: neutro
+  uses: [biologico, alimento]
+  description: Aminoácido simples e abundante nas proteínas.
+  difficulty: 3
+
+- id: cisteina
+  name: Cisteína
+  synonyms: [cysteine]
+  formula: C3H7NO2S
+  pubchemCid: 5862
+  classification: organica
+  functionalClasses: [aminoacido, tiol]
+  state25C: solido
+  polarity: polar
+  acidBase: neutro
+  uses: [biologico, cosmetico]
+  description: Aminoácido com enxofre que forma as pontes dos cabelos.
+  difficulty: 3
+
+- id: acido-glutamico
+  name: Ácido glutâmico
+  synonyms: [glutamato, glutamic acid]
+  formula: C5H9NO4
+  pubchemCid: 33032
+  classification: organica
+  functionalClasses: [aminoacido]
+  state25C: solido
+  polarity: polar
+  acidBase: acido
+  uses: [biologico, alimento]
+  description: O aminoácido do sabor umami.
+  difficulty: 3
+
+- id: lisina
+  name: Lisina
+  synonyms: [lysine]
+  formula: C6H14N2O2
+  pubchemCid: 5962
+  classification: organica
+  functionalClasses: [aminoacido]
+  state25C: solido
+  polarity: polar
+  acidBase: basico
+  uses: [biologico, alimento]
+  description: Aminoácido essencial que falta nos cereais.
+  difficulty: 3
+
+- id: triptofano
+  name: Triptofano
+  synonyms: [tryptophan]
+  formula: C11H12N2O2
+  pubchemCid: 6305
+  classification: organica
+  functionalClasses: [aminoacido, aromatico]
+  state25C: solido
+  polarity: polar
+  acidBase: neutro
+  uses: [biologico, alimento]
+  description: Precursor da serotonina e da melatonina.
+  difficulty: 3
+
+- id: fenilalanina
+  name: Fenilalanina
+  synonyms: [phenylalanine]
+  formula: C9H11NO2
+  pubchemCid: 6140
+  classification: organica
+  functionalClasses: [aminoacido, aromatico]
+  state25C: solido
+  polarity: polar
+  acidBase: neutro
+  uses: [biologico, alimento]
+  description: 'Aviso nos rótulos de adoçantes: "contém fenilalanina".'
+  difficulty: 3
+
+- id: tirosina
+  name: Tirosina
+  synonyms: [tyrosine]
+  formula: C9H11NO3
+  pubchemCid: 6057
+  classification: organica
+  functionalClasses: [aminoacido, fenol, aromatico]
+  state25C: solido
+  polarity: polar
+  acidBase: neutro
+  uses: [biologico]
+  description: Origem da dopamina, da adrenalina e da melanina.
+  difficulty: 3
+
+- id: metionina
+  name: Metionina
+  synonyms: [methionine]
+  formula: C5H11NO2S
+  pubchemCid: 6137
+  classification: organica
+  functionalClasses: [aminoacido]
+  state25C: solido
+  polarity: polar
+  acidBase: neutro
+  uses: [biologico, alimento]
+  description: Aminoácido que inicia a síntese de toda proteína.
+  difficulty: 3
+
+- id: gaba
+  name: GABA
+  synonyms: [ácido gama-aminobutírico, gamma-aminobutyric acid]
+  formula: C4H9NO2
+  pubchemCid: 119
+  classification: organica
+  functionalClasses: [aminoacido]
+  state25C: solido
+  polarity: polar
+  acidBase: neutro
+  uses: [biologico]
+  description: Neurotransmissor que acalma o cérebro.
+  difficulty: 3
+
+- id: histamina
+  name: Histamina
+  synonyms: [histamine]
+  formula: C5H9N3
+  pubchemCid: 774
+  classification: organica
+  functionalClasses: [amina, aromatico]
+  state25C: solido
+  polarity: polar
+  acidBase: basico
+  uses: [biologico]
+  description: A causadora da coceira e da coriza das alergias.
+  difficulty: 2
+
+- id: melatonina
+  name: Melatonina
+  synonyms: [melatonin]
+  formula: C13H16N2O2
+  pubchemCid: 896
+  classification: organica
+  functionalClasses: [amida, amina, aromatico]
+  state25C: solido
+  polarity: polar
+  acidBase: neutro
+  uses: [biologico, medicamento]
+  description: O hormônio do sono.
+  difficulty: 2
+
+- id: testosterona
+  name: Testosterona
+  synonyms: [testosterone]
+  formula: C19H28O2
+  pubchemCid: 6013
+  classification: organica
+  functionalClasses: [esteroide, cetona, alcool]
+  state25C: solido
+  polarity: apolar
+  acidBase: neutro
+  uses: [biologico, medicamento]
+  description: O principal hormônio sexual masculino.
+  difficulty: 2
+
+- id: estradiol
+  name: Estradiol
+  synonyms: [estradiol]
+  formula: C18H24O2
+  pubchemCid: 5757
+  classification: organica
+  functionalClasses: [esteroide, fenol, alcool]
+  state25C: solido
+  polarity: apolar
+  acidBase: neutro
+  uses: [biologico, medicamento]
+  description: O principal hormônio sexual feminino.
+  difficulty: 2
+
+- id: progesterona
+  name: Progesterona
+  synonyms: [progesterone]
+  formula: C21H30O2
+  pubchemCid: 5994
+  classification: organica
+  functionalClasses: [esteroide, cetona]
+  state25C: solido
+  polarity: apolar
+  acidBase: neutro
+  uses: [biologico, medicamento]
+  description: Hormônio da gravidez.
+  difficulty: 3
+
+- id: cortisol
+  name: Cortisol
+  synonyms: [hidrocortisona, cortisol]
+  formula: C21H30O5
+  pubchemCid: 5754
+  classification: organica
+  functionalClasses: [esteroide, cetona, alcool]
+  state25C: solido
+  polarity: apolar
+  acidBase: neutro
+  uses: [biologico, medicamento]
+  description: O hormônio do estresse.
+  difficulty: 2
+
+- id: retinol
+  name: Retinol
+  synonyms: [vitamina A, retinol]
+  formula: C20H30O
+  pubchemCid: 445354
+  classification: organica
+  functionalClasses: [vitamina, alcool, alceno]
+  state25C: solido
+  polarity: apolar
+  acidBase: neutro
+  uses: [biologico, alimento, cosmetico]
+  description: A vitamina A, da visão e dos cremes antirrugas.
+  difficulty: 2
+
+- id: colecalciferol
+  name: Colecalciferol
+  synonyms: [vitamina D3, vitamina D, cholecalciferol]
+  formula: C27H44O
+  pubchemCid: 5280795
+  classification: organica
+  functionalClasses: [vitamina, esteroide, alcool]
+  state25C: solido
+  polarity: apolar
+  acidBase: neutro
+  uses: [biologico, medicamento]
+  description: A vitamina D, que a pele produz no sol.
+  difficulty: 2
+
+- id: alfa-tocoferol
+  name: Alfa-tocoferol
+  synonyms: [vitamina E, tocopherol]
+  formula: C29H50O2
+  pubchemCid: 14985
+  classification: organica
+  functionalClasses: [vitamina, fenol, eter]
+  state25C: liquido
+  polarity: apolar
+  acidBase: neutro
+  uses: [biologico, cosmetico, alimento]
+  description: A vitamina E, antioxidante dos óleos.
+  difficulty: 3
+
+- id: riboflavina
+  name: Riboflavina
+  synonyms: [vitamina B2, riboflavin]
+  formula: C17H20N4O6
+  pubchemCid: 493570
+  classification: organica
+  functionalClasses: [vitamina]
+  state25C: solido
+  polarity: polar
+  acidBase: neutro
+  uses: [biologico, alimento]
+  description: A vitamina B2, que deixa a urina amarelo-fluorescente.
+  difficulty: 3
+
+- id: niacina
+  name: Niacina
+  synonyms: [vitamina B3, ácido nicotínico, niacin]
+  formula: C6H5NO2
+  pubchemCid: 938
+  classification: organica
+  functionalClasses: [vitamina, acido-carboxilico, aromatico]
+  state25C: solido
+  polarity: polar
+  acidBase: acido
+  uses: [biologico, alimento]
+  description: A vitamina B3, cuja falta causa pelagra.
+  difficulty: 3
+
+- id: acido-urico
+  name: Ácido úrico
+  synonyms: [uric acid]
+  formula: C5H4N4O3
+  pubchemCid: 1175
+  classification: organica
+  functionalClasses: [amida, aromatico]
+  state25C: solido
+  polarity: polar
+  acidBase: acido
+  uses: [biologico]
+  description: Forma os cristais da gota.
+  difficulty: 2
+
+- id: adenina
+  name: Adenina
+  synonyms: [adenine]
+  formula: C5H5N5
+  pubchemCid: 190
+  classification: organica
+  functionalClasses: [nucleobase, amina, aromatico]
+  state25C: solido
+  polarity: polar
+  acidBase: basico
+  uses: [biologico]
+  description: O A do DNA.
+  difficulty: 2
+
+- id: guanina
+  name: Guanina
+  synonyms: [guanine]
+  formula: C5H5N5O
+  pubchemCid: 764
+  classification: organica
+  functionalClasses: [nucleobase, aromatico]
+  state25C: solido
+  polarity: polar
+  acidBase: basico
+  uses: [biologico]
+  description: O G do DNA; dá brilho às escamas de peixe.
+  difficulty: 3
+
+- id: citosina
+  name: Citosina
+  synonyms: [cytosine]
+  formula: C4H5N3O
+  pubchemCid: 597
+  classification: organica
+  functionalClasses: [nucleobase, aromatico]
+  state25C: solido
+  polarity: polar
+  acidBase: basico
+  uses: [biologico]
+  description: O C do DNA.
+  difficulty: 3
+
+- id: timina
+  name: Timina
+  synonyms: [thymine]
+  formula: C5H6N2O2
+  pubchemCid: 1135
+  classification: organica
+  functionalClasses: [nucleobase, aromatico]
+  state25C: solido
+  polarity: polar
+  acidBase: neutro
+  uses: [biologico]
+  description: O T do DNA.
+  difficulty: 3
+
+- id: uracila
+  name: Uracila
+  synonyms: [uracil]
+  formula: C4H4N2O2
+  pubchemCid: 1174
+  classification: organica
+  functionalClasses: [nucleobase, aromatico]
+  state25C: solido
+  polarity: polar
+  acidBase: neutro
+  uses: [biologico]
+  description: O U do RNA, no lugar da timina.
+  difficulty: 3
+
+- id: atp
+  name: ATP
+  synonyms: [trifosfato de adenosina, adenosine triphosphate]
+  formula: C10H16N5O13P3
+  pubchemCid: 5957
+  classification: organica
+  functionalClasses: [nucleobase, carboidrato, ester]
+  state25C: solido
+  polarity: polar
+  acidBase: acido
+  uses: [biologico]
+  description: A moeda de energia das células.
+  difficulty: 2
+
+- id: creatina
+  name: Creatina
+  synonyms: [creatine]
+  formula: C4H9N3O2
+  pubchemCid: 586
+  classification: organica
+  functionalClasses: [aminoacido]
+  state25C: solido
+  polarity: polar
+  acidBase: neutro
+  uses: [biologico, alimento]
+  description: Suplemento de academia; reserva de energia dos músculos.
+  difficulty: 2
+
+- id: beta-caroteno
+  name: Betacaroteno
+  synonyms: [beta-carotene]
+  formula: C40H56
+  pubchemCid: 5280489
+  classification: organica
+  functionalClasses: [hidrocarboneto, alceno, terpeno]
+  state25C: solido
+  polarity: apolar
+  acidBase: neutro
+  uses: [alimento, biologico]
+  description: O laranja da cenoura; vira vitamina A.
+  difficulty: 2
+
+- id: licopeno
+  name: Licopeno
+  synonyms: [lycopene]
+  formula: C40H56
+  pubchemCid: 446925
+  classification: organica
+  functionalClasses: [hidrocarboneto, alceno, terpeno]
+  state25C: solido
+  polarity: apolar
+  acidBase: neutro
+  uses: [alimento, biologico]
+  description: O vermelho do tomate e da melancia.
+  difficulty: 3
+
+- id: teobromina
+  name: Teobromina
+  synonyms: [theobromine]
+  formula: C7H8N4O2
+  pubchemCid: 5429
+  classification: organica
+  functionalClasses: [alcaloide, amida]
+  state25C: solido
+  polarity: polar
+  acidBase: basico
+  uses: [alimento, biologico]
+  description: O estimulante do chocolate, tóxico para cães.
+  difficulty: 2

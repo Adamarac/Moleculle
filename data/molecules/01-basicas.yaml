@@ -3,7 +3,7 @@
 
 - id: agua
   name: Água
-  synonyms: [water, óxido de hidrogênio, H2O]
+  synonyms: [water, óxido de hidrogênio]
   formula: H2O
   pubchemCid: 962
   classification: inorganica
@@ -17,7 +17,7 @@
 
 - id: dioxido-de-carbono
   name: Dióxido de carbono
-  synonyms: [gás carbônico, carbon dioxide, CO2]
+  synonyms: [gás carbônico, carbon dioxide]
   formula: CO2
   pubchemCid: 280
   classification: inorganica
@@ -32,7 +32,7 @@
 
 - id: oxigenio
   name: Oxigênio
-  synonyms: [gás oxigênio, oxygen, O2]
+  synonyms: [gás oxigênio, oxygen]
   formula: O2
   pubchemCid: 977
   classification: inorganica
@@ -46,7 +46,7 @@
 
 - id: nitrogenio
   name: Nitrogênio
-  synonyms: [gás nitrogênio, azoto, nitrogen, N2]
+  synonyms: [gás nitrogênio, azoto, nitrogen]
   formula: N2
   pubchemCid: 947
   classification: inorganica
@@ -60,7 +60,7 @@
 
 - id: hidrogenio
   name: Hidrogênio
-  synonyms: [gás hidrogênio, hydrogen, H2]
+  synonyms: [gás hidrogênio, hydrogen]
   formula: H2
   pubchemCid: 783
   classification: inorganica
@@ -74,7 +74,7 @@
 
 - id: ozonio
   name: Ozônio
-  synonyms: [ozone, O3]
+  synonyms: [ozone]
   formula: O3
   pubchemCid: 24823
   classification: inorganica
@@ -88,7 +88,7 @@
 
 - id: cloro
   name: Cloro
-  synonyms: [gás cloro, chlorine, Cl2]
+  synonyms: [gás cloro, chlorine]
   formula: Cl2
   pubchemCid: 24526
   classification: inorganica
@@ -102,7 +102,7 @@
 
 - id: monoxido-de-carbono
   name: Monóxido de carbono
-  synonyms: [carbon monoxide, CO]
+  synonyms: [carbon monoxide]
   formula: CO
   pubchemCid: 281
   classification: inorganica
@@ -116,7 +116,7 @@
 
 - id: amonia
   name: Amônia
-  synonyms: [amoníaco, ammonia, NH3]
+  synonyms: [amoníaco, ammonia]
   formula: NH3
   pubchemCid: 222
   classification: inorganica
@@ -130,7 +130,7 @@
 
 - id: acido-cloridrico
   name: Ácido clorídrico
-  synonyms: [cloreto de hidrogênio, ácido muriático, hydrochloric acid, HCl]
+  synonyms: [cloreto de hidrogênio, ácido muriático, hydrochloric acid]
   formula: HCl
   pubchemCid: 313
   classification: inorganica
@@ -145,7 +145,7 @@
 
 - id: acido-sulfurico
   name: Ácido sulfúrico
-  synonyms: [sulfuric acid, H2SO4]
+  synonyms: [sulfuric acid]
   formula: H2SO4
   pubchemCid: 1118
   classification: inorganica
@@ -159,7 +159,7 @@
 
 - id: hidroxido-de-sodio
   name: Hidróxido de sódio
-  synonyms: [soda cáustica, sodium hydroxide, NaOH]
+  synonyms: [soda cáustica, sodium hydroxide]
   formula: NaOH
   pubchemCid: 14798
   classification: inorganica
@@ -173,7 +173,7 @@
 
 - id: cloreto-de-sodio
   name: Cloreto de sódio
-  synonyms: [sal de cozinha, sal, sodium chloride, NaCl]
+  synonyms: [sal de cozinha, sal, sodium chloride]
   formula: NaCl
   pubchemCid: 5234
   classification: inorganica
@@ -187,7 +187,7 @@
 
 - id: bicarbonato-de-sodio
   name: Bicarbonato de sódio
-  synonyms: [hidrogenocarbonato de sódio, sodium bicarbonate, NaHCO3]
+  synonyms: [hidrogenocarbonato de sódio, sodium bicarbonate]
   formula: NaHCO3
   pubchemCid: 516892
   classification: inorganica
@@ -201,7 +201,7 @@
 
 - id: carbonato-de-calcio
   name: Carbonato de cálcio
-  synonyms: [calcário, calcium carbonate, CaCO3]
+  synonyms: [calcário, calcium carbonate]
   formula: CaCO3
   pubchemCid: 10112
   classification: inorganica
@@ -215,7 +215,7 @@
 
 - id: peroxido-de-hidrogenio
   name: Peróxido de hidrogênio
-  synonyms: [água oxigenada, hydrogen peroxide, H2O2]
+  synonyms: [água oxigenada, hydrogen peroxide]
   formula: H2O2
   pubchemCid: 784
   classification: inorganica
@@ -230,7 +230,7 @@
 
 - id: metano
   name: Metano
-  synonyms: [gás natural, methane, CH4]
+  synonyms: [gás natural, methane]
   formula: CH4
   pubchemCid: 297
   classification: organica
@@ -244,7 +244,7 @@
 
 - id: etileno
   name: Etileno
-  synonyms: [eteno, ethylene, C2H4]
+  synonyms: [eteno, ethylene]
   formula: C2H4
   pubchemCid: 6325
   classification: organica
@@ -258,7 +258,7 @@
 
 - id: propano
   name: Propano
-  synonyms: [propane, C3H8]
+  synonyms: [propane]
   formula: C3H8
   pubchemCid: 6334
   classification: organica
@@ -272,7 +272,7 @@
 
 - id: butano
   name: Butano
-  synonyms: [butane, C4H10]
+  synonyms: [butane]
   formula: C4H10
   pubchemCid: 7843
   classification: organica
@@ -286,7 +286,7 @@
 
 - id: benzeno
   name: Benzeno
-  synonyms: [benzene, C6H6]
+  synonyms: [benzene]
   formula: C6H6
   pubchemCid: 241
   classification: organica
@@ -328,7 +328,7 @@
 
 - id: formaldeido
   name: Formaldeído
-  synonyms: [metanal, formol, formaldehyde, CH2O]
+  synonyms: [metanal, formol, formaldehyde]
   formula: CH2O
   pubchemCid: 712
   classification: organica
@@ -342,7 +342,7 @@
 
 - id: acetona
   name: Acetona
-  synonyms: [propanona, acetone, C3H6O]
+  synonyms: [propanona, acetone]
   formula: C3H6O
   pubchemCid: 180
   classification: organica
@@ -370,7 +370,7 @@
 
 - id: acido-citrico
   name: Ácido cítrico
-  synonyms: [citric acid, C6H8O7]
+  synonyms: [citric acid]
   formula: C6H8O7
   pubchemCid: 311
   classification: organica
@@ -384,7 +384,7 @@
 
 - id: ureia
   name: Ureia
-  synonyms: [carbamida, urea, CH4N2O]
+  synonyms: [carbamida, urea]
   formula: CH4N2O
   pubchemCid: 1176
   classification: organica
@@ -398,7 +398,7 @@
 
 - id: glicina
   name: Glicina
-  synonyms: [glycine, C2H5NO2]
+  synonyms: [glycine]
   formula: C2H5NO2
   pubchemCid: 750
   classification: organica
@@ -412,7 +412,7 @@
 
 - id: glicose
   name: Glicose
-  synonyms: [dextrose, glucose, C6H12O6]
+  synonyms: [dextrose, glucose]
   formula: C6H12O6
   pubchemCid: 5793
   classification: organica
@@ -440,7 +440,7 @@
 
 - id: sacarose
   name: Sacarose
-  synonyms: [açúcar, açúcar de mesa, sucrose, C12H22O11]
+  synonyms: [açúcar, açúcar de mesa, sucrose]
   formula: C12H22O11
   pubchemCid: 5988
   classification: organica
@@ -454,7 +454,7 @@
 
 - id: acido-ascorbico
   name: Ácido ascórbico
-  synonyms: [vitamina C, ascorbic acid, C6H8O6]
+  synonyms: [vitamina C, ascorbic acid]
   formula: C6H8O6
   pubchemCid: 54670067
   classification: organica
@@ -468,7 +468,7 @@
 
 - id: cafeina
   name: Cafeína
-  synonyms: [caffeine, guaranina, teína, C8H10N4O2]
+  synonyms: [caffeine, guaranina, teína]
   formula: C8H10N4O2
   pubchemCid: 2519
   classification: organica
@@ -482,7 +482,7 @@
 
 - id: nicotina
   name: Nicotina
-  synonyms: [nicotine, C10H14N2]
+  synonyms: [nicotine]
   formula: C10H14N2
   pubchemCid: 89594
   classification: organica
@@ -496,7 +496,7 @@
 
 - id: aspirina
   name: Aspirina
-  synonyms: [ácido acetilsalicílico, AAS, aspirin, C9H8O4]
+  synonyms: [ácido acetilsalicílico, AAS, aspirin]
   formula: C9H8O4
   pubchemCid: 2244
   classification: organica
@@ -510,7 +510,7 @@
 
 - id: paracetamol
   name: Paracetamol
-  synonyms: [acetaminofeno, acetaminophen, C8H9NO2]
+  synonyms: [acetaminofeno, acetaminophen]
   formula: C8H9NO2
   pubchemCid: 1983
   classification: organica
@@ -525,7 +525,7 @@
 
 - id: ibuprofeno
   name: Ibuprofeno
-  synonyms: [ibuprofen, C13H18O2]
+  synonyms: [ibuprofen]
   formula: C13H18O2
   pubchemCid: 3672
   classification: organica
@@ -540,7 +540,7 @@
 
 - id: adrenalina
   name: Adrenalina
-  synonyms: [epinefrina, epinephrine, adrenaline, C9H13NO3]
+  synonyms: [epinefrina, epinephrine, adrenaline]
   formula: C9H13NO3
   pubchemCid: 5816
   classification: organica
@@ -554,7 +554,7 @@
 
 - id: dopamina
   name: Dopamina
-  synonyms: [dopamine, C8H11NO2]
+  synonyms: [dopamine]
   formula: C8H11NO2
   pubchemCid: 681
   classification: organica
@@ -568,7 +568,7 @@
 
 - id: serotonina
   name: Serotonina
-  synonyms: [serotonin, C10H12N2O]
+  synonyms: [serotonin]
   formula: C10H12N2O
   pubchemCid: 5202
   classification: organica
@@ -582,7 +582,7 @@
 
 - id: colesterol
   name: Colesterol
-  synonyms: [cholesterol, C27H46O]
+  synonyms: [cholesterol]
   formula: C27H46O
   pubchemCid: 5997
   classification: organica

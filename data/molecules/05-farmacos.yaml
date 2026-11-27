@@ -1,0 +1,253 @@
+# Fármacos e psicoativos conhecidos.
+
+- id: penicilina-g
+  name: Penicilina G
+  synonyms: [benzilpenicilina, penicillin G]
+  formula: C16H18N2O4S
+  pubchemCid: 5904
+  classification: organica
+  functionalClasses: [amida, acido-carboxilico]
+  state25C: solido
+  polarity: polar
+  acidBase: acido
+  uses: [medicamento]
+  description: O primeiro antibiótico, descoberto num mofo.
+  difficulty: 2
+
+- id: amoxicilina
+  name: Amoxicilina
+  synonyms: [amoxicillin]
+  formula: C16H19N3O5S
+  pubchemCid: 33613
+  classification: organica
+  functionalClasses: [amida, acido-carboxilico, amina, fenol]
+  state25C: solido
+  polarity: polar
+  acidBase: acido
+  uses: [medicamento]
+  description: O antibiótico mais receitado para infecções comuns.
+  difficulty: 2
+
+- id: diazepam
+  name: Diazepam
+  synonyms: [Valium, diazepam]
+  formula: C16H13ClN2O
+  pubchemCid: 3016
+  classification: organica
+  functionalClasses: [amida, haleto, aromatico]
+  state25C: solido
+  polarity: apolar
+  acidBase: neutro
+  uses: [medicamento]
+  description: Calmante da família dos benzodiazepínicos.
+  difficulty: 3
+
+- id: dipirona
+  name: Dipirona
+  synonyms: [metamizol, metamizole]
+  formula: C13H17N3O4S
+  pubchemCid: 3111
+  classification: organica
+  functionalClasses: [amida, amina]
+  state25C: solido
+  polarity: polar
+  acidBase: acido
+  uses: [medicamento]
+  description: Analgésico e antitérmico muito usado no Brasil.
+  difficulty: 2
+
+- id: omeprazol
+  name: Omeprazol
+  synonyms: [omeprazole]
+  formula: C17H19N3O3S
+  pubchemCid: 4594
+  classification: organica
+  functionalClasses: [amina, eter, aromatico]
+  state25C: solido
+  polarity: polar
+  acidBase: basico
+  uses: [medicamento]
+  description: Reduz a produção de ácido no estômago.
+  difficulty: 2
+
+- id: loratadina
+  name: Loratadina
+  synonyms: [loratadine]
+  formula: C22H23ClN2O2
+  pubchemCid: 3957
+  classification: organica
+  functionalClasses: [ester, amina, haleto, aromatico]
+  state25C: solido
+  polarity: apolar
+  acidBase: neutro
+  uses: [medicamento]
+  description: Antialérgico que não dá sono.
+  difficulty: 3
+
+- id: metformina
+  name: Metformina
+  synonyms: [metformin]
+  formula: C4H11N5
+  pubchemCid: 4091
+  classification: organica
+  functionalClasses: [amina]
+  state25C: solido
+  polarity: polar
+  acidBase: basico
+  uses: [medicamento]
+  description: O remédio mais usado para diabetes tipo 2.
+  difficulty: 2
+
+- id: naproxeno
+  name: Naproxeno
+  synonyms: [naproxen]
+  formula: C14H14O3
+  pubchemCid: 156391
+  classification: organica
+  functionalClasses: [acido-carboxilico, eter, aromatico]
+  state25C: solido
+  polarity: apolar
+  acidBase: acido
+  uses: [medicamento]
+  description: Anti-inflamatório de longa duração.
+  difficulty: 3
+
+- id: diclofenaco
+  name: Diclofenaco
+  synonyms: [diclofenac]
+  formula: C14H11Cl2NO2
+  pubchemCid: 3033
+  classification: organica
+  functionalClasses: [acido-carboxilico, amina, haleto, aromatico]
+  state25C: solido
+  polarity: apolar
+  acidBase: acido
+  uses: [medicamento]
+  description: Anti-inflamatório de pomadas e comprimidos para dor.
+  difficulty: 2
+
+- id: lidocaina
+  name: Lidocaína
+  synonyms: [xilocaína, lidocaine]
+  formula: C14H22N2O
+  pubchemCid: 3676
+  classification: organica
+  functionalClasses: [amida, amina, aromatico]
+  state25C: solido
+  polarity: polar
+  acidBase: basico
+  uses: [medicamento]
+  description: Anestésico local do dentista.
+  difficulty: 2
+
+- id: cloroquina
+  name: Cloroquina
+  synonyms: [chloroquine]
+  formula: C18H26ClN3
+  pubchemCid: 2719
+  classification: organica
+  functionalClasses: [amina, haleto, aromatico]
+  state25C: solido
+  polarity: apolar
+  acidBase: basico
+  uses: [medicamento]
+  description: Antigo remédio contra malária.
+  difficulty: 2
+
+- id: morfina
+  name: Morfina
+  synonyms: [morphine]
+  formula: C17H19NO3
+  pubchemCid: 5288826
+  classification: organica
+  functionalClasses: [alcaloide, amina, fenol, alcool]
+  state25C: solido
+  polarity: polar
+  acidBase: basico
+  uses: [medicamento, biologico]
+  description: O analgésico mais potente do ópio.
+  difficulty: 2
+
+- id: codeina
+  name: Codeína
+  synonyms: [codeine]
+  formula: C18H21NO3
+  pubchemCid: 5284371
+  classification: organica
+  functionalClasses: [alcaloide, amina, eter, alcool]
+  state25C: solido
+  polarity: polar
+  acidBase: basico
+  uses: [medicamento]
+  description: Analgésico e antitussígeno derivado do ópio.
+  difficulty: 3
+
+- id: cocaina
+  name: Cocaína
+  synonyms: [cocaine]
+  formula: C17H21NO4
+  pubchemCid: 446220
+  classification: organica
+  functionalClasses: [alcaloide, amina, ester]
+  state25C: solido
+  polarity: polar
+  acidBase: basico
+  uses: [medicamento, biologico]
+  description: Alcaloide da coca; primeiro anestésico local.
+  difficulty: 2
+
+- id: thc
+  name: THC
+  synonyms: [tetra-hidrocanabinol, tetrahydrocannabinol]
+  formula: C21H30O2
+  pubchemCid: 16078
+  classification: organica
+  functionalClasses: [fenol, eter, terpeno]
+  state25C: solido
+  polarity: apolar
+  acidBase: neutro
+  uses: [medicamento, biologico]
+  description: O principal composto psicoativo da maconha.
+  difficulty: 2
+
+- id: atropina
+  name: Atropina
+  synonyms: [atropine]
+  formula: C17H23NO3
+  pubchemCid: 174174
+  classification: organica
+  functionalClasses: [alcaloide, amina, ester, alcool]
+  state25C: solido
+  polarity: polar
+  acidBase: basico
+  uses: [medicamento]
+  description: Da beladona; dilata a pupila.
+  difficulty: 3
+
+- id: anfetamina
+  name: Anfetamina
+  synonyms: [amphetamine]
+  formula: C9H13N
+  pubchemCid: 3007
+  classification: organica
+  functionalClasses: [amina, aromatico]
+  state25C: liquido
+  polarity: polar
+  acidBase: basico
+  uses: [medicamento]
+  description: Estimulante usado contra TDAH e narcolepsia.
+  difficulty: 3
+
+- id: quinina
+  name: Quinina
+  synonyms: [quinine]
+  formula: C20H24N2O2
+  pubchemCid: 3034034
+  classification: organica
+  functionalClasses: [alcaloide, amina, alcool, eter, aromatico]
+  state25C: solido
+  polarity: polar
+  acidBase: basico
+  uses: [medicamento, alimento]
+  description: O amargo da água tônica; primeiro remédio contra malária.
+  difficulty: 2

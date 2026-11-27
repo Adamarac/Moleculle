@@ -1,0 +1,788 @@
+# Orgânicas do dia a dia: solventes, combustíveis, aromas, aditivos e industriais.
+
+- id: acido-formico
+  name: Ácido fórmico
+  synonyms: [ácido metanoico, formic acid, HCOOH]
+  formula: CH2O2
+  pubchemCid: 284
+  classification: organica
+  functionalClasses: [acido-carboxilico]
+  state25C: liquido
+  polarity: polar
+  acidBase: acido
+  uses: [biologico, industria]
+  description: O ácido da picada das formigas.
+  difficulty: 2
+
+- id: acetileno
+  name: Acetileno
+  synonyms: [etino, acetylene]
+  formula: C2H2
+  pubchemCid: 6326
+  classification: organica
+  functionalClasses: [hidrocarboneto, alcino]
+  state25C: gas
+  polarity: apolar
+  acidBase: neutro
+  uses: [combustivel, industria]
+  description: Gás do maçarico de solda.
+  difficulty: 2
+
+- id: propeno
+  name: Propeno
+  synonyms: [propileno, propylene]
+  formula: C3H6
+  pubchemCid: 8252
+  classification: organica
+  functionalClasses: [hidrocarboneto, alceno]
+  state25C: gas
+  polarity: apolar
+  acidBase: neutro
+  uses: [industria]
+  description: Matéria-prima do polipropileno das embalagens.
+  difficulty: 3
+
+- id: hexano
+  name: Hexano
+  synonyms: [hexane]
+  formula: C6H14
+  pubchemCid: 8058
+  classification: organica
+  functionalClasses: [hidrocarboneto, alcano]
+  state25C: liquido
+  polarity: apolar
+  acidBase: neutro
+  uses: [industria]
+  description: Solvente que extrai óleo de soja e cola sapatos.
+  difficulty: 2
+
+- id: octano
+  name: Octano
+  synonyms: [octane]
+  formula: C8H18
+  pubchemCid: 356
+  classification: organica
+  functionalClasses: [hidrocarboneto, alcano]
+  state25C: liquido
+  polarity: apolar
+  acidBase: neutro
+  uses: [combustivel]
+  description: Dá nome à octanagem da gasolina.
+  difficulty: 2
+
+- id: isooctano
+  name: Isoctano
+  synonyms: ["2,2,4-trimetilpentano", isooctane]
+  formula: C8H18
+  pubchemCid: 10907
+  classification: organica
+  functionalClasses: [hidrocarboneto, alcano]
+  state25C: liquido
+  polarity: apolar
+  acidBase: neutro
+  uses: [combustivel]
+  description: Referência de octanagem 100 da gasolina.
+  difficulty: 3
+
+- id: ciclohexano
+  name: Ciclo-hexano
+  synonyms: [cyclohexane]
+  formula: C6H12
+  pubchemCid: 8078
+  classification: organica
+  functionalClasses: [hidrocarboneto, alcano]
+  state25C: liquido
+  polarity: apolar
+  acidBase: neutro
+  uses: [industria]
+  description: Anel de seis carbonos saturado; precursor do náilon.
+  difficulty: 3
+
+- id: tolueno
+  name: Tolueno
+  synonyms: [metilbenzeno, toluene]
+  formula: C7H8
+  pubchemCid: 1140
+  classification: organica
+  functionalClasses: [hidrocarboneto, aromatico]
+  state25C: liquido
+  polarity: apolar
+  acidBase: neutro
+  uses: [industria]
+  description: Solvente de tintas e colas; benzeno com um metil.
+  difficulty: 2
+
+- id: naftaleno
+  name: Naftaleno
+  synonyms: [naftalina, naphthalene]
+  formula: C10H8
+  pubchemCid: 931
+  classification: organica
+  functionalClasses: [hidrocarboneto, aromatico]
+  state25C: solido
+  polarity: apolar
+  acidBase: neutro
+  uses: [industria, limpeza]
+  description: A naftalina das bolinhas contra traças.
+  difficulty: 2
+
+- id: estireno
+  name: Estireno
+  synonyms: [vinilbenzeno, styrene]
+  formula: C8H8
+  pubchemCid: 7501
+  classification: organica
+  functionalClasses: [hidrocarboneto, aromatico, alceno]
+  state25C: liquido
+  polarity: apolar
+  acidBase: neutro
+  uses: [industria]
+  description: Monômero do isopor e do poliestireno.
+  difficulty: 3
+
+- id: fenol
+  name: Fenol
+  synonyms: [ácido fênico, phenol]
+  formula: C6H6O
+  pubchemCid: 996
+  classification: organica
+  functionalClasses: [fenol, aromatico]
+  state25C: solido
+  polarity: polar
+  acidBase: acido
+  uses: [industria, medicamento]
+  description: Primeiro antisséptico cirúrgico; hoje faz plásticos.
+  difficulty: 2
+
+- id: anilina
+  name: Anilina
+  synonyms: [fenilamina, aniline]
+  formula: C6H7N
+  pubchemCid: 6115
+  classification: organica
+  functionalClasses: [amina, aromatico]
+  state25C: liquido
+  polarity: polar
+  acidBase: basico
+  uses: [industria]
+  description: Base dos primeiros corantes sintéticos.
+  difficulty: 3
+
+- id: piridina
+  name: Piridina
+  synonyms: [pyridine]
+  formula: C5H5N
+  pubchemCid: 1049
+  classification: organica
+  functionalClasses: [amina, aromatico]
+  state25C: liquido
+  polarity: polar
+  acidBase: basico
+  uses: [industria]
+  description: Anel aromático com um nitrogênio; cheiro de peixe.
+  difficulty: 3
+
+- id: acetaldeido
+  name: Acetaldeído
+  synonyms: [etanal, acetaldehyde]
+  formula: C2H4O
+  pubchemCid: 177
+  classification: organica
+  functionalClasses: [aldeido]
+  state25C: gas
+  polarity: polar
+  acidBase: neutro
+  uses: [biologico, industria]
+  description: O que o fígado produz ao quebrar o álcool; causa a ressaca.
+  difficulty: 2
+  notes: Ferve a 20 °C, logo é gás a 25 °C.
+
+- id: benzaldeido
+  name: Benzaldeído
+  synonyms: [benzaldehyde]
+  formula: C7H6O
+  pubchemCid: 240
+  classification: organica
+  functionalClasses: [aldeido, aromatico]
+  state25C: liquido
+  polarity: polar
+  acidBase: neutro
+  uses: [alimento, industria]
+  description: Aroma artificial de amêndoa e cereja.
+  difficulty: 3
+
+- id: acido-propanoico
+  name: Ácido propanoico
+  synonyms: [ácido propiônico, propionic acid]
+  formula: C3H6O2
+  pubchemCid: 1032
+  classification: organica
+  functionalClasses: [acido-carboxilico]
+  state25C: liquido
+  polarity: polar
+  acidBase: acido
+  uses: [alimento, industria]
+  description: Conservante de pães; cheiro de queijo suíço.
+  difficulty: 3
+
+- id: acido-butirico
+  name: Ácido butírico
+  synonyms: [ácido butanoico, butyric acid]
+  formula: C4H8O2
+  pubchemCid: 264
+  classification: organica
+  functionalClasses: [acido-carboxilico]
+  state25C: liquido
+  polarity: polar
+  acidBase: acido
+  uses: [alimento, biologico]
+  description: O cheiro de manteiga rançosa e de vômito.
+  difficulty: 3
+
+- id: acido-benzoico
+  name: Ácido benzoico
+  synonyms: [benzoic acid]
+  formula: C7H6O2
+  pubchemCid: 243
+  classification: organica
+  functionalClasses: [acido-carboxilico, aromatico]
+  state25C: solido
+  polarity: polar
+  acidBase: acido
+  uses: [alimento, industria]
+  description: Conservante de refrigerantes e sucos.
+  difficulty: 2
+
+- id: acido-oxalico
+  name: Ácido oxálico
+  synonyms: [oxalic acid]
+  formula: C2H2O4
+  pubchemCid: 971
+  classification: organica
+  functionalClasses: [acido-carboxilico]
+  state25C: solido
+  polarity: polar
+  acidBase: acido
+  uses: [limpeza, biologico]
+  description: No espinafre e no ruibarbo; tira ferrugem e manchas.
+  difficulty: 3
+
+- id: acido-latico
+  name: Ácido lático
+  synonyms: [ácido láctico, lactic acid]
+  formula: C3H6O3
+  pubchemCid: 612
+  classification: organica
+  functionalClasses: [acido-carboxilico, alcool]
+  state25C: liquido
+  polarity: polar
+  acidBase: acido
+  uses: [alimento, biologico]
+  description: Do iogurte e dos músculos cansados.
+  difficulty: 2
+
+- id: acido-malico
+  name: Ácido málico
+  synonyms: [malic acid]
+  formula: C4H6O5
+  pubchemCid: 525
+  classification: organica
+  functionalClasses: [acido-carboxilico, alcool]
+  state25C: solido
+  polarity: polar
+  acidBase: acido
+  uses: [alimento]
+  description: O azedinho da maçã verde.
+  difficulty: 3
+
+- id: acido-tartarico
+  name: Ácido tartárico
+  synonyms: [tartaric acid]
+  formula: C4H6O6
+  pubchemCid: 875
+  classification: organica
+  functionalClasses: [acido-carboxilico, alcool]
+  state25C: solido
+  polarity: polar
+  acidBase: acido
+  uses: [alimento]
+  description: Da uva e do vinho; do cremor tártaro.
+  difficulty: 3
+
+- id: acido-salicilico
+  name: Ácido salicílico
+  synonyms: [salicylic acid]
+  formula: C7H6O3
+  pubchemCid: 338
+  classification: organica
+  functionalClasses: [acido-carboxilico, fenol, aromatico]
+  state25C: solido
+  polarity: polar
+  acidBase: acido
+  uses: [medicamento, cosmetico]
+  description: Da casca do salgueiro; trata acne e calos, e origina a aspirina.
+  difficulty: 2
+
+- id: isopropanol
+  name: Isopropanol
+  synonyms: [álcool isopropílico, propan-2-ol, isopropyl alcohol]
+  formula: C3H8O
+  pubchemCid: 3776
+  classification: organica
+  functionalClasses: [alcool]
+  state25C: liquido
+  polarity: polar
+  acidBase: neutro
+  uses: [limpeza, industria]
+  description: Álcool de limpar telas e eletrônicos.
+  difficulty: 2
+
+- id: butanol
+  name: Butanol
+  synonyms: [álcool butílico, butan-1-ol, butanol]
+  formula: C4H10O
+  pubchemCid: 263
+  classification: organica
+  functionalClasses: [alcool]
+  state25C: liquido
+  polarity: polar
+  acidBase: neutro
+  uses: [industria, combustivel]
+  description: Álcool de quatro carbonos; solvente e biocombustível.
+  difficulty: 3
+
+- id: etilenoglicol
+  name: Etilenoglicol
+  synonyms: [etanodiol, anticongelante, ethylene glycol]
+  formula: C2H6O2
+  pubchemCid: 174
+  classification: organica
+  functionalClasses: [alcool]
+  state25C: liquido
+  polarity: polar
+  acidBase: neutro
+  uses: [industria]
+  description: Anticongelante de radiadores; doce e tóxico.
+  difficulty: 2
+
+- id: glicerol
+  name: Glicerol
+  synonyms: [glicerina, glycerol]
+  formula: C3H8O3
+  pubchemCid: 753
+  classification: organica
+  functionalClasses: [alcool]
+  state25C: liquido
+  polarity: polar
+  acidBase: neutro
+  uses: [cosmetico, alimento, industria]
+  description: A glicerina dos sabonetes e hidratantes; sobra do biodiesel.
+  difficulty: 2
+
+- id: eter-dietilico
+  name: Éter dietílico
+  synonyms: [éter etílico, éter, diethyl ether]
+  formula: C4H10O
+  pubchemCid: 3283
+  classification: organica
+  functionalClasses: [eter]
+  state25C: liquido
+  polarity: apolar
+  acidBase: neutro
+  uses: [medicamento, industria]
+  description: O éter dos primeiros anestésicos; muito inflamável.
+  difficulty: 2
+  notes: Pouco polar; tratado como apolar.
+
+- id: acetato-de-etila
+  name: Acetato de etila
+  synonyms: [etanoato de etila, ethyl acetate]
+  formula: C4H8O2
+  pubchemCid: 8857
+  classification: organica
+  functionalClasses: [ester]
+  state25C: liquido
+  polarity: polar
+  acidBase: neutro
+  uses: [limpeza, industria, alimento]
+  description: Cheiro de removedor de esmalte e de pera.
+  difficulty: 2
+
+- id: cloroformio
+  name: Clorofórmio
+  synonyms: [triclorometano, chloroform]
+  formula: CHCl3
+  pubchemCid: 6212
+  classification: organica
+  functionalClasses: [haleto]
+  state25C: liquido
+  polarity: polar
+  acidBase: neutro
+  uses: [industria, medicamento]
+  description: Antigo anestésico; solvente de laboratório.
+  difficulty: 2
+
+- id: diclorometano
+  name: Diclorometano
+  synonyms: [cloreto de metileno, dichloromethane]
+  formula: CH2Cl2
+  pubchemCid: 6344
+  classification: organica
+  functionalClasses: [haleto]
+  state25C: liquido
+  polarity: polar
+  acidBase: neutro
+  uses: [industria]
+  description: Solvente que descafeína o café e remove tintas.
+  difficulty: 3
+
+- id: tetracloreto-de-carbono
+  name: Tetracloreto de carbono
+  synonyms: [tetraclorometano, carbon tetrachloride]
+  formula: CCl4
+  pubchemCid: 5943
+  classification: organica
+  functionalClasses: [haleto]
+  state25C: liquido
+  polarity: apolar
+  acidBase: neutro
+  uses: [industria]
+  description: Antigo solvente de lavagem a seco, banido por destruir o ozônio.
+  difficulty: 3
+
+- id: cfc-12
+  name: CFC-12
+  synonyms: [diclorodifluorometano, freon-12, dichlorodifluoromethane]
+  formula: CCl2F2
+  pubchemCid: 6391
+  classification: organica
+  functionalClasses: [haleto]
+  state25C: gas
+  polarity: polar
+  acidBase: neutro
+  uses: [industria]
+  description: O gás de geladeira que abriu o buraco na camada de ozônio.
+  difficulty: 3
+
+- id: cloreto-de-vinila
+  name: Cloreto de vinila
+  synonyms: [cloroeteno, vinyl chloride]
+  formula: C2H3Cl
+  pubchemCid: 6338
+  classification: organica
+  functionalClasses: [haleto, alceno]
+  state25C: gas
+  polarity: polar
+  acidBase: neutro
+  uses: [industria]
+  description: Monômero do PVC dos canos e janelas.
+  difficulty: 3
+
+- id: metilamina
+  name: Metilamina
+  synonyms: [methylamine]
+  formula: CH5N
+  pubchemCid: 6329
+  classification: organica
+  functionalClasses: [amina]
+  state25C: gas
+  polarity: polar
+  acidBase: basico
+  uses: [industria]
+  description: A amina mais simples; cheiro de peixe.
+  difficulty: 3
+
+- id: trimetilamina
+  name: Trimetilamina
+  synonyms: [trimethylamine]
+  formula: C3H9N
+  pubchemCid: 1146
+  classification: organica
+  functionalClasses: [amina]
+  state25C: gas
+  polarity: polar
+  acidBase: basico
+  uses: [biologico, industria]
+  description: O cheiro de peixe estragado.
+  difficulty: 3
+
+- id: bisfenol-a
+  name: Bisfenol A
+  synonyms: [BPA, bisphenol A]
+  formula: C15H16O2
+  pubchemCid: 6623
+  classification: organica
+  functionalClasses: [fenol, aromatico]
+  state25C: solido
+  polarity: polar
+  acidBase: acido
+  uses: [industria]
+  description: Do policarbonato e de resinas; polêmico por imitar hormônios.
+  difficulty: 3
+  notes: Fenol, ácido fraco.
+
+- id: tnt
+  name: TNT
+  synonyms: [trinitrotolueno, trinitrotoluene]
+  formula: C7H5N3O6
+  pubchemCid: 8376
+  classification: organica
+  functionalClasses: [nitro, aromatico]
+  state25C: solido
+  polarity: polar
+  acidBase: neutro
+  uses: [industria]
+  description: O explosivo que serve de medida para bombas.
+  difficulty: 2
+
+- id: nitroglicerina
+  name: Nitroglicerina
+  synonyms: [trinitrato de glicerila, nitroglycerin]
+  formula: C3H5N3O9
+  pubchemCid: 4510
+  classification: organica
+  functionalClasses: [nitro, ester]
+  state25C: liquido
+  polarity: polar
+  acidBase: neutro
+  uses: [industria, medicamento]
+  description: Explosivo da dinamite e remédio para o coração.
+  difficulty: 2
+
+- id: ddt
+  name: DDT
+  synonyms: [diclorodifeniltricloroetano]
+  formula: C14H9Cl5
+  pubchemCid: 3036
+  classification: organica
+  functionalClasses: [haleto, aromatico]
+  state25C: solido
+  polarity: apolar
+  acidBase: neutro
+  uses: [agricultura]
+  description: Inseticida que combateu a malária e foi banido por se acumular na cadeia alimentar.
+  difficulty: 2
+
+- id: glifosato
+  name: Glifosato
+  synonyms: [glyphosate]
+  formula: C3H8NO5P
+  pubchemCid: 3496
+  classification: organica
+  functionalClasses: [aminoacido]
+  state25C: solido
+  polarity: polar
+  acidBase: acido
+  uses: [agricultura]
+  description: O herbicida mais usado do mundo.
+  difficulty: 2
+
+- id: vanilina
+  name: Vanilina
+  synonyms: [vanillin]
+  formula: C8H8O3
+  pubchemCid: 1183
+  classification: organica
+  functionalClasses: [aldeido, fenol, eter, aromatico]
+  state25C: solido
+  polarity: polar
+  acidBase: neutro
+  uses: [alimento, cosmetico]
+  description: O aroma de baunilha.
+  difficulty: 1
+
+- id: mentol
+  name: Mentol
+  synonyms: [menthol]
+  formula: C10H20O
+  pubchemCid: 1254
+  classification: organica
+  functionalClasses: [alcool, terpeno]
+  state25C: solido
+  polarity: apolar
+  acidBase: neutro
+  uses: [cosmetico, alimento, medicamento]
+  description: A sensação de frescor da hortelã.
+  difficulty: 2
+
+- id: limoneno
+  name: Limoneno
+  synonyms: [limonene]
+  formula: C10H16
+  pubchemCid: 22311
+  classification: organica
+  functionalClasses: [hidrocarboneto, alceno, terpeno]
+  state25C: liquido
+  polarity: apolar
+  acidBase: neutro
+  uses: [alimento, limpeza, cosmetico]
+  description: O cheiro da casca de laranja e de limão.
+  difficulty: 2
+
+- id: cinamaldeido
+  name: Cinamaldeído
+  synonyms: [cinnamaldehyde]
+  formula: C9H8O
+  pubchemCid: 637511
+  classification: organica
+  functionalClasses: [aldeido, aromatico, alceno]
+  state25C: liquido
+  polarity: polar
+  acidBase: neutro
+  uses: [alimento, cosmetico]
+  description: O sabor e o cheiro da canela.
+  difficulty: 3
+
+- id: eugenol
+  name: Eugenol
+  synonyms: [eugenol]
+  formula: C10H12O2
+  pubchemCid: 3314
+  classification: organica
+  functionalClasses: [fenol, eter, aromatico]
+  state25C: liquido
+  polarity: polar
+  acidBase: neutro
+  uses: [alimento, medicamento, cosmetico]
+  description: O óleo do cravo-da-índia, anestésico de dentista.
+  difficulty: 3
+
+- id: capsaicina
+  name: Capsaicina
+  synonyms: [capsaicin]
+  formula: C18H27NO3
+  pubchemCid: 1548943
+  classification: organica
+  functionalClasses: [amida, fenol, aromatico]
+  state25C: solido
+  polarity: apolar
+  acidBase: neutro
+  uses: [alimento, medicamento]
+  description: O que faz a pimenta arder.
+  difficulty: 2
+
+- id: geosmina
+  name: Geosmina
+  synonyms: [geosmin]
+  formula: C12H22O
+  pubchemCid: 29746
+  classification: organica
+  functionalClasses: [alcool, terpeno]
+  state25C: liquido
+  polarity: apolar
+  acidBase: neutro
+  uses: [biologico]
+  description: O cheiro de terra molhada depois da chuva.
+  difficulty: 3
+
+- id: cumarina
+  name: Cumarina
+  synonyms: [coumarin]
+  formula: C9H6O2
+  pubchemCid: 323
+  classification: organica
+  functionalClasses: [lactona, aromatico]
+  state25C: solido
+  polarity: polar
+  acidBase: neutro
+  uses: [cosmetico, alimento]
+  description: Cheiro de feno recém-cortado; origem dos anticoagulantes.
+  difficulty: 3
+
+- id: fenolftaleina
+  name: Fenolftaleína
+  synonyms: [phenolphthalein]
+  formula: C20H14O4
+  pubchemCid: 4764
+  classification: organica
+  functionalClasses: [fenol, lactona, aromatico]
+  state25C: solido
+  polarity: polar
+  acidBase: acido
+  uses: [industria]
+  description: O indicador que fica rosa em meio básico.
+  difficulty: 2
+
+- id: indigo
+  name: Índigo
+  synonyms: [anil, indigo]
+  formula: C16H10N2O2
+  pubchemCid: 10215
+  classification: organica
+  functionalClasses: [amina, cetona, aromatico]
+  state25C: solido
+  polarity: polar
+  acidBase: neutro
+  uses: [industria]
+  description: O corante azul do jeans.
+  difficulty: 3
+
+- id: sacarina
+  name: Sacarina
+  synonyms: [saccharin]
+  formula: C7H5NO3S
+  pubchemCid: 5143
+  classification: organica
+  functionalClasses: [amida, aromatico]
+  state25C: solido
+  polarity: polar
+  acidBase: acido
+  uses: [alimento]
+  description: O primeiro adoçante artificial.
+  difficulty: 2
+
+- id: aspartame
+  name: Aspartame
+  synonyms: [aspartame]
+  formula: C14H18N2O5
+  pubchemCid: 134601
+  classification: organica
+  functionalClasses: [ester, amida, aminoacido]
+  state25C: solido
+  polarity: polar
+  acidBase: neutro
+  uses: [alimento]
+  description: Adoçante de refrigerantes diet, feito de dois aminoácidos.
+  difficulty: 2
+
+- id: acido-estearico
+  name: Ácido esteárico
+  synonyms: [stearic acid]
+  formula: C18H36O2
+  pubchemCid: 5281
+  classification: organica
+  functionalClasses: [acido-carboxilico, acido-graxo]
+  state25C: solido
+  polarity: apolar
+  acidBase: acido
+  uses: [cosmetico, alimento, industria]
+  description: Ácido graxo saturado de velas e sabões.
+  difficulty: 3
+
+- id: acido-oleico
+  name: Ácido oleico
+  synonyms: [oleic acid]
+  formula: C18H34O2
+  pubchemCid: 445639
+  classification: organica
+  functionalClasses: [acido-carboxilico, acido-graxo, alceno]
+  state25C: liquido
+  polarity: apolar
+  acidBase: acido
+  uses: [alimento, cosmetico]
+  description: O principal ácido graxo do azeite de oliva.
+  difficulty: 3
+
+- id: acido-palmitico
+  name: Ácido palmítico
+  synonyms: [palmitic acid]
+  formula: C16H32O2
+  pubchemCid: 985
+  classification: organica
+  functionalClasses: [acido-carboxilico, acido-graxo]
+  state25C: solido
+  polarity: apolar
+  acidBase: acido
+  uses: [alimento, cosmetico]
+  description: O ácido graxo mais comum na gordura animal e no óleo de palma.
+  difficulty: 3

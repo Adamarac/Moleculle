@@ -12,6 +12,7 @@ export const USES = [
   'industria',
   'biologico',
   'agricultura',
+  'cosmetico',
 ] as const;
 export const FUNCTIONAL_CLASSES = [
   'hidrocarboneto',
@@ -39,6 +40,15 @@ export const FUNCTIONAL_CLASSES = [
   'sal',
   'peroxido',
   'substancia-simples',
+  'hidreto',
+  'haleto',
+  'nitro',
+  'nitrila',
+  'tiol',
+  'terpeno',
+  'acido-graxo',
+  'nucleobase',
+  'lactona',
 ] as const;
 
 export const moleculeSourceSchema = z.strictObject({
