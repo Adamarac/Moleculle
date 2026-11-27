@@ -45,3 +45,9 @@ describe('search: nome principal antes de sinônimo', () => {
     expect(ids).toEqual(['hidrogenio', 'bicarbonato']);
   });
 });
+
+describe('search: fórmula', () => {
+  it('encontra pela fórmula molecular', () => {
+    expect(createSearch([agua, etanol, metano])('h2o').map((m) => m.id)).toEqual(['agua']);
+  });
+});
