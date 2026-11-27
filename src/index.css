@@ -9,3 +9,23 @@
 body {
   @apply bg-slate-950 text-slate-100 antialiased;
 }
+
+/* Primeira coluna (molécula) mais larga; as nove de atributos iguais. */
+.grid-cols-guess {
+  grid-template-columns: 1.4fr repeat(9, 1fr);
+}
+
+@keyframes flip {
+  from {
+    transform: rotateX(90deg);
+    opacity: 0;
+  }
+  to {
+    transform: rotateX(0);
+    opacity: 1;
+  }
+}
+
+.cell-flip {
+  animation: flip 0.45s ease-out both;
+}

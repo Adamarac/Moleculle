@@ -1,15 +1,78 @@
-export function App() {
+import { useState } from 'react';
+import { molecules } from '../data/molecules';
+import { createSearch } from '../data/search';
+import { GuessGrid } from '../ui/GuessGrid';
+import { HintPanel } from '../ui/HintPanel';
+import { HowToPlayDialog } from '../ui/HowToPlayDialog';
+import { SearchBox } from '../ui/SearchBox';
+import { StatsDialog } from '../ui/StatsDialog';
+import { WinDialog } from '../ui/WinDialog';
+import { useGame } from './useGame';
+
+const search = createSearch(molecules);
+
+export function App({ now }: { now?: Date }) {
+  const [today] = useState(() => now ?? new Date());
+  const game = useGame(today);
+  const [dialog, setDialog] = useState<'win' | 'stats' | 'help' | null>(game.won ? 'win' : null);
+
+  const searchAvailable = (query: string) => search(query, game.guessedIds);
+
+  function onGuess(id: string) {
+    if (game.guess(id)) setDialog('win');
+  }
+
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center gap-4 p-6 text-center">
-      <h1 className="text-5xl font-bold tracking-tight">Moleculle</h1>
-      <p className="max-w-md text-lg text-slate-300">
-        Adivinhe a molécula do dia. Um jogo diário de química, em breve.
-      </p>
-      <div className="flex gap-2" aria-hidden="true">
-        <span className="bg-correct size-8 rounded" />
-        <span className="bg-partial size-8 rounded" />
-        <span className="bg-wrong size-8 rounded" />
-      </div>
-    </main>
+    <div className="mx-auto flex min-h-screen max-w-5xl flex-col items-center gap-6 px-4 py-6">
+      <header className="flex w-full items-center justify-between">
+        <button
+          type="button"
+          onClick={() => setDialog('help')}
+          aria-label="Como jogar"
+          className="rounded-full border border-slate-600 px-3 py-1 text-sm hover:bg-slate-800"
+        >
+          ?
+        </button>
+        <h1 className="text-3xl font-bold tracking-tight">
+          Moleculle <span className="text-base font-normal text-slate-400">#{game.dayNumber}</span>
+        </h1>
+        <button
+          type="button"
+          onClick={() => setDialog('stats')}
+          aria-label="Estatísticas"
+          className="rounded-full border border-slate-600 px-3 py-1 text-sm hover:bg-slate-800"
+        >
+          ▦
+        </button>
+      </header>
+
+      {game.won ? (
+        <button
+          type="button"
+          onClick={() => setDialog('win')}
+          className="bg-correct rounded-lg px-4 py-2 font-semibold text-white"
+        >
+          Você acertou em {game.guesses.length} {game.guesses.length === 1 ? 'chute' : 'chutes'}!
+        </button>
+      ) : (
+        <>
+          <SearchBox search={searchAvailable} onSelect={onGuess} />
+          <HintPanel guessCount={game.guesses.length} secret={game.secret} />
+        </>
+      )}
+
+      <GuessGrid guesses={game.guesses} />
+
+      <WinDialog
+        open={dialog === 'win'}
+        onClose={() => setDialog(null)}
+        secret={game.secret}
+        guesses={game.guesses}
+        dayNumber={game.dayNumber}
+        onShowStats={() => setDialog('stats')}
+      />
+      <StatsDialog open={dialog === 'stats'} onClose={() => setDialog(null)} stats={game.stats} />
+      <HowToPlayDialog open={dialog === 'help'} onClose={() => setDialog(null)} />
+    </div>
   );
 }
