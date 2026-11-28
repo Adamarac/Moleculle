@@ -49,7 +49,7 @@ Fases curtas, cada uma terminando com algo jogável ou verificável. Estimativas
 
 ## Fase 4 — Conteúdo e polimento (contínuo, 1ª rodada 3 dias)
 
-- [x] Expandir banco para **150 moléculas** (196 feitas; revisão química ainda pendente).
+- [x] Expandir banco para **150 moléculas** (196 feitas; revisão química feita em 27/11/2026).
 - [x] Página "Como jogar" com exemplo ilustrado (diálogo + página /como-jogar).
 - [x] Páginas "Sobre" e "Política de privacidade" (/sobre, /privacidade), com robots.txt e sitemap.
 - [x] Acessibilidade: contraste, leitura de tela nos quadradinhos (texto alternativo "maior", "menor", "parcial"), foco visível.
