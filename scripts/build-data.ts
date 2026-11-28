@@ -1,4 +1,6 @@
 import { readdir, readFile, writeFile } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+import { format, resolveConfig } from 'prettier';
 import { parse } from 'yaml';
 import { z } from 'zod';
 import { moleculeSourceSchema, type Molecule, type MoleculeSource } from '../src/data/schema';
@@ -12,6 +14,12 @@ const CACHE = new URL('../data/pubchem-cache.json', import.meta.url);
 const OUT_MOLECULES = new URL('../src/data/molecules.json', import.meta.url);
 const OUT_ORDER = new URL('../src/data/order.json', import.meta.url);
 const ORDER_SEED = 20261127;
+
+// Grava JSON no mesmo estilo do Prettier, para a CI não ver diferença.
+async function writeJson(path: URL, data: unknown): Promise<void> {
+  const config = (await resolveConfig(fileURLToPath(path))) ?? {};
+  await writeFile(path, await format(JSON.stringify(data), { ...config, parser: 'json' }));
+}
 
 function fail(message: string): never {
   console.error(`\nERRO: ${message}`);
@@ -78,9 +86,9 @@ async function main() {
   await saveCache(CACHE, cache);
   if (mismatches.length) fail(`fórmulas diferentes:\n  ${mismatches.join('\n  ')}`);
 
-  await writeFile(OUT_MOLECULES, JSON.stringify(molecules, null, 2) + '\n');
+  await writeJson(OUT_MOLECULES, molecules);
   const order = await buildOrder(molecules.map((m) => m.id));
-  await writeFile(OUT_ORDER, JSON.stringify(order, null, 2) + '\n');
+  await writeJson(OUT_ORDER, order);
 
   console.log(`\n${molecules.length} moléculas gravadas.`);
 }
