@@ -1,4 +1,6 @@
 import { useState } from 'react';
+import { AdSlot } from '../ads/AdSlot';
+import { ADSENSE_SLOT_MAIN } from '../ads/config';
 import { molecules } from '../data/molecules';
 import { createSearch } from '../data/search';
 import { AboutDialog } from '../ui/AboutDialog';
@@ -107,6 +109,8 @@ export function App({ now }: { now?: Date }) {
       )}
 
       <GuessGrid guesses={game.guesses} />
+
+      <AdSlot slot={ADSENSE_SLOT_MAIN} className="mt-4" />
 
       <footer className="mt-auto pt-6 text-sm text-slate-500">
         <button type="button" onClick={() => setDialog('about')} className="hover:text-slate-300">

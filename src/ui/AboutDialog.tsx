@@ -1,3 +1,4 @@
+import { adsEnabled } from '../ads/config';
 import { molecules } from '../data/molecules';
 import { Modal } from './Modal';
 
@@ -36,7 +37,22 @@ export function AboutDialog({ open, onClose }: { open: boolean; onClose: () => v
           </a>
           .
         </p>
-        <p>Seu progresso fica salvo só no seu navegador. Nenhum dado é enviado a servidores.</p>
+        <p>Seu progresso fica salvo só no seu navegador e não é enviado a servidores.</p>
+        {adsEnabled && (
+          <p>
+            O site exibe anúncios do Google AdSense, que pode usar cookies para personalizá-los.
+            Saiba mais na{' '}
+            <a
+              href="https://policies.google.com/technologies/ads"
+              target="_blank"
+              rel="noreferrer"
+              className={link}
+            >
+              política de anúncios do Google
+            </a>
+            .
+          </p>
+        )}
       </div>
     </Modal>
   );
