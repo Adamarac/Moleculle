@@ -8,7 +8,7 @@ Fases curtas, cada uma terminando com algo jogável ou verificável. Estimativas
 - [x] Inicializar projeto Vite + React + TypeScript.
 - [x] Configurar Tailwind, ESLint, Prettier, Vitest.
 - [x] Criar estrutura de pastas descrita em [02-arquitetura.md](02-arquitetura.md).
-- [ ] Deploy inicial na Vercel com página "em breve", para validar o pipeline cedo.
+- [ ] Deploy inicial na Vercel (configuração pronta em `vercel.json`; falta conectar a conta).
 
 **Pronto quando**: `npm run dev`, `npm test` e `npm run build` rodam sem erro e o site está acessível em uma URL.
 
@@ -53,7 +53,7 @@ Fases curtas, cada uma terminando com algo jogável ou verificável. Estimativas
 - [x] Página "Como jogar" com exemplo ilustrado.
 - [x] Página "Sobre" com fontes de dados e créditos.
 - [x] Acessibilidade: contraste, leitura de tela nos quadradinhos (texto alternativo "maior", "menor", "parcial"), foco visível.
-- [x] Meta tags Open Graph para o link compartilhado (sem imagem ainda).
+- [x] Meta tags Open Graph para o link compartilhado, com imagem em `public/og.png`.
 - [ ] Analytics sem cookies (opcional).
 - [ ] Testar com 3–5 pessoas do público-alvo e ajustar tolerâncias e limiares de dica.
 
