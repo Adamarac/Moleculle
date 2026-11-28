@@ -61,6 +61,8 @@ Fases curtas, cada uma terminando com algo jogável ou verificável. Estimativas
 
 ## Fase 5 — Modos adicionais (pós-lançamento)
 
+- [x] **Modo Livre**: molécula aleatória, quantas vezes quiser, progresso separado do diário.
+
 Ordem sugerida pelo custo-benefício:
 
 1. **Modo Estrutura** (imagem desfocada que vai clareando) — reaproveita SmilesDrawer e a busca; só muda o feedback.

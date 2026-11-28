@@ -48,6 +48,10 @@ Como não há limite de chutes, a dificuldade vem dos atributos. Para evitar fru
 | 12            | Imagem da estrutura, desfocada                                           |
 | 16            | Frase descritiva ("é o açúcar do sangue")                                |
 
+### Modo Livre (feito)
+
+Alternativa ao diário para quem quer jogar várias vezes: sorteia uma molécula aleatória do banco (nunca a mesma da rodada anterior), com as mesmas regras e dicas. Tem botão para desistir e sortear outra, e "Jogar de novo" na vitória. O progresso da rodada fica salvo no navegador, separado do modo diário, e não entra nas estatísticas.
+
 ### Modos futuros (pós-MVP)
 
 - **Estrutura**: a imagem da estrutura 2D começa totalmente desfocada ou pixelada e vai ficando nítida a cada chute errado.
