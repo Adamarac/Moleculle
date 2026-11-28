@@ -72,7 +72,7 @@
 
 - id: isooctano
   name: Isoctano
-  synonyms: ["2,2,4-trimetilpentano", isooctane]
+  synonyms: ['2,2,4-trimetilpentano', isooctane]
   formula: C8H18
   pubchemCid: 10907
   classification: organica
