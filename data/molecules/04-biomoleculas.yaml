@@ -202,7 +202,7 @@
   formula: C13H16N2O2
   pubchemCid: 896
   classification: organica
-  functionalClasses: [amida, amina, aromatico]
+  functionalClasses: [amida, amina, eter, aromatico]
   state25C: solido
   polarity: polar
   acidBase: neutro
@@ -216,7 +216,7 @@
   formula: C19H28O2
   pubchemCid: 6013
   classification: organica
-  functionalClasses: [esteroide, cetona, alcool]
+  functionalClasses: [esteroide, cetona, alcool, alceno]
   state25C: solido
   polarity: apolar
   acidBase: neutro
@@ -230,13 +230,14 @@
   formula: C18H24O2
   pubchemCid: 5757
   classification: organica
-  functionalClasses: [esteroide, fenol, alcool]
+  functionalClasses: [esteroide, fenol, alcool, aromatico]
   state25C: solido
   polarity: apolar
   acidBase: neutro
   uses: [biologico, medicamento]
   description: O principal hormônio sexual feminino.
   difficulty: 2
+  notes: Fenol numa molécula grande e pouco solúvel; tratado como neutro.
 
 - id: progesterona
   name: Progesterona
@@ -244,7 +245,7 @@
   formula: C21H30O2
   pubchemCid: 5994
   classification: organica
-  functionalClasses: [esteroide, cetona]
+  functionalClasses: [esteroide, cetona, alceno]
   state25C: solido
   polarity: apolar
   acidBase: neutro
@@ -258,7 +259,7 @@
   formula: C21H30O5
   pubchemCid: 5754
   classification: organica
-  functionalClasses: [esteroide, cetona, alcool]
+  functionalClasses: [esteroide, cetona, alcool, alceno]
   state25C: solido
   polarity: apolar
   acidBase: neutro
@@ -286,13 +287,14 @@
   formula: C27H44O
   pubchemCid: 5280795
   classification: organica
-  functionalClasses: [vitamina, esteroide, alcool]
+  functionalClasses: [vitamina, esteroide, alcool, alceno]
   state25C: solido
   polarity: apolar
   acidBase: neutro
   uses: [biologico, medicamento]
   description: A vitamina D, que a pele produz no sol.
   difficulty: 2
+  notes: Secoesteroide (anel B aberto); mantido como esteroide, como nos livros.
 
 - id: alfa-tocoferol
   name: Alfa-tocoferol
@@ -405,6 +407,7 @@
   uses: [biologico]
   description: O T do DNA.
   difficulty: 3
+  notes: Chamada de base nitrogenada, mas em água é praticamente neutra.
 
 - id: uracila
   name: Uracila
@@ -419,6 +422,7 @@
   uses: [biologico]
   description: O U do RNA, no lugar da timina.
   difficulty: 3
+  notes: Chamada de base nitrogenada, mas em água é praticamente neutra.
 
 - id: atp
   name: ATP
@@ -426,7 +430,7 @@
   formula: C10H16N5O13P3
   pubchemCid: 5957
   classification: organica
-  functionalClasses: [nucleobase, carboidrato, ester]
+  functionalClasses: [nucleobase, carboidrato, ester, amina, aromatico]
   state25C: solido
   polarity: polar
   acidBase: acido
@@ -482,7 +486,7 @@
   formula: C7H8N4O2
   pubchemCid: 5429
   classification: organica
-  functionalClasses: [alcaloide, amida]
+  functionalClasses: [alcaloide, amida, aromatico]
   state25C: solido
   polarity: polar
   acidBase: basico

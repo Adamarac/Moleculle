@@ -392,7 +392,7 @@
   uses: [medicamento, industria]
   description: O éter dos primeiros anestésicos; muito inflamável.
   difficulty: 2
-  notes: Pouco polar; tratado como apolar.
+  notes: Pouco polar (1,15 D; 6,9 g/100 mL em água); tratado como apolar, como nos livros didáticos.
 
 - id: acetato-de-etila
   name: Acetato de etila
@@ -541,13 +541,14 @@
   formula: C3H5N3O9
   pubchemCid: 4510
   classification: organica
-  functionalClasses: [nitro, ester]
+  functionalClasses: [ester]
   state25C: liquido
   polarity: polar
   acidBase: neutro
   uses: [industria, medicamento]
   description: Explosivo da dinamite e remédio para o coração.
   difficulty: 2
+  notes: Éster de nitrato (O–NO2), não nitrocomposto (C–NO2) como o TNT.
 
 - id: ddt
   name: DDT
@@ -569,7 +570,7 @@
   formula: C3H8NO5P
   pubchemCid: 3496
   classification: organica
-  functionalClasses: [aminoacido]
+  functionalClasses: [aminoacido, acido-carboxilico, amina]
   state25C: solido
   polarity: polar
   acidBase: acido
@@ -586,10 +587,11 @@
   functionalClasses: [aldeido, fenol, eter, aromatico]
   state25C: solido
   polarity: polar
-  acidBase: neutro
+  acidBase: acido
   uses: [alimento, cosmetico]
   description: O aroma de baunilha.
   difficulty: 1
+  notes: Fenol com pKa 7,4, mais ácido que o próprio fenol.
 
 - id: mentol
   name: Mentol
@@ -642,10 +644,11 @@
   functionalClasses: [fenol, eter, aromatico]
   state25C: liquido
   polarity: polar
-  acidBase: neutro
+  acidBase: acido
   uses: [alimento, medicamento, cosmetico]
   description: O óleo do cravo-da-índia, anestésico de dentista.
   difficulty: 3
+  notes: Fenol com pKa 10,2, como o fenol.
 
 - id: capsaicina
   name: Capsaicina
@@ -653,7 +656,7 @@
   formula: C18H27NO3
   pubchemCid: 1548943
   classification: organica
-  functionalClasses: [amida, fenol, aromatico]
+  functionalClasses: [amida, fenol, eter, alceno, aromatico]
   state25C: solido
   polarity: apolar
   acidBase: neutro

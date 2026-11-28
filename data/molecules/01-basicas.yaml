@@ -226,7 +226,7 @@
   uses: [limpeza, medicamento, industria]
   description: A água oxigenada, que clareia cabelos e limpa ferimentos.
   difficulty: 1
-  notes: Ácido fraco (pKa 11,6).
+  notes: Ácido fraquíssimo (pKa 11,6); mantido como ácido, como nos livros didáticos.
 
 - id: metano
   name: Metano
@@ -458,7 +458,7 @@
   formula: C6H8O6
   pubchemCid: 54670067
   classification: organica
-  functionalClasses: [vitamina, alcool]
+  functionalClasses: [vitamina, alcool, lactona]
   state25C: solido
   polarity: polar
   acidBase: acido
@@ -472,7 +472,7 @@
   formula: C8H10N4O2
   pubchemCid: 2519
   classification: organica
-  functionalClasses: [alcaloide, amida, amina]
+  functionalClasses: [alcaloide, amida, amina, aromatico]
   state25C: solido
   polarity: polar
   acidBase: basico
@@ -486,7 +486,7 @@
   formula: C10H14N2
   pubchemCid: 89594
   classification: organica
-  functionalClasses: [alcaloide, amina]
+  functionalClasses: [alcaloide, amina, aromatico]
   state25C: liquido
   polarity: polar
   acidBase: basico
@@ -544,7 +544,7 @@
   formula: C9H13NO3
   pubchemCid: 5816
   classification: organica
-  functionalClasses: [amina, fenol, alcool]
+  functionalClasses: [amina, fenol, alcool, aromatico]
   state25C: solido
   polarity: polar
   acidBase: basico
@@ -558,7 +558,7 @@
   formula: C8H11NO2
   pubchemCid: 681
   classification: organica
-  functionalClasses: [amina, fenol]
+  functionalClasses: [amina, fenol, aromatico]
   state25C: solido
   polarity: polar
   acidBase: basico
@@ -572,7 +572,7 @@
   formula: C10H12N2O
   pubchemCid: 5202
   classification: organica
-  functionalClasses: [amina, fenol]
+  functionalClasses: [amina, fenol, aromatico]
   state25C: solido
   polarity: polar
   acidBase: basico
@@ -586,7 +586,7 @@
   formula: C27H46O
   pubchemCid: 5997
   classification: organica
-  functionalClasses: [esteroide, alcool]
+  functionalClasses: [esteroide, alcool, alceno]
   state25C: solido
   polarity: apolar
   acidBase: neutro

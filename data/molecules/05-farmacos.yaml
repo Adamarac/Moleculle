@@ -6,7 +6,7 @@
   formula: C16H18N2O4S
   pubchemCid: 5904
   classification: organica
-  functionalClasses: [amida, acido-carboxilico]
+  functionalClasses: [amida, acido-carboxilico, aromatico]
   state25C: solido
   polarity: polar
   acidBase: acido
@@ -20,7 +20,7 @@
   formula: C16H19N3O5S
   pubchemCid: 33613
   classification: organica
-  functionalClasses: [amida, acido-carboxilico, amina, fenol]
+  functionalClasses: [amida, acido-carboxilico, amina, fenol, aromatico]
   state25C: solido
   polarity: polar
   acidBase: acido
@@ -48,7 +48,7 @@
   formula: C13H17N3O4S
   pubchemCid: 3111
   classification: organica
-  functionalClasses: [amida, amina]
+  functionalClasses: [amida, amina, aromatico]
   state25C: solido
   polarity: polar
   acidBase: acido
@@ -160,7 +160,7 @@
   formula: C17H19NO3
   pubchemCid: 5288826
   classification: organica
-  functionalClasses: [alcaloide, amina, fenol, alcool]
+  functionalClasses: [alcaloide, amina, fenol, alcool, eter, aromatico]
   state25C: solido
   polarity: polar
   acidBase: basico
@@ -174,7 +174,7 @@
   formula: C18H21NO3
   pubchemCid: 5284371
   classification: organica
-  functionalClasses: [alcaloide, amina, eter, alcool]
+  functionalClasses: [alcaloide, amina, eter, alcool, aromatico]
   state25C: solido
   polarity: polar
   acidBase: basico
@@ -188,7 +188,7 @@
   formula: C17H21NO4
   pubchemCid: 446220
   classification: organica
-  functionalClasses: [alcaloide, amina, ester]
+  functionalClasses: [alcaloide, amina, ester, aromatico]
   state25C: solido
   polarity: polar
   acidBase: basico
@@ -203,12 +203,13 @@
   pubchemCid: 16078
   classification: organica
   functionalClasses: [fenol, eter, terpeno]
-  state25C: solido
+  state25C: liquido
   polarity: apolar
   acidBase: neutro
   uses: [medicamento, biologico]
   description: O principal composto psicoativo da maconha.
   difficulty: 2
+  notes: Óleo resinoso e viscoso à temperatura ambiente.
 
 - id: atropina
   name: Atropina
@@ -216,7 +217,7 @@
   formula: C17H23NO3
   pubchemCid: 174174
   classification: organica
-  functionalClasses: [alcaloide, amina, ester, alcool]
+  functionalClasses: [alcaloide, amina, ester, alcool, aromatico]
   state25C: solido
   polarity: polar
   acidBase: basico

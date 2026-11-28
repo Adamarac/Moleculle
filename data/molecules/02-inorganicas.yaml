@@ -209,7 +209,7 @@
   polarity: ionico
   acidBase: acido
   uses: [agricultura, industria]
-  description: Sal azul usado como fungicida e em piscinas.
+  description: Na forma hidratada é o sal azul usado como fungicida e em piscinas; anidro é branco.
   difficulty: 2
   notes: Solução aquosa é ácida por hidrólise do íon cobre.
 
@@ -352,8 +352,9 @@
   polarity: ionico
   acidBase: neutro
   uses: [medicamento, alimento]
-  description: Adicionado ao sal de cozinha para prevenir o bócio.
+  description: Protege a tireoide em acidentes nucleares; em vários países iodiza o sal de cozinha.
   difficulty: 2
+  notes: No Brasil o sal é iodado com iodato de potássio (KIO3), não com KI.
 
 - id: nitrato-de-prata
   name: Nitrato de prata
@@ -392,11 +393,11 @@
   functionalClasses: [hidreto]
   state25C: gas
   polarity: polar
-  acidBase: basico
+  acidBase: neutro
   uses: [agricultura, industria]
   description: Gás tóxico usado para fumigar grãos armazenados.
   difficulty: 3
-  notes: Base muito fraca.
+  notes: Base fraquíssima (pKb ≈ 27); em água a solução é praticamente neutra.
 
 - id: silano
   name: Silano
@@ -407,7 +408,7 @@
   functionalClasses: [hidreto]
   state25C: gas
   polarity: apolar
-  acidBase: nao-se-aplica
+  acidBase: neutro
   uses: [industria]
   description: O "metano do silício"; pega fogo em contato com o ar.
   difficulty: 3
@@ -435,7 +436,7 @@
   functionalClasses: [haleto]
   state25C: gas
   polarity: apolar
-  acidBase: nao-se-aplica
+  acidBase: neutro
   uses: [industria]
   description: Gás isolante elétrico; deixa a voz grave ao ser inalado.
   difficulty: 3
@@ -449,10 +450,11 @@
   functionalClasses: [oxido]
   state25C: solido
   polarity: ionico
-  acidBase: basico
+  acidBase: neutro
   uses: [cosmetico, medicamento, industria]
   description: Pó branco dos protetores solares e das pomadas para assadura.
   difficulty: 2
+  notes: Óxido anfótero (dissolve em ácidos e em bases); tratado como neutro, como a alumina.
 
 - id: dioxido-de-titanio
   name: Dióxido de titânio
