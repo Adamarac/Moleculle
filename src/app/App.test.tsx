@@ -58,3 +58,35 @@ describe('App', () => {
     expect(screen.queryByRole('option', { name: new RegExp(other.name) })).not.toBeInTheDocument();
   });
 });
+
+describe('modo livre', () => {
+  beforeEach(() => localStorage.clear());
+
+  it('sorteia uma molécula, aceita a vitória e sorteia outra ao jogar de novo', () => {
+    render(<App now={now} />);
+    fireEvent.click(screen.getByRole('tab', { name: 'Livre' }));
+    expect(screen.getByRole('heading', { name: /Moleculle/ })).toHaveTextContent('livre');
+
+    const saved = JSON.parse(localStorage.getItem('moleculle:free:v1')!) as { secretId: string };
+    const secretFree = getMolecule(saved.secretId);
+    type(secretFree.name);
+    fireEvent.keyDown(screen.getByRole('combobox'), { key: 'Enter' });
+    expect(screen.getByRole('dialog', { name: 'Você acertou!' })).toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole('button', { name: 'Jogar de novo' }));
+    expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
+    expect(screen.getByRole('combobox')).toBeInTheDocument();
+    const next = JSON.parse(localStorage.getItem('moleculle:free:v1')!) as { secretId: string };
+    expect(next.secretId).not.toBe(saved.secretId);
+  });
+
+  it('não mistura chutes entre os modos', () => {
+    render(<App now={now} />);
+    type(other.name);
+    fireEvent.keyDown(screen.getByRole('combobox'), { key: 'Enter' });
+    fireEvent.click(screen.getByRole('tab', { name: 'Livre' }));
+    expect(screen.queryByRole('table')).not.toBeInTheDocument();
+    fireEvent.click(screen.getByRole('tab', { name: 'Diário' }));
+    expect(screen.getByRole('table')).toBeInTheDocument();
+  });
+});

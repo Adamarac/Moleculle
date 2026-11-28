@@ -72,3 +72,16 @@ describe('computeStats', () => {
     expect(computeStats(state, '2026-12-06').streak).toBe(0);
   });
 });
+
+describe('modo livre', () => {
+  beforeEach(() => localStorage.clear());
+
+  it('faz ida e volta e devolve null sem partida ou com dados inválidos', async () => {
+    const { loadFreeGame, saveFreeGame } = await import('./progress');
+    expect(loadFreeGame()).toBeNull();
+    saveFreeGame({ secretId: 'agua', guesses: ['etanol'], won: false });
+    expect(loadFreeGame()).toEqual({ secretId: 'agua', guesses: ['etanol'], won: false });
+    localStorage.setItem('moleculle:free:v1', '{"guesses":"x"}');
+    expect(loadFreeGame()).toBeNull();
+  });
+});

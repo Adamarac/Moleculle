@@ -5,7 +5,7 @@ import { shareText } from './share';
 describe('shareText', () => {
   it('monta cabeçalho, uma linha por chute e o link', () => {
     const guesses = [makeGuess(agua, etanol), makeGuess(etanol, etanol)];
-    const text = shareText(42, guesses, 'https://exemplo.test');
+    const text = shareText('#42', guesses, 'https://exemplo.test');
     const lines = text.split('\n');
 
     expect(lines[0]).toBe('Moleculle #42  2 chutes');
@@ -14,7 +14,9 @@ describe('shareText', () => {
     expect(lines[3]).toBe('https://exemplo.test');
   });
 
-  it('usa singular para um chute', () => {
-    expect(shareText(1, [makeGuess(agua, agua)]).startsWith('Moleculle #1  1 chute\n')).toBe(true);
+  it('usa singular para um chute e aceita o rótulo do modo livre', () => {
+    expect(
+      shareText('livre', [makeGuess(agua, agua)]).startsWith('Moleculle livre  1 chute\n'),
+    ).toBe(true);
   });
 });
