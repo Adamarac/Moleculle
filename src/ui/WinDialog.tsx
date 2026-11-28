@@ -12,16 +12,25 @@ interface Props {
   onClose: () => void;
   secret: Molecule;
   guesses: Guess[];
-  dayNumber: number;
-  onShowStats: () => void;
+  shareLabel: string;
+  onShowStats?: () => void;
+  onPlayAgain?: () => void;
 }
 
-export function WinDialog({ open, onClose, secret, guesses, dayNumber, onShowStats }: Props) {
+export function WinDialog({
+  open,
+  onClose,
+  secret,
+  guesses,
+  shareLabel,
+  onShowStats,
+  onPlayAgain,
+}: Props) {
   const [copied, setCopied] = useState(false);
   const count = guesses.length;
 
   async function share() {
-    const text = shareText(dayNumber, [...guesses].reverse());
+    const text = shareText(shareLabel, [...guesses].reverse());
     try {
       await navigator.clipboard.writeText(text);
       setCopied(true);
@@ -35,8 +44,8 @@ export function WinDialog({ open, onClose, secret, guesses, dayNumber, onShowSta
     <Modal title="Você acertou!" open={open} onClose={onClose}>
       <div className="space-y-4 text-center">
         <p className="text-lg">
-          A molécula de hoje era <strong>{secret.name}</strong> (
-          <Formula formula={secret.formula} />) e você acertou em{' '}
+          A molécula era <strong>{secret.name}</strong> (<Formula formula={secret.formula} />) e
+          você acertou em{' '}
           <strong>
             {count} {count === 1 ? 'chute' : 'chutes'}
           </strong>
@@ -60,15 +69,26 @@ export function WinDialog({ open, onClose, secret, guesses, dayNumber, onShowSta
           >
             {copied ? 'Copiado!' : 'Compartilhar'}
           </button>
-          <button
-            type="button"
-            onClick={onShowStats}
-            className="rounded-lg bg-slate-700 px-4 py-2 font-semibold hover:bg-slate-600"
-          >
-            Estatísticas
-          </button>
+          {onShowStats && (
+            <button
+              type="button"
+              onClick={onShowStats}
+              className="rounded-lg bg-slate-700 px-4 py-2 font-semibold hover:bg-slate-600"
+            >
+              Estatísticas
+            </button>
+          )}
+          {onPlayAgain && (
+            <button
+              type="button"
+              onClick={onPlayAgain}
+              className="rounded-lg bg-sky-700 px-4 py-2 font-semibold text-white hover:bg-sky-600"
+            >
+              Jogar de novo
+            </button>
+          )}
         </div>
-        <Countdown />
+        {onPlayAgain ? null : <Countdown />}
       </div>
     </Modal>
   );
