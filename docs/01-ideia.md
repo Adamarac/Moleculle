@@ -86,7 +86,7 @@ Fontes dos dados: PubChem (massa molar, fórmula, SMILES), Wikipedia (uso, estad
 
 ## Perguntas abertas
 
-- Nome definitivo do jogo e domínio.
+- Nome definitivo do jogo e domínio próprio (hoje em https://moleculle.vercel.app).
 - ~~Fuso horário da troca diária~~ Decidido: meia-noite local do jogador.
 - Se a massa molar deve ser comparada com tolerância (amarelo) ou só com setas.
 - Quantas dicas e em quais limiares (os valores acima são ponto de partida).

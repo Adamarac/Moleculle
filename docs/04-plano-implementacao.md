@@ -8,7 +8,7 @@ Fases curtas, cada uma terminando com algo jogável ou verificável. Estimativas
 - [x] Inicializar projeto Vite + React + TypeScript.
 - [x] Configurar Tailwind, ESLint, Prettier, Vitest.
 - [x] Criar estrutura de pastas descrita em [02-arquitetura.md](02-arquitetura.md).
-- [ ] Deploy inicial na Vercel (configuração pronta em `vercel.json`; falta conectar a conta).
+- [x] Deploy inicial na Vercel: https://moleculle.vercel.app
 
 **Pronto quando**: `npm run dev`, `npm test` e `npm run build` rodam sem erro e o site está acessível em uma URL.
 

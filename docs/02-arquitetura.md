@@ -149,7 +149,7 @@ Moleculle #42  7 chutes
 🟥🟨🟩🟩⬆️🟥🟩🟥🟨
 🟩🟩🟨🟩⬇️🟩🟩🟩🟩
 ...
-https://moleculle.app
+https://moleculle.vercel.app
 ```
 
 Copiado para o clipboard com `navigator.clipboard.writeText`; fallback com `navigator.share` em mobile.
