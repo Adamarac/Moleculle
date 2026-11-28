@@ -100,3 +100,27 @@ export function computeStats(state: SavedState, todayKey: string): Stats {
     maxStreak,
   };
 }
+
+const FREE_KEY = 'moleculle:free:v1';
+
+export interface FreeGame {
+  secretId: string;
+  guesses: string[];
+  won: boolean;
+}
+
+export function loadFreeGame(storage: Storage = localStorage): FreeGame | null {
+  try {
+    const raw = storage.getItem(FREE_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw) as Partial<FreeGame>;
+    if (typeof parsed.secretId !== 'string' || !Array.isArray(parsed.guesses)) return null;
+    return { secretId: parsed.secretId, guesses: parsed.guesses, won: parsed.won === true };
+  } catch {
+    return null;
+  }
+}
+
+export function saveFreeGame(game: FreeGame, storage: Storage = localStorage): void {
+  storage.setItem(FREE_KEY, JSON.stringify(game));
+}
