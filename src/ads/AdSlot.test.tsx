@@ -15,6 +15,14 @@ describe('AdSlot', () => {
     expect(document.getElementById('adsbygoogle-js')).toBeNull();
   });
 
+  it('com editor mas sem bloco, só injeta o script', async () => {
+    vi.stubEnv('VITE_ADSENSE_CLIENT', 'ca-pub-1234567890');
+    const { AdSlot } = await import('./AdSlot');
+    const { container } = render(<AdSlot slot="" />);
+    expect(container).toBeEmptyDOMElement();
+    expect(document.getElementById('adsbygoogle-js')).not.toBeNull();
+  });
+
   it('renderiza o bloco e injeta o script com ID válido', async () => {
     vi.stubEnv('VITE_ADSENSE_CLIENT', 'ca-pub-1234567890');
     const { AdSlot } = await import('./AdSlot');
