@@ -42,3 +42,17 @@ npx vercel --prod   # publica em produção
 ```
 
 A CI em `.github/workflows/ci.yml` roda formatação, lint, testes, `build-data` e build a cada push e pull request, e falha se os JSONs gerados não estiverem commitados.
+
+## Anúncios (Google AdSense)
+
+Os anúncios ficam desligados até existir um ID de editor. Para ativar:
+
+1. Crie uma conta no [Google AdSense](https://adsense.google.com), cadastre o domínio do site e aguarde a aprovação.
+2. Em "Anúncios > Por bloco de anúncio", crie um bloco de display responsivo e anote o ID do bloco.
+3. Defina as variáveis de ambiente, localmente em `.env.local` (veja `.env.example`) e na Vercel em Settings > Environment Variables:
+   - `VITE_ADSENSE_CLIENT`: seu ID de editor, no formato `ca-pub-...`.
+   - `VITE_ADSENSE_SLOT_MAIN`: o ID do bloco exibido abaixo da grade.
+4. Crie `public/ads.txt` com a linha que o AdSense fornece (`google.com, pub-..., DIRECT, f08c47fec0942fa0`).
+5. Faça um novo deploy. O script do AdSense só é carregado quando o ID está presente, e o diálogo "Sobre" passa a avisar sobre cookies de anúncios.
+
+Para visitantes do Brasil (LGPD) e da Europa, ative a mensagem de consentimento em AdSense > Privacidade e mensagens; o próprio Google exibe o aviso.
