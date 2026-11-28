@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#020617" />
+    <title>Sobre o Moleculle</title>
+    <meta
+      name="description"
+      content="O que é o Moleculle, para quem ele foi feito, de onde vêm os dados das moléculas e como as classificações químicas foram decididas."
+    />
+    <link rel="canonical" href="https://moleculle.vercel.app/sobre" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Sobre o Moleculle" />
+    <meta
+      property="og:description"
+      content="O projeto, o público, as fontes de dados e os critérios de classificação."
+    />
+    <meta property="og:url" content="https://moleculle.vercel.app/sobre" />
+    <meta property="og:image" content="https://moleculle.vercel.app/og.png" />
+    <script
+      async
+      src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8970774177127363"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <main class="mx-auto max-w-2xl px-4 py-8 leading-relaxed text-slate-200">
+      <nav class="mb-8 flex flex-wrap gap-4 text-sm text-slate-400">
+        <a href="/" class="hover:text-white">← Jogar</a>
+        <a href="/como-jogar" class="hover:text-white">Como jogar</a>
+        <a href="/privacidade" class="hover:text-white">Privacidade</a>
+      </nav>
+
+      <h1 class="mb-6 text-4xl font-bold tracking-tight text-white">Sobre o Moleculle</h1>
+
+      <p class="mb-4">
+        Moleculle é um jogo diário de adivinhar moléculas, inspirado no Wordle e nos jogos de
+        dedução que vieram depois dele, como Loldle e Narutodle. A diferença é o tema: em vez de
+        palavras ou personagens, o segredo de cada dia é uma substância química, e as pistas são
+        propriedades reais, como massa molar, estado físico, polaridade e função química.
+      </p>
+
+      <h2 class="mt-8 mb-3 text-2xl font-semibold text-white">Para quem é</h2>
+      <p class="mb-4">
+        O jogo foi pensado para quem estuda química no ensino médio ou na graduação, para
+        professores que querem um aquecimento rápido em sala de aula, e para qualquer pessoa curiosa
+        por ciência. Por isso o banco privilegia moléculas que aparecem no cotidiano e nos livros
+        didáticos: água, etanol, glicose, cafeína, aspirina, sal de cozinha, amônia, e assim por
+        diante. A dificuldade vem de raciocinar sobre as propriedades, não de decorar nomes
+        obscuros.
+      </p>
+
+      <h2 class="mt-8 mb-3 text-2xl font-semibold text-white">De onde vêm os dados</h2>
+      <p class="mb-4">
+        Fórmula molecular, massa molar e estrutura de cada molécula vêm do
+        <a href="https://pubchem.ncbi.nlm.nih.gov/" class="text-sky-400 underline" rel="noreferrer"
+          >PubChem</a
+        >, o banco de dados público do National Institutes of Health dos Estados Unidos. Cada
+        molécula do jogo tem um link para a sua página no PubChem na tela de vitória, para quem
+        quiser se aprofundar.
+      </p>
+      <p class="mb-4">
+        As estruturas são desenhadas no seu navegador a partir da notação SMILES, usando a
+        biblioteca de código aberto
+        <a
+          href="https://github.com/reymond-group/smilesDrawer"
+          class="text-sky-400 underline"
+          rel="noreferrer"
+          >SmilesDrawer</a
+        >.
+      </p>
+
+      <h2 class="mt-8 mb-3 text-2xl font-semibold text-white">
+        Como as classificações foram decididas
+      </h2>
+      <p class="mb-4">
+        Estado físico, polaridade, caráter ácido-base, função química e áreas de uso foram
+        classificados à mão, com critérios simples para um jogo e não para um laudo técnico:
+      </p>
+      <ul class="mb-4 list-disc space-y-2 pl-6">
+        <li>
+          <strong>Estado físico</strong> é o da substância pura a 25 °C e 1 atm. Por isso o ácido
+          clorídrico aparece como gás: é o cloreto de hidrogênio puro, não a solução aquosa.
+        </li>
+        <li>
+          <strong>Polaridade</strong> tem três valores: polar, apolar e iônico. Compostos iônicos,
+          como os sais, recebem a categoria própria. Moléculas de polaridade intermediária, como o
+          éter dietílico ou o ibuprofeno, foram classificadas pelo comportamento predominante, com
+          uma nota explicando a escolha.
+        </li>
+        <li>
+          <strong>Ácido-base</strong> descreve o comportamento em água: ácido, básico, neutro ou
+          "não se aplica" para substâncias simples e gases inertes. Ácidos e bases muito fracos
+          seguem a convenção dos livros didáticos.
+        </li>
+        <li>
+          <strong>Função química</strong> lista as funções presentes na molécula, de modo que uma
+          substância pode ser ao mesmo tempo amina, fenol e aromática.
+        </li>
+        <li>
+          <strong>Uso</strong> aponta as áreas em que a substância é mais conhecida pelo público,
+          sem pretender ser exaustivo.
+        </li>
+      </ul>
+      <p class="mb-4">
+        Algumas dessas escolhas são discutíveis, e isso é parte da graça: se você discorda de uma
+        classificação, provavelmente aprendeu algo no caminho.
+      </p>
+
+      <h2 class="mt-8 mb-3 text-2xl font-semibold text-white">Tecnologia</h2>
+      <p class="mb-4">
+        O site é uma aplicação estática feita com React, TypeScript e Vite, hospedada na Vercel. Não
+        há servidor nem banco de dados: o progresso fica salvo apenas no seu navegador. Veja a
+        <a href="/privacidade" class="text-sky-400 underline">política de privacidade</a> para os
+        detalhes.
+      </p>
+
+      <p class="mt-10"><a href="/" class="text-sky-400 underline">Voltar para o jogo</a></p>
+    </main>
+    <script type="module" src="/src/page.ts"></script>
+  </body>
+</html>
