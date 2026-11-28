@@ -47,7 +47,12 @@ export function HowToPlayDialog({ open, onClose }: { open: boolean; onClose: () 
           Os dois são polares, líquidos e neutros. A secreta é orgânica, tem mais átomos e massa
           maior, e compartilha H e O com a água.
         </p>
-        <p>Os chutes são ilimitados. Dicas aparecem conforme você tenta. Boa sorte!</p>
+        <p>
+          Os chutes são ilimitados. Dicas aparecem conforme você tenta. Boa sorte!{' '}
+          <a href="/como-jogar" className="text-sky-400 underline">
+            Regras completas
+          </a>
+        </p>
       </div>
     </Modal>
   );

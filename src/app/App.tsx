@@ -3,7 +3,6 @@ import { AdSlot } from '../ads/AdSlot';
 import { ADSENSE_SLOT_MAIN } from '../ads/config';
 import { molecules } from '../data/molecules';
 import { createSearch } from '../data/search';
-import { AboutDialog } from '../ui/AboutDialog';
 import { GuessGrid } from '../ui/GuessGrid';
 import { HintPanel } from '../ui/HintPanel';
 import { HowToPlayDialog } from '../ui/HowToPlayDialog';
@@ -16,7 +15,7 @@ import { useGame } from './useGame';
 
 const search = createSearch(molecules);
 
-type Dialog = 'win' | 'stats' | 'help' | 'about' | null;
+type Dialog = 'win' | 'stats' | 'help' | null;
 
 export function App({ now }: { now?: Date }) {
   const [today] = useState(() => now ?? new Date());
@@ -112,10 +111,16 @@ export function App({ now }: { now?: Date }) {
 
       <AdSlot slot={ADSENSE_SLOT_MAIN} className="mt-4" />
 
-      <footer className="mt-auto pt-6 text-sm text-slate-500">
-        <button type="button" onClick={() => setDialog('about')} className="hover:text-slate-300">
+      <footer className="mt-auto flex flex-wrap justify-center gap-4 pt-6 text-sm text-slate-500">
+        <a href="/como-jogar" className="hover:text-slate-300">
+          Como jogar
+        </a>
+        <a href="/sobre" className="hover:text-slate-300">
           Sobre
-        </button>
+        </a>
+        <a href="/privacidade" className="hover:text-slate-300">
+          Privacidade
+        </a>
       </footer>
 
       <WinDialog
@@ -129,7 +134,6 @@ export function App({ now }: { now?: Date }) {
       />
       <StatsDialog open={dialog === 'stats'} onClose={() => setDialog(null)} stats={daily.stats} />
       <HowToPlayDialog open={dialog === 'help'} onClose={() => setDialog(null)} />
-      <AboutDialog open={dialog === 'about'} onClose={() => setDialog(null)} />
     </div>
   );
 }
