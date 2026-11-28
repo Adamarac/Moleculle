@@ -3,7 +3,7 @@ import { ADSENSE_CLIENT, adsEnabled } from './config';
 
 const SCRIPT_ID = 'adsbygoogle-js';
 
-// Carrega o script do AdSense uma única vez, e só quando há um ID de editor.
+// O index.html já traz o script com este id; aqui é só garantia para outros ambientes.
 function loadScript() {
   if (document.getElementById(SCRIPT_ID)) return;
   const script = document.createElement('script');
@@ -17,9 +17,10 @@ function loadScript() {
 export function AdSlot({ slot, className = '' }: { slot: string; className?: string }) {
   const active = adsEnabled && slot !== '';
 
+  // O script entra sempre que há editor, para os anúncios automáticos funcionarem sem bloco.
   useEffect(() => {
+    if (adsEnabled) loadScript();
     if (!active) return;
-    loadScript();
     try {
       (window.adsbygoogle = window.adsbygoogle ?? []).push({});
     } catch {
