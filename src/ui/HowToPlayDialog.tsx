@@ -1,10 +1,44 @@
 import { getMolecule } from '../data/molecules';
 import { makeGuess } from '../game/compare';
-import { GuessRow } from './GuessRow';
+import { attributeLabels, formatValue } from '../i18n/pt-BR';
+import { Formula } from './Formula';
 import { Modal } from './Modal';
+
+const STATUS_CLASS = {
+  correct: 'bg-correct',
+  partial: 'bg-partial',
+  wrong: 'bg-wrong',
+} as const;
 
 const example = getMolecule('agua');
 const exampleSecret = getMolecule('etanol');
+const exampleFeedback = makeGuess(example, exampleSecret).feedback;
+
+// Versão em três colunas da linha de feedback, para caber no diálogo sem rolar.
+function ExampleGrid() {
+  return (
+    <div className="rounded-lg bg-slate-800 p-2">
+      <p className="mb-2 text-center font-semibold">
+        {example.name} (<Formula formula={example.formula} />)
+      </p>
+      <div className="grid grid-cols-3 gap-1">
+        {exampleFeedback.map((f) => (
+          <div
+            key={f.attribute}
+            data-status={f.status}
+            className={`${STATUS_CLASS[f.status]} rounded px-1 py-1.5 text-center text-xs leading-tight text-white`}
+          >
+            <div className="text-[10px] uppercase opacity-80">{attributeLabels[f.attribute]}</div>
+            <div className="font-semibold">
+              {f.direction ? (f.direction === 'higher' ? '↑ ' : '↓ ') : ''}
+              {formatValue(f.attribute, f.value)}
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
 
 export function HowToPlayDialog({ open, onClose }: { open: boolean; onClose: () => void }) {
   return (
@@ -34,15 +68,7 @@ export function HowToPlayDialog({ open, onClose }: { open: boolean; onClose: () 
           Exemplo: se a secreta fosse <strong>{exampleSecret.name}</strong> e você chutasse{' '}
           <strong>{example.name}</strong>:
         </p>
-        <div className="overflow-x-auto">
-          <div className="min-w-[700px]">
-            <GuessRow
-              guess={makeGuess(example, exampleSecret)}
-              molecule={example}
-              animate={false}
-            />
-          </div>
-        </div>
+        <ExampleGrid />
         <p>
           Os dois são polares, líquidos e neutros. A secreta é orgânica, tem mais átomos e massa
           maior, e compartilha H e O com a água.
