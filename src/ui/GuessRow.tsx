@@ -32,7 +32,7 @@ function Cell({
       data-status={feedback.status}
       data-direction={feedback.direction}
       style={animate ? { animationDelay: `${index * 120}ms` } : undefined}
-      className={`${STATUS_CLASS[feedback.status]} ${animate ? 'cell-flip' : ''} flex min-h-16 flex-col items-center justify-center rounded px-1 py-2 text-center text-xs leading-tight font-medium text-white sm:text-sm`}
+      className={`guess-cell ${STATUS_CLASS[feedback.status]} ${animate ? 'cell-flip' : ''} flex min-h-16 flex-col items-center justify-center rounded px-1 py-2 text-center text-xs leading-tight font-medium text-white sm:text-sm`}
     >
       {arrow && <span className="text-lg leading-none">{arrow}</span>}
       <span>{formatValue(feedback.attribute, feedback.value)}</span>
@@ -53,7 +53,7 @@ export function GuessRow({
     <div role="row" className="grid-cols-guess grid gap-1">
       <div
         role="cell"
-        className="flex min-h-16 flex-col items-center justify-center rounded bg-slate-800 px-1 py-2 text-center text-xs font-semibold sm:text-sm"
+        className="guess-cell flex min-h-16 flex-col items-center justify-center rounded bg-slate-800 px-1 py-2 text-center text-xs font-semibold sm:text-sm"
       >
         <span>{molecule.name}</span>
         <span className="font-normal text-slate-400">

@@ -16,9 +16,15 @@ body {
   outline-offset: 2px;
 }
 
-/* Primeira coluna (molécula) mais larga; as nove de atributos iguais. */
+/* minmax(0, …) impede que um texto longo alargue a coluna só naquela linha. */
 .grid-cols-guess {
-  grid-template-columns: 1.4fr repeat(9, 1fr);
+  grid-template-columns: minmax(0, 1.4fr) repeat(9, minmax(0, 1fr));
+}
+
+.guess-cell {
+  min-width: 0;
+  overflow-wrap: break-word;
+  hyphens: auto;
 }
 
 @keyframes flip {
