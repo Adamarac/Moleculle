@@ -11,8 +11,8 @@
       property="og:description"
       content="Adivinhe a molécula do dia. Um jogo diário de química."
     />
-    <meta property="og:url" content="https://moleculle.vercel.app/" />
-    <meta property="og:image" content="https://moleculle.vercel.app/og.png" />
+    <meta property="og:url" content="%VITE_SITE_URL%/" />
+    <meta property="og:image" content="%VITE_SITE_URL%/og.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:locale" content="pt_BR" />
@@ -26,7 +26,23 @@
     ></script>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <main class="mx-auto max-w-2xl px-4 py-10 text-center leading-relaxed text-slate-200">
+        <h1 class="text-4xl font-bold tracking-tight text-white">Moleculle</h1>
+        <p class="mt-4">
+          Jogo diário de química: descubra a molécula secreta do dia usando pistas como massa molar,
+          número de átomos, estado físico, polaridade, caráter ácido-base e função química. Os
+          chutes são ilimitados, as dicas aparecem conforme você tenta e o Modo Livre sorteia
+          moléculas novas para treinar quantas vezes quiser.
+        </p>
+        <p class="mt-4 text-slate-400">Carregando o jogo… Se nada aparecer, ative o JavaScript.</p>
+        <nav class="mt-6 flex justify-center gap-4 text-sm text-sky-400">
+          <a href="/como-jogar">Como jogar</a>
+          <a href="/sobre">Sobre</a>
+          <a href="/privacidade">Privacidade</a>
+        </nav>
+      </main>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
