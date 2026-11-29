@@ -66,3 +66,7 @@ O endereço do site sai de uma variável só, `VITE_SITE_URL` em `.env.productio
 1. Registre o domínio (por exemplo no Registro.br) e adicione-o em Vercel > Settings > Domains, com a versão `www` redirecionando para a principal.
 2. Troque `VITE_SITE_URL` em `.env.production` e faça o deploy.
 3. No AdSense, adicione o novo domínio em Sites e peça a revisão. O `ads.txt` já é servido na raiz.
+
+## Ícones
+
+O desenho do favicon fica em `public/favicon.svg`. Depois de alterá-lo, rode `npm run build-icons` para gerar de novo o `favicon.ico` e os PNGs usados por celulares e pelo manifest.
