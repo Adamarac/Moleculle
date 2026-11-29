@@ -17,25 +17,25 @@
   ],
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/:path(.*)",
       "has": [
         {
           "type": "host",
           "value": "moleculle.vercel.app"
         }
       ],
-      "destination": "https://moleculle.top/:path*",
+      "destination": "https://moleculle.top/:path",
       "permanent": true
     },
     {
-      "source": "/:path*",
+      "source": "/:path(.*)",
       "has": [
         {
           "type": "host",
           "value": "www.moleculle.top"
         }
       ],
-      "destination": "https://moleculle.top/:path*",
+      "destination": "https://moleculle.top/:path",
       "permanent": true
     }
   ]
