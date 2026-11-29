@@ -26,7 +26,7 @@ npm run build        # gera dist/
 
 ## Deploy
 
-Produção: https://moleculle.vercel.app (publica a cada push em `main`).
+Produção: https://moleculle.top (publica a cada push em `main`). O endereço antigo moleculle.vercel.app redireciona para ele.
 
 O site é estático e está configurado para a [Vercel](https://vercel.com) em `vercel.json`. Qualquer host de arquivos estáticos serve (Netlify, Cloudflare Pages, GitHub Pages).
 
