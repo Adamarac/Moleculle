@@ -58,3 +58,11 @@ Os anúncios ficam desligados até existir um ID de editor. Para ativar:
 5. Faça um novo deploy. Com o ID de editor o script do AdSense já carrega (o que basta para os anúncios automáticos); o bloco abaixo da grade só aparece com o ID do bloco. O diálogo "Sobre" passa a avisar sobre cookies de anúncios.
 
 Para visitantes do Brasil (LGPD) e da Europa, ative a mensagem de consentimento em AdSense > Privacidade e mensagens; o próprio Google exibe o aviso.
+
+## Trocar para um domínio próprio
+
+O endereço do site sai de uma variável só, `VITE_SITE_URL` em `.env.production`. Ela alimenta o texto de compartilhar, as meta tags, o `robots.txt` e o `sitemap.xml`.
+
+1. Registre o domínio (por exemplo no Registro.br) e adicione-o em Vercel > Settings > Domains, com a versão `www` redirecionando para a principal.
+2. Troque `VITE_SITE_URL` em `.env.production` e faça o deploy.
+3. No AdSense, adicione o novo domínio em Sites e peça a revisão. O `ads.txt` já é servido na raiz.
