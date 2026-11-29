@@ -30,4 +30,5 @@ export const HINT_THRESHOLDS: readonly { key: HintKey; after: number }[] = [
 // Data do Moleculle #1, no calendário local do jogador.
 export const EPOCH = { year: 2026, month: 11, day: 27 };
 
-export const SITE_URL = 'https://moleculle.vercel.app';
+// Definida no vite.config.ts a partir de VITE_SITE_URL.
+export const SITE_URL = import.meta.env.VITE_SITE_URL;
