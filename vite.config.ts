@@ -4,7 +4,7 @@ import { defineConfig, loadEnv, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 
-const DEFAULT_SITE_URL = 'https://moleculle.vercel.app';
+const DEFAULT_SITE_URL = 'https://moleculle.top';
 const PAGES = ['como-jogar', 'sobre', 'privacidade'];
 const INDEXED = ['', 'como-jogar', 'sobre'];
 
