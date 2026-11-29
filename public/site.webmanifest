@@ -1,0 +1,14 @@
+{
+  "name": "Moleculle",
+  "short_name": "Moleculle",
+  "description": "Adivinhe a molécula do dia. Um jogo diário de química.",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#020617",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
