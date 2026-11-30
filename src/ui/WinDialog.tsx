@@ -53,14 +53,19 @@ export function WinDialog({
         </p>
         <MoleculeStructure smiles={secret.smiles} />
         <p className="text-slate-300">{secret.description}</p>
-        <a
-          href={`https://pubchem.ncbi.nlm.nih.gov/compound/${secret.pubchemCid}`}
-          target="_blank"
-          rel="noreferrer"
-          className="text-sm text-sky-400 underline"
-        >
-          Ver no PubChem
-        </a>
+        <div className="flex justify-center gap-4 text-sm">
+          <a href={`/moleculas/${secret.id}`} className="text-sky-400 underline">
+            Ficha da molécula
+          </a>
+          <a
+            href={`https://pubchem.ncbi.nlm.nih.gov/compound/${secret.pubchemCid}`}
+            target="_blank"
+            rel="noreferrer"
+            className="text-sky-400 underline"
+          >
+            Ver no PubChem
+          </a>
+        </div>
         <div className="flex justify-center gap-2">
           <button
             type="button"

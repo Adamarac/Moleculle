@@ -112,6 +112,9 @@ export function App({ now }: { now?: Date }) {
       <AdSlot slot={ADSENSE_SLOT_MAIN} className="mt-4" />
 
       <footer className="mt-auto flex flex-wrap justify-center gap-4 pt-6 text-sm text-slate-500">
+        <a href="/moleculas" className="hover:text-slate-300">
+          Moléculas
+        </a>
         <a href="/como-jogar" className="hover:text-slate-300">
           Como jogar
         </a>
