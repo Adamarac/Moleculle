@@ -52,6 +52,7 @@ Fases curtas, cada uma terminando com algo jogável ou verificável. Estimativas
 - [x] Expandir banco para **150 moléculas** (196 feitas; revisão química feita em 27/11/2026).
 - [x] Página "Como jogar" com exemplo ilustrado (diálogo + página /como-jogar).
 - [x] Páginas "Sobre" e "Política de privacidade" (/sobre, /privacidade), com robots.txt e sitemap.
+- [x] Fichas das 196 moléculas em /moleculas, geradas no build, para dar conteúdo indexável ao site.
 - [x] Acessibilidade: contraste, leitura de tela nos quadradinhos (texto alternativo "maior", "menor", "parcial"), foco visível.
 - [x] Meta tags Open Graph para o link compartilhado, com imagem em `public/og.png`.
 - [ ] Analytics sem cookies (opcional).

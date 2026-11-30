@@ -70,3 +70,7 @@ O endereço do site sai de uma variável só, `VITE_SITE_URL` em `.env.productio
 ## Ícones
 
 O desenho do favicon fica em `public/favicon.svg`. Depois de alterá-lo, rode `npm run build-icons` para gerar de novo o `favicon.ico` e os PNGs usados por celulares e pelo manifest.
+
+## Fichas das moléculas
+
+O build gera uma página por molécula em `/moleculas/<id>` e um índice em `/moleculas`, a partir de `src/data/molecules.json`. O texto de cada ficha é montado das propriedades em `scripts/lib/molecule-pages.ts`, e todas entram no `sitemap.xml`. No modo de desenvolvimento, as mesmas páginas são servidas na hora.
