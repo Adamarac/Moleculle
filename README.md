@@ -267,3 +267,9 @@ moleculle/
 - [docs/02-arquitetura.md](docs/02-arquitetura.md): arquitetura estática, modelo de dados, algoritmos e pipeline de dados.
 - [docs/03-stack.md](docs/03-stack.md): tecnologias escolhidas e alternativas consideradas.
 - [docs/04-plano-implementacao.md](docs/04-plano-implementacao.md): fases do projeto, critérios de pronto e riscos.
+
+## Licença
+
+Distribuído sob a licença MIT. Veja o arquivo [LICENSE](LICENSE).
+
+Fórmulas, massas molares e imagens de estrutura vêm do [PubChem](https://pubchem.ncbi.nlm.nih.gov/), mantido pelo NCBI, e seguem as condições de uso dele.
