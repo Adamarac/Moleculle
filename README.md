@@ -163,8 +163,8 @@ YAML e na ficha. Para adicionar uma molécula:
 Pré-requisito: Node.js 20 ou mais novo (o projeto fixa a versão 22 em `.nvmrc`).
 
 ```bash
-git clone https://github.com/Adamarac/moleculle.git
-cd moleculle
+git clone https://github.com/Adamarac/Moleculle.git
+cd Moleculle
 npm install
 npm run dev
 ```
