@@ -33,11 +33,30 @@ describe('fichas de moléculas', () => {
   });
 
   it('gera a ficha com canonical, anúncios e links', () => {
-    const html = renderMoleculePage(etanol, [agua, etanol], opts);
+    const html = renderMoleculePage(etanol, [agua, etanol], opts, '<p>Texto.</p>');
     expect(html).toContain('<link rel="canonical" href="https://exemplo.test/moleculas/etanol" />');
     expect(html).toContain('client=ca-pub-1');
     expect(html).toContain('compound/cid/702/PNG');
     expect(html).toContain('<title>Etanol (C2H6O): propriedades');
+  });
+
+  it('com texto próprio, a ficha é indexada e troca o resumo automático pelo texto', () => {
+    const html = renderMoleculePage(etanol, [agua, etanol], opts, '<p>Texto escrito.</p>');
+    expect(html).toContain('<p>Texto escrito.</p>');
+    expect(html).not.toContain('noindex');
+    expect(html).not.toContain('é uma substância orgânica');
+  });
+
+  it('sem texto próprio, a ficha fica fora do Google e sem anúncios', () => {
+    const html = renderMoleculePage(etanol, [agua, etanol], opts);
+    expect(html).toContain('<meta name="robots" content="noindex, follow" />');
+    expect(html).not.toContain('adsbygoogle');
+  });
+
+  it('destaca no índice as fichas completas', () => {
+    const html = renderIndexPage([agua, etanol, metano], opts, ['etanol']);
+    expect(html).toContain('Fichas completas');
+    expect(html.indexOf('/moleculas/etanol')).toBeLessThan(html.indexOf('>A</h2>'));
   });
 
   it('gera o índice agrupado por letra inicial, ignorando acentos', () => {
