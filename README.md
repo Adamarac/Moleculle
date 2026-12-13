@@ -48,9 +48,14 @@ e deixar a turma discutir cada chute, ou usar o Modo Livre para quantas rodadas 
   PubChem, e um botão que copia o resultado em quadradinhos coloridos sem revelar a resposta.
 - **Estatísticas.** Partidas, média de chutes, melhor resultado e sequência de dias, calculadas a partir
   do histórico salvo no navegador.
-- **Fichas das moléculas.** Uma página por molécula em `/moleculas/<id>`, com fórmula, estrutura, texto
-  explicando as propriedades, outros nomes, observações químicas e moléculas relacionadas, e um índice em
-  ordem alfabética em `/moleculas`.
+- **Fichas das moléculas.** Uma página por molécula em `/moleculas/<id>`, com fórmula, estrutura, tabela
+  das propriedades, outros nomes, observações químicas e moléculas relacionadas, e um índice em ordem
+  alfabética em `/moleculas`. As 40 mais conhecidas têm texto próprio, com onde aparecem, história,
+  curiosidades e cuidados.
+- **Guias de química.** Seis textos em `/guias`, um por conceito que o jogo compara (polaridade,
+  caráter ácido-base, estado físico, funções químicas, massa molar e fórmulas), com exemplos e links para
+  as fichas.
+- **Molécula de ontem.** Abaixo do jogo diário, a resposta do dia anterior com link para a ficha.
 - **Acessível e leve.** Navegação por teclado na busca, descrição de cada pista para leitores de tela,
   contraste adequado, respeito à preferência por menos animação e o desenhista de estruturas carregado só
   quando é usado.
@@ -82,8 +87,8 @@ O banco de moléculas mora em arquivos YAML, um por tema. O script `build-data` 
 consulta o PubChem pelo identificador da molécula, confere se a fórmula digitada bate com a oficial e
 completa massa molar, SMILES, elementos e número de átomos. O resultado vai para `molecules.json`, junto
 com a ordem em que as moléculas serão sorteadas nos dias. O build do Vite empacota o jogo em React com
-esses dados e gera, do mesmo JSON, as fichas, o índice e o sitemap. A Vercel publica tudo a cada push na
-`main`.
+esses dados e gera, do mesmo JSON e dos textos em Markdown de `content/`, as fichas, os guias, os índices e
+o sitemap. A Vercel publica tudo a cada push na `main`.
 
 ```mermaid
 flowchart LR
@@ -91,8 +96,9 @@ flowchart LR
     PC[(PubChem)] -- fórmula, massa e SMILES --> BD
     BD --> JSON[(molecules.json e order.json)]
     JSON --> VITE[Build do Vite]
+    MD[(content/*.md)] --> VITE
     VITE --> JOGO[Jogo em React]
-    VITE --> PAG[Fichas, índice e sitemap]
+    VITE --> PAG[Fichas, guias e sitemap]
     JOGO --> LS[(localStorage do navegador)]
     JOGO --> VER[Vercel: moleculle.top]
     PAG --> VER
@@ -128,6 +134,18 @@ YAML e na ficha. Para adicionar uma molécula:
 3. Rode `npm run build-data`. Ele recusa o YAML se faltar campo, se um nome se repetir ou se a fórmula
    não bater com a do PubChem.
 
+### Guias e textos das fichas
+
+Os textos escritos à mão ficam em Markdown, fora do pacote do jogo:
+
+- `content/guias/<slug>.md` vira `/guias/<slug>`. O cabeçalho entre `---` traz `title`, `description` (até
+  160 caracteres) e `order`, a posição na lista.
+- `content/moleculas/<id>.md` vira o texto da ficha `/moleculas/<id>`, no lugar do resumo automático.
+
+O build para com erro se um link interno apontar para uma ficha ou um guia que não existe. Fichas sem
+texto próprio continuam no site, mas com `noindex`, sem anúncio e fora do sitemap, para o Google só
+avaliar páginas com conteúdo de verdade.
+
 ### Camadas do código
 
 | Camada        | Responsabilidade                                                                        |
@@ -138,7 +156,7 @@ YAML e na ficha. Para adicionar uma molécula:
 | `src/app`     | Tela principal e os ganchos dos modos Diário e Livre                                    |
 | `src/ui`      | Componentes: busca, grade, dicas, vitória, estatísticas, estrutura da molécula          |
 | `src/ads`     | Bloco de anúncio do Google AdSense, ligado por variável de ambiente                     |
-| `scripts`     | `build-data`, gerador das fichas e `build-icons`                                        |
+| `scripts`     | `build-data`, gerador das fichas e dos guias e `build-icons`                            |
 
 ## Tecnologias
 
@@ -149,7 +167,8 @@ YAML e na ficha. Para adicionar uma molécula:
 | Tailwind CSS 4           | Estilo do jogo e das páginas estáticas                                           |
 | SmilesDrawer             | Desenho da estrutura a partir do SMILES, no navegador                            |
 | PubChem (PUG REST)       | Fórmula, massa molar, SMILES e imagens de estrutura                              |
-| Zod e yaml               | Leitura e validação do banco de moléculas                                        |
+| Zod e yaml               | Leitura e validação do banco de moléculas e do cabeçalho dos guias               |
+| marked                   | Conversão dos guias e textos das fichas de Markdown para HTML                    |
 | tsx                      | Execução dos scripts de dados e de ícones                                        |
 | resvg-js                 | Geração do favicon e dos ícones a partir do SVG                                  |
 | Vitest e Testing Library | Testes de regras, dados, componentes e fluxo do jogo                             |
@@ -169,8 +188,8 @@ npm install
 npm run dev
 ```
 
-O jogo abre em http://localhost:5173. As fichas ficam em http://localhost:5173/moleculas, servidas na
-hora pelo próprio Vite.
+O jogo abre em http://localhost:5173. As fichas ficam em http://localhost:5173/moleculas e os guias em
+http://localhost:5173/guias, servidos na hora pelo próprio Vite.
 
 | Comando                 | O que faz                                                                |
 | ----------------------- | ------------------------------------------------------------------------ |
@@ -223,10 +242,10 @@ npm test
 npm run build
 ```
 
-São 71 testes em 17 arquivos. Cobrem as regras do jogo (cada tipo de comparação, setas, tolerância,
+São 82 testes em 19 arquivos. Cobrem as regras do jogo (cada tipo de comparação, setas, tolerância,
 virada do dia, dicas e texto de compartilhar), a busca com acentos, sinônimos e fórmulas, o schema e a
 validação do banco (fórmulas com parênteses, nomes repetidos, embaralhamento com semente), a persistência
-e as estatísticas, o texto e os links das fichas, os componentes de busca, grade, "Como jogar" e anúncio,
+e as estatísticas, o texto e os links das fichas e dos guias, a leitura do Markdown, os componentes de busca, grade, "Como jogar" e anúncio,
 e o fluxo completo de uma partida nos dois modos. O núcleo do jogo tem 100% das linhas cobertas.
 
 O CI do GitHub Actions roda a cada push na `main` e em cada pull request: formatação, lint, testes,
@@ -242,21 +261,24 @@ moleculle/
     pubchem-cache.json       # respostas do PubChem já consultadas
   src/
     game/                    # comparação, molécula do dia, dicas, compartilhar, configuração
-    data/                    # schema, molecules.json, order.json, busca
+    data/                    # schema, molecules.json, order.json, busca e leitura de fórmulas
     storage/                 # progresso e estatísticas no navegador
     app/                     # tela principal e modos Diário e Livre
     ui/                      # componentes da interface
     ads/                     # bloco do AdSense
     i18n/                    # textos em português
+  content/
+    guias/                   # guias de química em Markdown
+    moleculas/               # textos das fichas em Markdown, por id
   scripts/
     build-data.ts            # valida o YAML e gera os JSONs com o PubChem
     build-icons.ts           # favicon e ícones a partir do SVG
-    lib/                     # fórmula, embaralhamento, validação, PubChem e fichas
+    lib/                     # embaralhamento, validação, PubChem, fichas e guias
   public/                    # favicon, ícones, imagem de compartilhamento, ads.txt, manifest
   docs/                      # ideia, arquitetura, stack, plano e screenshots
   index.html                 # jogo
   como-jogar.html  sobre.html  privacidade.html
-  vite.config.ts             # build multipágina, fichas, robots e sitemap
+  vite.config.ts             # build multipágina, fichas, guias, robots e sitemap
   vercel.json                # cache dos assets e redirecionamentos de domínio
   .github/workflows/ci.yml   # formatação, lint, testes, dados e build
 ```

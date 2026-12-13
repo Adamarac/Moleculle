@@ -53,6 +53,9 @@ Fases curtas, cada uma terminando com algo jogável ou verificável. Estimativas
 - [x] Página "Como jogar" com exemplo ilustrado (diálogo + página /como-jogar).
 - [x] Páginas "Sobre" e "Política de privacidade" (/sobre, /privacidade), com robots.txt e sitemap.
 - [x] Fichas das 196 moléculas em /moleculas, geradas no build, para dar conteúdo indexável ao site.
+- [x] Seis guias de química em /guias e texto próprio nas 40 fichas mais conhecidas (resposta ao "conteúdo de baixo valor" do AdSense); as demais fichas ficam com noindex e sem anúncio até ganharem texto.
+- [x] Home com explicação do jogo, links para os guias e a molécula de ontem.
+- [ ] Escrever texto próprio para as outras 156 fichas, aos poucos.
 - [x] Acessibilidade: contraste, leitura de tela nos quadradinhos (texto alternativo "maior", "menor", "parcial"), foco visível.
 - [x] Meta tags Open Graph para o link compartilhado, com imagem em `public/og.png`.
 - [ ] Analytics sem cookies (opcional).
