@@ -20,6 +20,12 @@ describe('hints', () => {
     expect(scrambledFormula(makeMolecule({ formula: 'NaCl' }))).toBe('1 Cl, 1 Na');
   });
 
+  it('abre parênteses e junta elementos repetidos na fórmula embaralhada', () => {
+    expect(scrambledFormula(makeMolecule({ formula: 'Ca(OH)2' }))).toBe('1 Ca, 2 H, 2 O');
+    expect(scrambledFormula(makeMolecule({ formula: 'H4N2O3' }))).toBe('4 H, 2 N, 3 O');
+    expect(scrambledFormula(makeMolecule({ formula: 'NH4NO3' }))).toBe('4 H, 2 N, 3 O');
+  });
+
   it('gera o texto de cada dica', () => {
     expect(hintText('formula', etanol)).toBe('2 C, 6 H, 1 O');
     expect(hintText('firstLetter', etanol)).toBe('E');

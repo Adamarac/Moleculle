@@ -4,7 +4,7 @@ import { format, resolveConfig } from 'prettier';
 import { parse } from 'yaml';
 import { z } from 'zod';
 import { moleculeSourceSchema, type Molecule, type MoleculeSource } from '../src/data/schema';
-import { atomCountOf, elementsOf, sameComposition } from './lib/formula';
+import { atomCountOf, elementsOf, sameComposition } from '../src/data/formula';
 import { fetchProps, loadCache, saveCache } from './lib/pubchem';
 import { seededShuffle } from './lib/shuffle';
 import { findDuplicates } from './lib/validate';

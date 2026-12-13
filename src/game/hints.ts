@@ -1,3 +1,4 @@
+import { parseFormula } from '../data/formula';
 import type { Molecule } from '../data/schema';
 import { HINT_THRESHOLDS } from './config';
 import type { HintKey } from './types';
@@ -13,15 +14,10 @@ export function nextHint(guessCount: number): { key: HintKey; remaining: number 
 }
 
 export function scrambledFormula(molecule: Molecule): string {
-  const counts = molecule.formula.match(/[A-Z][a-z]?\d*/g) ?? [];
-  const parts = counts
-    .map((token) => {
-      const element = token.match(/[A-Za-z]+/)![0];
-      const count = token.slice(element.length) || '1';
-      return { element, count };
-    })
-    .sort((a, b) => a.element.localeCompare(b.element));
-  return parts.map((p) => `${p.count} ${p.element}`).join(', ');
+  return Object.entries(parseFormula(molecule.formula))
+    .sort(([a], [b]) => a.localeCompare(b))
+    .map(([element, count]) => `${count} ${element}`)
+    .join(', ');
 }
 
 export function hintText(key: HintKey, secret: Molecule): string {
