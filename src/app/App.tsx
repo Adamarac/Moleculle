@@ -10,6 +10,7 @@ import { ModeTabs, type Mode } from '../ui/ModeTabs';
 import { SearchBox } from '../ui/SearchBox';
 import { StatsDialog } from '../ui/StatsDialog';
 import { WinDialog } from '../ui/WinDialog';
+import { YesterdayMolecule } from '../ui/YesterdayMolecule';
 import { useFreeGame } from './useFreeGame';
 import { useGame } from './useGame';
 
@@ -44,7 +45,7 @@ export function App({ now }: { now?: Date }) {
   const wonLabel = `Você acertou em ${game.guesses.length} ${game.guesses.length === 1 ? 'chute' : 'chutes'}!`;
 
   return (
-    <div className="mx-auto flex min-h-screen max-w-5xl flex-col items-center gap-6 px-4 py-6">
+    <div className="mx-auto flex max-w-5xl flex-col items-center gap-6 px-4 py-6">
       <header className="flex w-full items-center justify-between">
         <button
           type="button"
@@ -111,20 +112,7 @@ export function App({ now }: { now?: Date }) {
 
       <AdSlot slot={ADSENSE_SLOT_MAIN} className="mt-4" />
 
-      <footer className="mt-auto flex flex-wrap justify-center gap-4 pt-6 text-sm text-slate-500">
-        <a href="/moleculas" className="hover:text-slate-300">
-          Moléculas
-        </a>
-        <a href="/como-jogar" className="hover:text-slate-300">
-          Como jogar
-        </a>
-        <a href="/sobre" className="hover:text-slate-300">
-          Sobre
-        </a>
-        <a href="/privacidade" className="hover:text-slate-300">
-          Privacidade
-        </a>
-      </footer>
+      {mode === 'daily' && <YesterdayMolecule today={today} />}
 
       <WinDialog
         open={dialog === 'win'}

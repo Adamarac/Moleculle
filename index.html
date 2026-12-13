@@ -4,7 +4,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#020617" />
-    <meta name="description" content="Adivinhe a molécula do dia. Um jogo diário de química." />
+    <meta
+      name="description"
+      content="Adivinhe a molécula do dia pelas propriedades: massa molar, polaridade, estado físico, funções químicas. Jogo diário de química com guias para estudar."
+    />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Moleculle" />
     <meta
@@ -21,7 +24,7 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
-    <title>Moleculle</title>
+    <title>Moleculle: jogo diário de adivinhar a molécula</title>
     <script
       id="adsbygoogle-js"
       async
@@ -31,23 +34,48 @@
   </head>
   <body>
     <div id="root">
-      <main class="mx-auto max-w-2xl px-4 py-10 text-center leading-relaxed text-slate-200">
+      <main class="mx-auto max-w-2xl px-4 py-10 text-center text-slate-200">
         <h1 class="text-4xl font-bold tracking-tight text-white">Moleculle</h1>
-        <p class="mt-4">
-          Jogo diário de química: descubra a molécula secreta do dia usando pistas como massa molar,
-          número de átomos, estado físico, polaridade, caráter ácido-base e função química. Os
-          chutes são ilimitados, as dicas aparecem conforme você tenta e o Modo Livre sorteia
-          moléculas novas para treinar quantas vezes quiser.
-        </p>
         <p class="mt-4 text-slate-400">Carregando o jogo… Se nada aparecer, ative o JavaScript.</p>
-        <nav class="mt-6 flex justify-center gap-4 text-sm text-sky-400">
-          <a href="/moleculas">Moléculas</a>
-          <a href="/como-jogar">Como jogar</a>
-          <a href="/sobre">Sobre</a>
-          <a href="/privacidade">Privacidade</a>
-        </nav>
       </main>
     </div>
+    <section class="mx-auto max-w-2xl px-4 pt-6 pb-4 leading-relaxed text-slate-300">
+      <h2 class="mb-3 text-2xl font-semibold text-white">Como funciona o Moleculle</h2>
+      <p class="mb-4">
+        Todo dia existe uma molécula secreta, a mesma para todos os jogadores. Você digita o nome de
+        qualquer substância do banco e o jogo compara o seu chute com a resposta em nove
+        propriedades: tipo (orgânica ou inorgânica), função química, elementos, número de átomos,
+        massa molar, estado físico a 25 °C, polaridade, caráter ácido-base e usos. Verde quer dizer
+        igual, amarelo quer dizer parecido e vermelho quer dizer diferente; nas colunas numéricas,
+        uma seta indica se a resposta é maior ou menor.
+      </p>
+      <p class="mb-4">
+        Os chutes são ilimitados. Quanto mais você tenta, mais dicas aparecem: primeiro a fórmula
+        embaralhada, depois a letra inicial do nome, a estrutura da molécula e, por fim, uma
+        descrição. No Modo Livre o jogo sorteia uma molécula nova a cada partida, para treinar
+        quantas vezes quiser sem esperar o dia seguinte.
+      </p>
+      <h2 class="mt-8 mb-3 text-2xl font-semibold text-white">Aprenda química enquanto joga</h2>
+      <p class="mb-4">
+        Cada coluna do jogo é um conceito que cai em prova. Os guias explicam esses conceitos com
+        exemplos das próprias moléculas do Moleculle:
+      </p>
+      <ul class="mb-4 list-disc space-y-1 pl-6">
+        <!--guias-->
+      </ul>
+      <p class="mb-4">
+        Na <a href="/moleculas" class="text-sky-400 hover:underline">lista de moléculas</a> há uma
+        ficha para cada substância do jogo, com estrutura, propriedades e, nas mais conhecidas, a
+        história, onde ela aparece no dia a dia e os cuidados no uso.
+      </p>
+    </section>
+    <footer class="flex flex-wrap justify-center gap-4 px-4 pt-4 pb-8 text-sm text-slate-500">
+      <a href="/moleculas" class="hover:text-slate-300">Moléculas</a>
+      <a href="/guias" class="hover:text-slate-300">Guias</a>
+      <a href="/como-jogar" class="hover:text-slate-300">Como jogar</a>
+      <a href="/sobre" class="hover:text-slate-300">Sobre</a>
+      <a href="/privacidade" class="hover:text-slate-300">Privacidade</a>
+    </footer>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
