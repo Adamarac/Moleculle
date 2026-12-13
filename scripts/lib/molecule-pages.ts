@@ -99,20 +99,28 @@ export function relatedMolecules(m: Molecule, all: Molecule[], limit = 6): Molec
     .map((x) => x.o);
 }
 
-interface PageOptions {
+export interface PageOptions {
   siteUrl: string;
   headAssets: string;
   adsClient: string;
 }
 
-function layout(
-  opts: PageOptions,
-  page: { title: string; description: string; path: string; body: string },
-): string {
+interface Page {
+  title: string;
+  description: string;
+  path: string;
+  body: string;
+  // Páginas sem texto próprio ficam fora do Google e sem anúncios.
+  noindex?: boolean;
+}
+
+export function layout(opts: PageOptions, page: Page): string {
   const url = `${opts.siteUrl}${page.path}`;
-  const ads = opts.adsClient
-    ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${opts.adsClient}" crossorigin="anonymous"></script>`
-    : '';
+  const robots = page.noindex ? '<meta name="robots" content="noindex, follow" />' : '';
+  const ads =
+    opts.adsClient && !page.noindex
+      ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${opts.adsClient}" crossorigin="anonymous"></script>`
+      : '';
   return `<!doctype html>
 <html lang="pt-BR">
   <head>
@@ -126,6 +134,7 @@ function layout(
     <title>${escapeHtml(page.title)}</title>
     <meta name="description" content="${escapeHtml(page.description)}" />
     <link rel="canonical" href="${url}" />
+    ${robots}
     <meta property="og:type" content="article" />
     <meta property="og:title" content="${escapeHtml(page.title)}" />
     <meta property="og:description" content="${escapeHtml(page.description)}" />
@@ -139,6 +148,7 @@ function layout(
       <nav class="mb-8 flex flex-wrap gap-4 text-sm text-slate-400">
         <a href="/" class="hover:text-white">← Jogar</a>
         <a href="/moleculas" class="hover:text-white">Moléculas</a>
+        <a href="/guias" class="hover:text-white">Guias</a>
         <a href="/como-jogar" class="hover:text-white">Como jogar</a>
         <a href="/sobre" class="hover:text-white">Sobre</a>
       </nav>
@@ -153,11 +163,19 @@ function row(name: string, value: string): string {
   return `          <tr class="border-b border-slate-800"><th class="py-2 pr-4 text-left font-medium text-slate-400">${name}</th><td class="py-2">${value}</td></tr>`;
 }
 
-export function renderMoleculePage(m: Molecule, all: Molecule[], opts: PageOptions): string {
+// Com article (HTML do texto escrito à mão) a ficha é indexada; sem ele, fica noindex.
+export function renderMoleculePage(
+  m: Molecule,
+  all: Molecule[],
+  opts: PageOptions,
+  article?: string,
+): string {
   const related = relatedMolecules(m, all);
-  const summary = moleculeSummary(m)
-    .map((p) => `      <p class="mb-4">${p}</p>`)
-    .join('\n');
+  const summary = article
+    ? `      <div class="article">\n${article}\n      </div>`
+    : moleculeSummary(m)
+        .map((p) => `      <p class="mb-4">${p}</p>`)
+        .join('\n');
   const synonyms = m.synonyms.length
     ? `      <p class="mb-4"><strong>Outros nomes:</strong> ${escapeHtml(m.synonyms.join(', '))}.</p>`
     : '';
@@ -178,7 +196,7 @@ ${related.map((r) => `        <li><a href="/moleculas/${r.id}" class="block roun
         <img src="https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/${m.pubchemCid}/PNG?image_size=300x300" alt="Estrutura química de ${escapeHtml(m.name)}" width="300" height="300" loading="lazy" class="mx-auto rounded-lg bg-white p-2" />
         <figcaption class="mt-2 text-center text-xs text-slate-500">Estrutura: PubChem</figcaption>
       </figure>
-      <h2 class="mt-8 mb-3 text-2xl font-semibold text-white">Características</h2>
+${article ? '' : '      <h2 class="mt-8 mb-3 text-2xl font-semibold text-white">Características</h2>'}
 ${summary}
 ${synonyms}
 ${notes}
@@ -207,10 +225,16 @@ ${relatedHtml}
     description: `${m.name}, ${m.formula}: ${m.description} Massa molar, estado físico, polaridade e funções químicas.`,
     path: `/moleculas/${m.id}`,
     body,
+    noindex: !article,
   });
 }
 
-export function renderIndexPage(all: Molecule[], opts: PageOptions): string {
+// featured: ids das fichas com texto completo, listadas no topo.
+export function renderIndexPage(
+  all: Molecule[],
+  opts: PageOptions,
+  featured: string[] = [],
+): string {
   const sorted = [...all].sort((a, b) => a.name.localeCompare(b.name, 'pt-BR'));
   const groups = new Map<string, Molecule[]>();
   for (const m of sorted) {
@@ -228,6 +252,15 @@ ${items.map((m) => `        <li><a href="/moleculas/${m.id}" class="hover:text-w
       </ul>`,
     )
     .join('\n');
+  const highlighted = sorted.filter((m) => featured.includes(m.id));
+  const featuredHtml = highlighted.length
+    ? `      <h2 class="mt-8 mb-2 text-2xl font-semibold text-white">Fichas completas</h2>
+      <p class="mb-3 text-slate-400">Com história, curiosidades e cuidados de cada substância.</p>
+      <ul class="mb-4 flex flex-wrap gap-2">
+${highlighted.map((m) => `        <li><a href="/moleculas/${m.id}" class="block rounded bg-slate-800 px-3 py-1 hover:bg-slate-700">${escapeHtml(m.name)}</a></li>`).join('\n')}
+      </ul>
+      <h2 class="mt-8 mb-2 text-2xl font-semibold text-white">Todas as moléculas</h2>`
+    : '';
 
   const body = `      <h1 class="mb-6 text-4xl font-bold tracking-tight text-white">Moléculas do Moleculle</h1>
       <p class="mb-4">
@@ -235,6 +268,7 @@ ${items.map((m) => `        <li><a href="/moleculas/${m.id}" class="hover:text-w
         molar, estado físico, polaridade, caráter ácido-base, funções químicas e usos. Cada ficha
         explica as propriedades que o jogo compara a cada chute.
       </p>
+${featuredHtml}
 ${sections}`;
 
   return layout(opts, {
