@@ -83,6 +83,7 @@
   uses: [medicamento]
   description: Antialérgico que não dá sono.
   difficulty: 3
+  notes: O grupo –N–COO– é um carbamato, que mistura éster e amida; o jogo conta como éster.
 
 - id: metformina
   name: Metformina

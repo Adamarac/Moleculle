@@ -372,13 +372,14 @@
   formula: C5H5N5O
   pubchemCid: 764
   classification: organica
-  functionalClasses: [nucleobase, aromatico]
+  functionalClasses: [nucleobase, amina, aromatico]
   state25C: solido
   polarity: polar
   acidBase: basico
   uses: [biologico]
   description: O G do DNA; dá brilho às escamas de peixe.
   difficulty: 3
+  notes: Tem um grupo –NH₂, como a adenina e a citosina.
 
 - id: citosina
   name: Citosina
@@ -386,13 +387,14 @@
   formula: C4H5N3O
   pubchemCid: 597
   classification: organica
-  functionalClasses: [nucleobase, aromatico]
+  functionalClasses: [nucleobase, amina, aromatico]
   state25C: solido
   polarity: polar
   acidBase: basico
   uses: [biologico]
   description: O C do DNA.
   difficulty: 3
+  notes: Tem um grupo –NH₂, como a adenina e a guanina.
 
 - id: timina
   name: Timina
@@ -486,10 +488,11 @@
   formula: C7H8N4O2
   pubchemCid: 5429
   classification: organica
-  functionalClasses: [alcaloide, amida, aromatico]
+  functionalClasses: [alcaloide, amida, amina, aromatico]
   state25C: solido
   polarity: polar
   acidBase: basico
   uses: [alimento, biologico]
   description: O estimulante do chocolate, tóxico para cães.
   difficulty: 2
+  notes: Base muito fraca, mas conta como básica pela convenção dos alcaloides. Tem as mesmas funções da cafeína, que difere só por um grupo metila.

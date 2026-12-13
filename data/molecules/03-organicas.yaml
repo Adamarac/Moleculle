@@ -181,6 +181,7 @@
   uses: [industria]
   description: Anel aromático com um nitrogênio; cheiro de peixe.
   difficulty: 3
+  notes: Heterociclo aromático com nitrogênio; os livros a tratam como amina terciária aromática.
 
 - id: acetaldeido
   name: Acetaldeído
@@ -407,6 +408,7 @@
   uses: [limpeza, industria, alimento]
   description: Cheiro de removedor de esmalte e de pera.
   difficulty: 2
+  notes: Polaridade intermediária (1,8 D), maior que a do éter dietílico; tratado como polar, como solvente de polaridade média.
 
 - id: cloroformio
   name: Clorofórmio
@@ -570,13 +572,14 @@
   formula: C3H8NO5P
   pubchemCid: 3496
   classification: organica
-  functionalClasses: [aminoacido, acido-carboxilico, amina]
+  functionalClasses: [aminoacido]
   state25C: solido
   polarity: polar
   acidBase: acido
   uses: [agricultura]
   description: O herbicida mais usado do mundo.
   difficulty: 2
+  notes: Derivado da glicina com um grupo fosfonato; como nos outros aminoácidos, a função aminoácido já inclui a amina e o ácido carboxílico.
 
 - id: vanilina
   name: Vanilina
@@ -714,11 +717,12 @@
   classification: organica
   functionalClasses: [amina, cetona, aromatico]
   state25C: solido
-  polarity: polar
+  polarity: apolar
   acidBase: neutro
   uses: [industria]
   description: O corante azul do jeans.
   difficulty: 3
+  notes: Tem ligações polares (C=O e N–H), mas a forma trans é simétrica e o momento dipolar total é zero; é insolúvel em água.
 
 - id: sacarina
   name: Sacarina

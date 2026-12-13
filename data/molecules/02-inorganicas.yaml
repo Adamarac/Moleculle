@@ -9,10 +9,11 @@
   functionalClasses: [oxido]
   state25C: gas
   polarity: polar
-  acidBase: nao-se-aplica
+  acidBase: neutro
   uses: [medicamento, alimento, industria]
   description: O gás hilariante, anestésico e propelente do chantilly em spray.
   difficulty: 2
+  notes: 'Óxido neutro (indiferente): não forma ácido nem base com a água.'
 
 - id: dioxido-de-enxofre
   name: Dióxido de enxofre
@@ -51,10 +52,11 @@
   functionalClasses: [oxido]
   state25C: gas
   polarity: polar
-  acidBase: nao-se-aplica
+  acidBase: neutro
   uses: [biologico, industria]
   description: Gás que o corpo usa para dilatar os vasos sanguíneos.
   difficulty: 3
+  notes: 'Óxido neutro (indiferente): não forma ácido nem base com a água.'
 
 - id: acido-nitrico
   name: Ácido nítrico

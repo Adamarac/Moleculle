@@ -109,10 +109,11 @@
   functionalClasses: [oxido]
   state25C: gas
   polarity: polar
-  acidBase: nao-se-aplica
+  acidBase: neutro
   uses: [industria]
   description: Gás tóxico, sem cor e sem cheiro, produzido em queimas incompletas.
   difficulty: 2
+  notes: 'Óxido neutro (indiferente): não reage com água, ácidos nem bases, e a solução fica neutra.'
 
 - id: amonia
   name: Amônia
@@ -479,6 +480,7 @@
   uses: [alimento, medicamento, biologico]
   description: O estimulante do café, do chá e do guaraná.
   difficulty: 1
+  notes: Base muito fraca, mas conta como básica pela convenção dos alcaloides.
 
 - id: nicotina
   name: Nicotina
@@ -517,11 +519,11 @@
   functionalClasses: [amida, fenol, aromatico]
   state25C: solido
   polarity: polar
-  acidBase: neutro
+  acidBase: acido
   uses: [medicamento]
   description: Analgésico e antitérmico dos mais vendidos no mundo.
   difficulty: 1
-  notes: Fenol muito fraco (pKa 9,5); tratado como neutro.
+  notes: Fenol com pKa 9,5, um pouco mais ácido que o fenol comum; pela regra dos fenóis, conta como ácido.
 
 - id: ibuprofeno
   name: Ibuprofeno
