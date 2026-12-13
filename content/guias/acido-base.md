@@ -67,19 +67,19 @@ Os óxidos são classificados pelo que fazem em contato com a água, com ácidos
 
 ## Neutro e "não se aplica"
 
-O jogo marca como **neutro** tudo que não altera de forma relevante o pH da água: a própria água, açúcares como a glicose, álcoois como o etanol, cetonas, a ureia e também os hidrocarbonetos, que nem se dissolvem. Os óxidos anfóteros entram aqui.
+O jogo marca como **neutro** tudo que não altera de forma relevante o pH da água: a própria água, açúcares como a glicose, álcoois como o etanol, cetonas, a ureia e também os hidrocarbonetos, que nem se dissolvem. Os óxidos anfóteros e os três óxidos neutros (CO, NO e N₂O) entram aqui.
 
-**Não se aplica** fica reservado às substâncias simples (O₂, N₂, H₂, O₃, halogênios e gases nobres) e aos três óxidos neutros. Atenção a essa pegadinha: óxido "neutro" na nomenclatura escolar vira "não se aplica" no jogo, enquanto óxido anfótero vira "neutro". O cloro, por exemplo, reage com a água formando HCl e HClO, mas segue a regra das substâncias simples.
+**Não se aplica** fica reservado às substâncias simples: O₂, N₂, H₂, O₃, halogênios e gases nobres. O cloro, por exemplo, reage com a água formando HCl e HClO, mas segue a regra das substâncias simples.
 
 Os aminoácidos mostram como o saldo importa. Eles têm um grupo ácido (–COOH) e um básico (–NH₂). Na [glicina](/moleculas/glicina) os dois se equilibram e ela fica neutra; a lisina tem um grupo amino extra e é básica; o ácido glutâmico tem uma carboxila extra e é ácido.
 
-Por fim, ácidos e bases muito fracos seguem a convenção dos livros. O peróxido de hidrogênio é ácido, apesar de muito fraco. Fenóis simples, como o fenol e o eugenol, contam como ácidos, mas o paracetamol, também um fenol, fica como neutro. A cafeína é uma base fraquíssima e quase não muda o pH, mas é marcada como básica, como os demais alcaloides.
+Por fim, ácidos e bases muito fracos seguem a convenção dos livros. O peróxido de hidrogênio é ácido, apesar de muito fraco. Fenóis simples, como o fenol, o eugenol e o [paracetamol](/moleculas/paracetamol), contam como ácidos; quando o fenol é só uma parte de uma molécula grande e pouco solúvel, como no estradiol, a molécula fica como neutra. A cafeína é uma base fraquíssima e quase não muda o pH, mas é marcada como básica, como os demais alcaloides.
 
 ## Como isso aparece no Moleculle
 
 A coluna **Ácido-base** tem quatro valores e só fica verde com o valor exato. Algumas leituras rápidas:
 
-- **Não se aplica** verde reduz o banco a uma lista curta: substâncias simples ou CO, NO e N₂O. Teste um gás nobre ou um halogênio em seguida.
+- **Não se aplica** verde reduz o banco a uma lista curta: só substâncias simples. Teste um gás nobre ou um halogênio em seguida.
 - **Ácido** com tipo orgânico quase sempre indica ácido carboxílico ou fenol. Com tipo inorgânico, pense em ácidos minerais, óxidos de ametais ou sais de amônio.
 - **Básico** com tipo orgânico aponta para aminas e alcaloides. Com polaridade [iônica](/guias/polaridade), para hidróxidos, óxidos de metal ou sais de ácidos fracos.
 - **Neutro** é o valor mais frequente, então informa pouco sozinho. Cruze com a [função química](/guias/funcoes-quimicas) e com o estado físico para afunilar.

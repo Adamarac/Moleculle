@@ -4,7 +4,7 @@ Está em quase toda caixa de remédios de casa, mas o paracetamol (C₈H₉NO₂
 
 A molécula é pequena: um anel benzênico com uma hidroxila de um lado (fenol) e um grupo amida do outro, em posições opostas. Diferente da [aspirina](/moleculas/aspirina) e do [ibuprofeno](/moleculas/ibuprofeno), ele quase não tem efeito anti-inflamatório. A explicação mais aceita é que ele atua principalmente no sistema nervoso central, reduzindo a produção de prostaglandinas no cérebro, onde o ambiente químico favorece sua ação. Há também indícios de que ele interfira em outras vias de sinalização da dor, e essa parte da história segue em estudo.
 
-Quimicamente, a molécula é tratada como [neutra](/guias/acido-base). A hidroxila do fenol até poderia liberar um H⁺, mas é um ácido tão fraco que, no pH do corpo, quase nada se ioniza. A amida, por sua vez, não tem caráter básico apreciável.
+Quimicamente, o paracetamol é um [ácido](/guias/acido-base) muito fraco. A hidroxila do fenol pode liberar um H⁺, e o anel com a amida a deixa um pouco mais ácida que a do fenol comum, mas no pH do corpo quase nada se ioniza. A amida, por sua vez, não tem caráter básico apreciável.
 
 ## Um pouco de história
 

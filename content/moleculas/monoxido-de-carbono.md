@@ -14,7 +14,7 @@ Os perigos do gás eram conhecidos em minas de carvão muito antes de se entende
 
 - **Ele engana o sangue.** A hemoglobina, que leva oxigênio dos pulmões ao corpo, se liga ao CO com força centenas de vezes maior que ao [oxigênio](/moleculas/oxigenio). As células ficam sem O₂ mesmo com a pessoa respirando normalmente.
 - **Catalisadores ajudam.** Os conversores catalíticos dos carros transformam boa parte do CO do escapamento em CO₂, bem menos perigoso.
-- **Diferente do primo.** Ao contrário do CO₂, o CO não forma ácido ao se dissolver em água, nem reage com bases. Os livros o chamam de óxido neutro ou indiferente, e por isso, no jogo, o caráter ácido-base dele aparece como "não se aplica".
+- **Diferente do primo.** Ao contrário do CO₂, o CO não forma ácido ao se dissolver em água, nem reage com bases. Os livros o chamam de óxido neutro ou indiferente, e é como neutro que ele aparece no jogo.
 - **Levemente polar.** Carbono e oxigênio atraem elétrons com forças diferentes, então a molécula é polar, embora bem menos do que se esperaria. Veja por que em [polaridade](/guias/polaridade).
 
 ## Cuidados
